@@ -44,12 +44,30 @@ for(const ref of refs){
   verifyBank(JSON.parse(old(ref,"bank.json")),bank);
   assert.equal(old(ref,"sync-config.js"),read("sync-config.js"),"Supabase project configuration changed without migration");
 }
+// Branding updates can never replace the identity of the installed PWA.
+const manifest=JSON.parse(read("manifest.webmanifest"));
+for(const ref of refs){
+  const previous=JSON.parse(old(ref,"manifest.webmanifest"));
+  for(const key of ["id","start_url","scope","display"])
+    assert.equal(manifest[key],previous[key],"Published PWA identity changed: "+key);
+}
 assert.deepEqual(fromJSON(html,"builtin"),bank.questions,"Embedded question bank differs from bank.json");
 assert.deepEqual(fromJSON(html,"papers"),bank.papers,"Embedded papers differ from bank.json");
 assert.deepEqual(fromJSON(html,"dedupmap"),bank.dedupmap,"Embedded dedup map differs from bank.json");
 const paths=JSON.parse(sw.match(/const FILES=(\[[\s\S]*?\]);/)[1]);
 assert.equal(new Set(paths).size,paths.length,"Duplicate offline cache entries");
 for(const name of paths)assert.ok(fs.existsSync(path.join(root,name)),"Offline resource missing: "+name);
+for(const icon of manifest.icons){
+  assert.ok(paths.includes("./"+icon.src),"Manifest icon not in offline cache: "+icon.src);
+  const png=fs.readFileSync(path.join(root,icon.src));
+  assert.equal(png.subarray(0,8).toString("hex"),"89504e470d0a1a0a","Expected PNG icon");
+  assert.ok(icon.sizes.split(" ").includes(png.readUInt32BE(16)+"x"+png.readUInt32BE(20)),"Manifest icon size differs from PNG");
+}
+const touchIcon=html.match(/<link rel="apple-touch-icon" href="([^"]+)"/)?.[1];
+assert.ok(touchIcon&&paths.includes("./"+touchIcon),"Apple touch icon not in offline cache");
+assert.ok(manifest.icons.some(i=>i.src===touchIcon),"Apple touch icon must match a manifest icon");
+assert.equal(html.match(/<meta name="apple-mobile-web-app-title" content="([^"]+)"/)?.[1],manifest.short_name,"Apple app name mismatch");
+
 for(const name of ["./","./index.html","./subjects.js","./rewards.js","./sync.js","./sync-config.js","./assets/rewards/checkin.mp3"])assert.ok(paths.includes(name),"Required offline resource missing from manifest: "+name);
 const runtime=/^(index\.html|bank\.json|subjects\.js|rewards\.js|sync\.js|sync-config\.js|manifest\.webmanifest|icon-[^/]+|assets\/)/;
 const diff=git(["diff","--name-only",base,"--"]).split("\n").filter(Boolean);

@@ -1,4 +1,4 @@
-# 生地练 · 长期维护规则
+# 学了么（原生地练）· 长期维护规则
 
 本仓库为正在使用的 GitHub Pages PWA（https://adg331.github.io/shengdi-practice/）。任何人或 Agent 修改它，都必须保护 iPad 等现有设备的学习记录。除非用户明确批准有风险的迁移，不得以重新安装、清空浏览器数据、更换域名或新账号作为升级方案。
 
@@ -29,3 +29,7 @@
 - `banks/question-order.json` 固定已发布题目顺序；新题由构建器追加，严禁删除旧 ID、重排或直接改历史别名/原卷元数据。详见 `banks/README.md`。
 - 编辑源文件后运行 `python3 scripts/build_bank.py --write`；再执行 `python3 scripts/build_bank.py --check`、`python3 tests/test_build_bank.py` 和既有 Node.js 三组回归测试。构建器检测内容疑似重复时不自行删除历史题；先人工确认并处理新题。
 - 构建器补充新原卷资源缓存条目；发布前仍须更新 SW CACHE 版本。CI 不能跳过生成产物一致性检查。
+
+## PWA 品牌升级约束（V13）
+
+- 可更新品牌名称及图标，但固定 PWA 的 `id`、`start_url`、`scope` 和站点 URL，不随品牌更名修改。缓存版本必须更新，manifest 和 Apple 图标路径都必须指向实际存在的离线资源。

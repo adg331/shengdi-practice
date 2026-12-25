@@ -26,6 +26,8 @@ jobs:
           node-version: '22'
       - name: Compatibility gate
         run: |
+          python3 scripts/build_bank.py --check
+          python3 tests/test_build_bank.py
           node tests/compatibility.test.cjs
           node tests/rewards.test.cjs
           node tests/multisubject.test.cjs

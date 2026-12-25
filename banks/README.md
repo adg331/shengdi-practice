@@ -1,0 +1,38 @@
+# 多学科题库维护规范（V11）
+
+本目录是正式题库的唯一维护源；发布站点继续使用构建产物 `bank.json` 和 `index.html` 内嵌题库，无需额外网络请求或改变 PWA 数据库。
+
+| 文件 | 内容 |
+|---|---|
+| biology.json | 生物学科题目 |
+| geography.json | 地理学科题目 |
+| history.json | 历史学科题目（V11 为预留空库） |
+| shared.json | 全局原卷元数据、题库描述、历史去重/选项映射 |
+| question-order.json | 已发布题目稳定排列；新题自动追加，不手工重排 |
+
+## 新增科目与题目
+
+1. 在 `subjects.js` 的 JSON 配置中新增稳定学科 ID 和显示名称，配置 `questionBank: "banks/<学科ID>.json"`。已有的历史学科已经注册。
+2. 维护学科 JSON：根对象为 `{"subject":"历史","questions":[…]}`。仅允许单选 `single`、多选 `multi`、填空 `fill`。
+3. 每题必需字段：`id`（全局唯一）、`subject`、`topic`、`prompt`、`type`、`options`、`answer`、`source`、`kind`。新 ID 推荐学科前缀，如 `HIS-年份-地区-卷标-题号`；不要使用字面示例作为真实 ID。
+4. 选择题四个固定选项位置；单选 answer 为 0–3（A–D），多选为四位 bit mask（A=1、B=2、C=4、D=8，正确项相加）。填空 options=[]、answer=null，提供 reference 或原卷答案页；按现有 App 自评。OCR 部分缺失须标出 textStatus、optionMissing/optionImage 及原卷。
+5. 源文件明确年级、学期时才写 `grade`: 7/8/9、`semester`: 七上/七下/八上/八下/九上/九下、`semesterChapter`；保留题源、答案出处、OCR 状态和材料。缺少可靠信息不猜测。
+6. 原卷在 shared.json 的 papers 中使用唯一键及现有 qfile/afile/start/end/astart/aend 结构，配图保存在 assets/<folder>/<三位页码>.webp。新卷不覆盖旧资产。原卷图默认隐藏；新增路径由构建器自动附加到 Service Worker 缓存清单。
+7. `dedupmap` 是历史 ID 及选项映射，不可删除或覆盖，也不可使用 alias ID 创建新题。对于疑似同题，先人工复核，保留原题及出处，不自动删除已发布 ID。
+
+## 构建与上线
+
+```bash
+python3 scripts/build_bank.py --write
+python3 scripts/build_bank.py --check
+python3 tests/test_build_bank.py
+node tests/compatibility.test.cjs
+node tests/rewards.test.cjs
+node tests/multisubject.test.cjs
+```
+
+- `--write` 验证所有源文件，再生成 bank.json、HTML 内嵌 JSON、追加新 ID 到 question-order.json、新原卷文件到 sw.js FILES。生成内容可重复构建；仅在发生差异时写入。
+- `--check` 同样执行构建验证，不改文件；生成内容过时即失败。GitHub Actions 在发布前强制执行。
+- 对题目 ID 冲突、疑似文本重复（包括选项顺序不同、空格差异）、题型/答案编码、学科归属、原卷/配图引用、去重映射、缺失已发布 ID 和生成产物不一致进行检查。含不同原图的题不因为文字相同而自动合并。此检查不能替代教学内容和正确答案人工审核。
+- 运行时内容改变后更新 sw.js 的 CACHE 版本，提交源文件和构建产物；勿手改 bank.json 或 index.html 中三个内嵌 JSON。页面 UI 与普通脚本仍可正常编辑。
+- 学习记录只同步原有 Supabase 答题事件，题库源文件不包含任何用户学习记录或密码。

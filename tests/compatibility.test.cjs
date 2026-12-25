@@ -17,6 +17,12 @@ const catalogIds=new Set(bank.questions.map(q=>q.id));
 const verifyBank=(previous,current)=>{
   const map=new Map(current.questions.map(q=>[q.id,q]));
   assert.equal(map.size,current.questions.length,"Duplicate active question IDs");
+  // Append only: published question order is stable across modular builds.
+  assert.deepEqual(current.questions.slice(0,previous.questions.length).map(q=>q.id),previous.questions.map(q=>q.id),"Published question ordering changed or old ID removed");
+  for(const [id,paper] of Object.entries(previous.papers||{})){
+    assert.deepEqual(current.papers?.[id],paper,"Published original-paper metadata changed: "+id);
+  }
+
   for(const q of previous.questions){
     const n=map.get(q.id);
     assert.ok(n,"Published question removed or renamed: "+q.id);

@@ -22,3 +22,10 @@
 - 学科元数据使用源文件实际年级/学期，未知项留空并显示“未标注”。新题 ID 全局唯一，建议使用学科缩写前缀；新原卷及资源路径不得覆盖历史原卷。
 - 新学科没有内置题库时可保持 disabled，已有题目的学科仍应显示；不要伪造题目或考试日期。学科配置、题库、离线缓存清单及发布打包必须同步更新。
 - 每次发布增加 `node tests/multisubject.test.cjs` 测试；多学科共用原数据格式及打卡奖励，不重置历史记录。
+
+## V11 模块化题库构建
+
+- 正式题库以 `banks/<学科ID>.json`、`banks/shared.json` 为唯一维护源；学科在 `subjects.js` 配置 `questionBank`。不要手工编辑生成的 bank.json 和 index.html 内嵌题库 JSON。
+- `banks/question-order.json` 固定已发布题目顺序；新题由构建器追加，严禁删除旧 ID、重排或直接改历史别名/原卷元数据。详见 `banks/README.md`。
+- 编辑源文件后运行 `python3 scripts/build_bank.py --write`；再执行 `python3 scripts/build_bank.py --check`、`python3 tests/test_build_bank.py` 和既有 Node.js 三组回归测试。构建器检测内容疑似重复时不自行删除历史题；先人工确认并处理新题。
+- 构建器补充新原卷资源缓存条目；发布前仍须更新 SW CACHE 版本。CI 不能跳过生成产物一致性检查。

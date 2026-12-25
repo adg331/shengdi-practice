@@ -123,7 +123,8 @@ const SUBJECTS = Object.freeze([
       "光合作用": 6,
       "显微镜与细胞": 2,
       "传染病与免疫": 12
-    }
+    },
+    "questionBank": "banks/biology.json"
   },
   {
     "id": "geography",
@@ -264,7 +265,8 @@ const SUBJECTS = Object.freeze([
       "中国的自然资源": 14,
       "区域差异与区域发展": 16,
       "地图与地形": 1
-    }
+    },
+    "questionBank": "banks/geography.json"
   },
   {
     "id": "history",
@@ -278,6 +280,7 @@ const SUBJECTS = Object.freeze([
     "exam": null,
     "chapters": [],
     "legacyQuestionLessons": [],
-    "topicLessons": {}
+    "topicLessons": {},
+    "questionBank": "banks/history.json"
   }
 ].map(Object.freeze));

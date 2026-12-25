@@ -10,7 +10,7 @@
 - 含来源注明的原卷、模拟卷及补充练习。AI 推导或编写的参考答案在应用中标记。
 - Supabase 公开连接配置仅包含项目 URL 与 Publishable key。用户密码、管理员密钥及个人答题记录不在仓库内。
 
-托管方式：GitHub Pages（main 分支根目录）。应用更新时请同步更新 Service Worker 的缓存版本。
+托管方式：GitHub Pages（GitHub Actions 验证后部署站点）。应用更新时请同步更新 Service Worker 的缓存版本。
 
 ### 文字优先版
 
@@ -23,3 +23,7 @@
 - 收藏进度由既有同步答题记录确定，无新增数据表、无额外云端权限；暂不支持选择心愿卡改变解锁顺序，保证多设备最终集合一致。
 - 枪械实物照片沿用 [yan/geo](https://github.com/adg331/yan) 的原图，逐张作者、许可证与原始来源保留在 `assets/rewards/credits.json` 及收藏卡详情中，仅用于静态图鉴。
 - 打卡音乐为用户提供并确认具有公开发布授权的 MP3 中的 63–78 秒节选（上传文件标题 Takediskrush（嘉豪进行曲），艺人标签 Syn King）；片段淡入淡出、降低音量，存于 `assets/rewards/checkin.mp3`，PWA 离线缓存支持。设备静音设置仅存本机。只有本机当天首次达标会自动弹出和尝试播放；同步历史记录不补播。若设备限制自动播放，可在弹层中主动播放。
+
+### 升级与发布保护
+
+仓库的 [AGENTS.md](AGENTS.md) 和 [MIGRATIONS.md](MIGRATIONS.md) 约束题目 ID、数据向下兼容及已获奖励保护。每次准备发布，运行 `node tests/compatibility.test.cjs` 和 `node tests/rewards.test.cjs`；GitHub Actions 自动对比原始基线与最新已发布版本，失败不部署，成功才生成发布标签。奖励规则按北京时间生效日期追加，保留历史规则。

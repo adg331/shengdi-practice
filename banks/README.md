@@ -1,4 +1,4 @@
-# 多学科题库维护规范（V11）
+# 多学科题库维护规范（V12）
 
 本目录是正式题库的唯一维护源；发布站点继续使用构建产物 `bank.json` 和 `index.html` 内嵌题库，无需额外网络请求或改变 PWA 数据库。
 
@@ -6,7 +6,7 @@
 |---|---|
 | biology.json | 生物学科题目 |
 | geography.json | 地理学科题目 |
-| history.json | 历史学科题目（V11 为预留空库） |
+| history.json | 历史学科题目（含八上 21 课原创练习） |
 | shared.json | 全局原卷元数据、题库描述、历史去重/选项映射 |
 | question-order.json | 已发布题目稳定排列；新题自动追加，不手工重排 |
 
@@ -36,3 +36,5 @@ node tests/multisubject.test.cjs
 - 对题目 ID 冲突、疑似文本重复（包括选项顺序不同、空格差异）、题型/答案编码、学科归属、原卷/配图引用、去重映射、缺失已发布 ID 和生成产物不一致进行检查。含不同原图的题不因为文字相同而自动合并。此检查不能替代教学内容和正确答案人工审核。
 - 运行时内容改变后更新 sw.js 的 CACHE 版本，提交源文件和构建产物；勿手改 bank.json 或 index.html 中三个内嵌 JSON。页面 UI 与普通脚本仍可正常编辑。
 - 学习记录只同步原有 Supabase 答题事件，题库源文件不包含任何用户学习记录或密码。
+
+V12 原创历史题 ID 为 HIS-G8A-L01-001 至 HIS-G8A-L21-012（逐课编号）；标注 `kind`、`knowledgePoint`、`sourcePages`、`answerOrigin` 和解释，区分原创练习与真题，不发布原始 PDF。

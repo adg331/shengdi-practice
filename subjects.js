@@ -271,14 +271,99 @@ const SUBJECTS = Object.freeze([
   {
     "id": "history",
     "name": "历史",
-    "enabled": false,
+    "enabled": true,
     "mark": "史",
     "style": "history",
     "lessonOrder": 3,
     "legacyPrefix": null,
     "lessonHome": null,
     "exam": null,
-    "chapters": [],
+    "chapters": [
+      [
+        "第01课 鸦片战争",
+        null
+      ],
+      [
+        "第02课 第二次鸦片战争",
+        null
+      ],
+      [
+        "第03课 太平天国运动",
+        null
+      ],
+      [
+        "第04课 洋务运动和边疆危机",
+        null
+      ],
+      [
+        "第05课 甲午中日战争与列强瓜分中国狂潮",
+        null
+      ],
+      [
+        "第06课 戊戌变法",
+        null
+      ],
+      [
+        "第07课 义和团运动和八国联军侵华",
+        null
+      ],
+      [
+        "第08课 中国同盟会",
+        null
+      ],
+      [
+        "第09课 辛亥革命",
+        null
+      ],
+      [
+        "第10课 帝制复辟与军阀割据",
+        null
+      ],
+      [
+        "第11课 五四运动",
+        null
+      ],
+      [
+        "第12课 中国共产党诞生",
+        null
+      ],
+      [
+        "第13课 国共合作与北伐战争",
+        null
+      ],
+      [
+        "第14课 毛泽东开辟井冈山道路",
+        null
+      ],
+      [
+        "第15课 中国工农红军长征与遵义会议",
+        null
+      ],
+      [
+        "第16课 从九一八事变到西安事变",
+        null
+      ],
+      [
+        "第17课 七七事变与全民族抗战",
+        null
+      ],
+      [
+        "第18课 全民族抗战中的正面战场与敌后战场",
+        null
+      ],
+      [
+        "第19课 抗日战争的胜利",
+        null
+      ],
+      [
+        "第20课 国民党挑起内战",
+        null
+      ],
+      [
+        "第21课 人民解放战争的胜利",
+        null
+      ]
+    ],
     "legacyQuestionLessons": [],
     "topicLessons": {},
     "questionBank": "banks/history.json"

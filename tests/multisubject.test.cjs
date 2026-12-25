@@ -39,6 +39,46 @@ assert.ok(run('filteredBank().every(q=>q.semester==="八上")'));
 click({picksubject:"生物"});
 assert.equal(run('gradeFilter'),"全部");assert.equal(run('semesterFilter'),"全部");
 assert.ok(run('filteredBank().every(q=>q.subject==="生物")'));
+// V12 protected original history batch (future new questions may be appended).
+const hcfg=json('subjectConfig("历史")');
+assert.equal(hcfg.enabled,true);
+const hmap=new Map(history.map(q=>[q.id,q]));
+const singles=[0,0,0,0];
+for(let l=1;l<=21;l++){
+  const prefix="HIS-G8A-L"+String(l).padStart(2,"0")+"-";
+  const chapter=hcfg.chapters.find(([title])=>title.startsWith("第"+String(l).padStart(2,"0")+"课 "));
+  assert.ok(chapter,"lesson "+l);
+  assert.equal(chapter[1],null);
+  for(let n=1;n<=12;n++){
+    const q=hmap.get(prefix+String(n).padStart(3,"0"));
+    assert.ok(q,prefix+n);
+    assert.equal(q.topic,chapter[0]);assert.equal(q.semesterChapter,chapter[0]);
+    assert.equal(q.grade,8);assert.equal(q.semester,"八上");
+    assert.equal(q.kind,"八上历史重点知识专项");
+    assert.match(q.answerOrigin,/非真题/);
+    assert.ok(q.source.includes(l<=12?"八上1-12课重点知识.pdf":"八上13-21课重点知识.pdf"));
+    const pages=q.sourcePages.split("-").map(Number);
+    assert.ok(pages.every(v=>Number.isInteger(v)&&v>=1&&v<=(l<=12?15:11)));
+    assert.ok(q.knowledgePoint&&q.explanation&&q.prompt);
+    if(n<=8){assert.equal(q.type,"single");assert.ok(Number.isInteger(q.answer)&&q.answer>=0&&q.answer<4);singles[q.answer]++;}
+    else if(n===9){assert.equal(q.type,"multi");assert.ok([3,5,6,9,10,12].includes(q.answer));}
+    else {assert.equal(q.type,"fill");assert.equal(q.answer,null);assert.ok(q.reference);assert.match(q.prompt,/____/);}
+    if(n<=9)assert.equal(new Set(q.options).size,4);
+    else assert.equal(q.options.length,0);
+  }
+}
+assert.deepEqual(singles,[42,42,42,42]);
+click({picksubject:"历史"});change("gradeFilter","八年级");change("semesterFilter","八上");change("kindFilter","八上历史重点知识专项");
+assert.ok(run('filteredBank().length>=252'));
+change("topic",hcfg.chapters[0][0]);
+assert.ok(run('filteredBank().length>=12&&filteredBank().every(q=>q.topic==='+JSON.stringify(hcfg.chapters[0][0])+')'));
+run('lessonSubject="历史";page="lessons";render()');
+assert.match(nodes["#main"].innerHTML,/第01课 鸦片战争/);
+assert.match(nodes["#main"].innerHTML,/第21课 人民解放战争的胜利/);
+click({chapter:hcfg.chapters[0][0]});
+assert.equal(run('activeQ().subject'),"历史");
+assert.equal(run('activeQ().topic'),hcfg.chapters[0][0]);
+console.log("PASS V12: original 252-question history batch, 21 chapters, metadata and answer formats, UI filters and lesson launch.");
 const fixture=[
  {id:"COMPAT-HIS-SINGLE",subject:"历史",grade:8,semester:"八上",semesterChapter:"合成历史章节",topic:"合成历史知识点",type:"single",prompt:"合成历史选择题（测试）",options:["甲","乙","丙","丁"],answer:0},
  {id:"COMPAT-HIS-FILL",subject:"历史",grade:7,semester:"七下",semesterChapter:"合成历史填空章节",topic:"合成历史填空",type:"fill",prompt:"合成历史填空题（测试）",reference:"合成参考答案"}

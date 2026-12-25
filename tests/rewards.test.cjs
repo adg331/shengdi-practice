@@ -10,6 +10,7 @@ function dialog(){const handlers={},status={textContent:""};return {open:false,i
 const document={querySelector:s=>nodes[s]||null,querySelectorAll:()=>[],createElement:()=>dialog(),body:{appendChild:d=>dialogs.push(d)},addEventListener:(k,fn)=>(events[k]||=[]).push(fn)};
 const ctx={Date:Clock,console,document,window:{scrollTo:()=>{}},Audio:FakeAudio,localStorage:{getItem:k=>storage.has(k)?storage.get(k):null,setItem:(k,v)=>storage.set(k,v)},syncSchedule:()=>{},syncMini:()=>"",syncPanel:()=>"",syncBinding:null,confirm:()=>true};
 vm.createContext(ctx);
+vm.runInContext(fs.readFileSync(path.join(root,"subjects.js"),"utf8"),ctx);
 vm.runInContext(fs.readFileSync(path.join(root,"rewards.js"),"utf8"),ctx);
 const script=html.match(/<script>\s*"use strict";([\s\S]*?)<\/script>/)[1].replace(/load\(\)\.then\(\(\)=>\{if\(migrateState\(\)\)save\(\);syncInit\(\);render\(\)\}\);/,"");
 vm.runInContext(script,ctx);

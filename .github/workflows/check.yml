@@ -28,6 +28,8 @@ jobs:
         run: |
           node tests/compatibility.test.cjs
           node tests/rewards.test.cjs
+          node tests/multisubject.test.cjs
+          node --check subjects.js
           node --check rewards.js
           node --check sync.js
           node --check sw.js
@@ -35,7 +37,7 @@ jobs:
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         run: |
           mkdir -p _site
-          cp index.html bank.json rewards.js sync.js sync-config.js sw.js manifest.webmanifest icon-*.png .nojekyll README.md 使用说明.md _site/
+          cp index.html bank.json subjects.js rewards.js sync.js sync-config.js sw.js manifest.webmanifest icon-*.png .nojekyll README.md 使用说明.md _site/
           cp -R assets _site/assets
           test -s _site/index.html
       - uses: actions/upload-pages-artifact@v4

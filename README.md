@@ -27,3 +27,7 @@
 ### 升级与发布保护
 
 仓库的 [AGENTS.md](AGENTS.md) 和 [MIGRATIONS.md](MIGRATIONS.md) 约束题目 ID、数据向下兼容及已获奖励保护。每次准备发布，运行 `node tests/compatibility.test.cjs` 和 `node tests/rewards.test.cjs`；GitHub Actions 自动对比原始基线与最新已发布版本，失败不部署，成功才生成发布标签。奖励规则按北京时间生效日期追加，保留历史规则。
+
+### V10 多学科平台化
+
+保留生地练名称、同一 URL 和 1,734 道原题。学科由 `subjects.js` 统一定义，首页、专项练习、错题本、学习报告、章节讲练按配置生成，并增加年级及学期筛选（缺失元数据标为“未标注”）。历史学科已注册但暂无内置题，用户自行导入符合格式的历史题时可练习；正式历史题库将在后续版本发布。每日 20 道不同题目仍按全科累计，数据库结构未改动。新增多学科回归测试：`node tests/multisubject.test.cjs`。

@@ -20,6 +20,7 @@ const verifyBank=(previous,current)=>{
   for(const q of previous.questions){
     const n=map.get(q.id);
     assert.ok(n,"Published question removed or renamed: "+q.id);
+    assert.equal(n.subject,q.subject,"Published subject changed: "+q.id);
     assert.equal(n.type,q.type,"Published question type changed: "+q.id);
     assert.deepEqual(n.answer,q.answer,"Published answer encoding changed: "+q.id);
     // Detect an exact permutation of the old options. Copy-editing option text remains allowed.
@@ -43,14 +44,14 @@ assert.deepEqual(fromJSON(html,"dedupmap"),bank.dedupmap,"Embedded dedup map dif
 const paths=JSON.parse(sw.match(/const FILES=(\[[\s\S]*?\]);/)[1]);
 assert.equal(new Set(paths).size,paths.length,"Duplicate offline cache entries");
 for(const name of paths)assert.ok(fs.existsSync(path.join(root,name)),"Offline resource missing: "+name);
-for(const name of ["./","./index.html","./rewards.js","./sync.js","./sync-config.js","./assets/rewards/checkin.mp3"])assert.ok(paths.includes(name),"Required offline resource missing from manifest: "+name);
-const runtime=/^(index\.html|bank\.json|rewards\.js|sync\.js|sync-config\.js|manifest\.webmanifest|icon-[^/]+|assets\/)/;
+for(const name of ["./","./index.html","./subjects.js","./rewards.js","./sync.js","./sync-config.js","./assets/rewards/checkin.mp3"])assert.ok(paths.includes(name),"Required offline resource missing from manifest: "+name);
+const runtime=/^(index\.html|bank\.json|subjects\.js|rewards\.js|sync\.js|sync-config\.js|manifest\.webmanifest|icon-[^/]+|assets\/)/;
 const diff=git(["diff","--name-only",base,"--"]).split("\n").filter(Boolean);
 if(diff.some(f=>runtime.test(f))){
   const getCache=s=>s.match(/const CACHE="([^"]+)"/)[1];
   assert.notEqual(getCache(sw),getCache(old(base,"sw.js")),"Runtime update requires a new Service Worker cache version");
 }
-assert.ok(!/indexedDB\.deleteDatabase\s*\(|localStorage\.clear\s*\(/.test(html+read("sync.js")+read("rewards.js")+sw),"Destructive user-storage operation found");
+assert.ok(!/indexedDB\.deleteDatabase\s*\(|localStorage\.clear\s*\(/.test(html+read("subjects.js")+read("sync.js")+read("rewards.js")+sw),"Destructive user-storage operation found");
 function makeRuntime(source,{fixture=null,fallback=false}={}){
   const nodes={},events={},storage=new Map(),openCalls=[],writes=[];
   for(const id of ["builtin","papers","dedupmap"])nodes["#"+id]={textContent:JSON.stringify(fromJSON(source.html,id))};
@@ -73,6 +74,7 @@ function makeRuntime(source,{fixture=null,fallback=false}={}){
       queueMicrotask(()=>fallback?r.onerror?.():r.onsuccess?.());return r;}}
   };
   vm.createContext(context);
+  if(source.subjects)vm.runInContext(source.subjects,context,{filename:"subjects.js"});
   vm.runInContext(source.rewards,context,{filename:"rewards.js"});
   vm.runInContext(source.sync,context,{filename:"sync.js"});
   const inline=source.html.match(/<script>\s*"use strict";([\s\S]*?)<\/script>/)[1];
@@ -90,8 +92,8 @@ const fixture={schema:1,imported:[importQ],attempts:[
   attempt(qMulti.id,3,false,start+2000),attempt(qFill.id,"合成填空答案",false,start+3000,true),
   attempt(alias,0,true,start+4000),attempt(importQ.id,0,true,start+5000)
 ]};
-const latestSource={html,rewards:read("rewards.js"),sync:read("sync.js")};
-const sourceAt=ref=>({html:old(ref,"index.html"),rewards:old(ref,"rewards.js"),sync:old(ref,"sync.js")});
+const latestSource={html,subjects:read("subjects.js"),rewards:read("rewards.js"),sync:read("sync.js")};
+const sourceAt=ref=>{const h=old(ref,"index.html");return {html:h,subjects:h.includes('src="./subjects.js"')?old(ref,"subjects.js"):null,rewards:old(ref,"rewards.js"),sync:old(ref,"sync.js")}};
 const defaultV1=[{version:1,from:"2026-12-24",target:20}];
 const getRules=x=>clone(x.run('typeof REWARD_RULES==="undefined"?'+JSON.stringify(defaultV1)+':REWARD_RULES'));
 const candidate=makeRuntime(latestSource),rules=getRules(candidate);
@@ -110,6 +112,12 @@ function verifyRules(prior,current,checkFuture=false,today=new Date(Date.now()+8
   }
 }
 const prev=makeRuntime(sourceAt(base));
+const currentSubjects=clone(candidate.run("SUBJECTS.map(s=>({id:s.id,name:s.name}))"));
+assert.equal(new Set(currentSubjects.map(s=>s.id)).size,currentSubjects.length,"Duplicate subject ID");
+assert.equal(new Set(currentSubjects.map(s=>s.name)).size,currentSubjects.length,"Duplicate subject name");
+for(const name of new Set(bank.questions.map(q=>q.subject))) assert.ok(currentSubjects.some(s=>s.name===name),"Unregistered question subject: "+name);
+if(sourceAt(base).subjects)for(const oldSubject of clone(prev.run("SUBJECTS.map(s=>({id:s.id,name:s.name}))")))assert.ok(currentSubjects.some(s=>s.id===oldSubject.id&&s.name===oldSubject.name),"Released subject removed or renamed: "+oldSubject.id);
+
 verifyRules(defaultV1,rules);
 verifyRules(getRules(prev),rules,true);
 const oldCatalog=prev.run('JSON.stringify(REWARD_CATALOG.map(c=>c.id))');

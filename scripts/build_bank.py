@@ -102,6 +102,11 @@ def validate_question(q, subject, papers):
             target = q.get("reference") if typ == "fill" else opts[answer] if typ == "single" else None
             require(isinstance(target, str) and target.lower() in words, f"{ident}: answer missing from word family")
             require(typ in ("single", "fill") and (typ != "fill" or "grading" in q), f"{ident}: word formation needs single choice or exact fill grading")
+        if q["skillCategory"] == "重点短语":
+            require(typ == "single" and "grading" not in q, f"{ident}: key phrases must use single-choice grading")
+            require(isinstance(q.get("phraseMeaning"), str) and q["phraseMeaning"].strip(), f"{ident}: missing phrase meaning")
+            require(q.get("phraseExerciseType") in ("语境短语选择", "固定搭配选择", "易混短语辨析", "中英文释义选择"), f"{ident}: invalid phrase exercise type")
+            require(isinstance(q.get("explanation"), str) and q["explanation"].strip(), f"{ident}: missing phrase explanation")
     if "grading" in q:
         require(subject == "英语" and typ == "fill", f"{ident}: grading is limited to English fill")
         g = q["grading"]

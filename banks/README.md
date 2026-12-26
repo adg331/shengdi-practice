@@ -1,4 +1,4 @@
-# 多学科题库维护规范（V14）
+# 多学科题库维护规范（V15）
 
 本目录是正式题库的唯一维护源；发布站点继续使用构建产物 `bank.json` 和 `index.html` 内嵌题库，无需额外网络请求或改变 PWA 数据库。
 
@@ -7,7 +7,7 @@
 | biology.json | 生物学科题目 |
 | geography.json | 地理学科题目 |
 | history.json | 历史学科题目（含八上 21 课原创练习） |
-| english.json | 八上英语词形变换原创专项（240 题） |
+| english.json | 八上英语词形变换（240 题）及重点短语（290 题）原创专项 |
 | shared.json | 全局原卷元数据、题库描述、历史去重/选项映射 |
 | question-order.json | 已发布题目稳定排列；新题自动追加，不手工重排 |
 
@@ -31,6 +31,7 @@ node tests/compatibility.test.cjs
 node tests/rewards.test.cjs
 node tests/multisubject.test.cjs
 node tests/english.test.cjs
+node tests/phrases.test.cjs
 ```
 
 - `--write` 验证所有源文件，再生成 bank.json、HTML 内嵌 JSON、追加新 ID 到 question-order.json、新原卷文件到 sw.js FILES。生成内容可重复构建；仅在发生差异时写入。
@@ -43,3 +44,6 @@ V12 原创历史题 ID 为 HIS-G8A-L01-001 至 HIS-G8A-L21-012（逐课编号）
 
 
 V14 英语使用 ENG-G8A-U01-001 等 ID（逐单元编号），`skillCategory` 标识专项，`knowledgePoint` 标识源词族，`wordFamily` 提供带词性/含义的对照列表（提交后展示）。自动填空使用 `grading: {"mode":"exact","accepted":["organization","organisation"],"caseSensitive":false}`，首个允许答案必须与 reference 相同，只有一个空；choice 仍以用户原始输入字符串存储，self=false。已发布 grading 不得静默调整。未配置 grading 的既有填空保持自评。此规则只用于正式内置题库；本机自定义导入仍按原格式自评。
+
+
+V15 重点短语使用独立 ENG-G8A-PH-U01-001 等 ID，`skillCategory: "重点短语"`，`knowledgePoint` 为标准短语，`phraseMeaning` 为中文含义，`phraseExerciseType` 为四类练习侧重点之一。所有题均用 `type: "single"`，无 `grading`，提交后展示完整短语及释义。原词形变换保持 168 单选、72 自动填空。源材料原 PDF 不随题库发布，题目注明来源页码及原创性质。

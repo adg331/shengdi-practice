@@ -32,6 +32,7 @@ jobs:
           node tests/rewards.test.cjs
           node tests/multisubject.test.cjs
           node tests/english.test.cjs
+          node tests/phrases.test.cjs
           node --check subjects.js
           node --check rewards.js
           node --check sync.js

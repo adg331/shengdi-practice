@@ -129,6 +129,18 @@ class BuilderTests(unittest.TestCase):
         with self.assertRaisesRegex(builder.BankError, "limited to English"):
             builder.validate_question({**q, "subject":"历史"}, "历史", {})
 
+    def test_english_phrase_contract(self):
+        q = {**self.his, "id":"ENG-PH-TEST", "subject":"英语", "type":"single",
+             "prompt":"Please wait ____ me.", "options":["for","of","at","with"], "answer":0,
+             "skillCategory":"重点短语", "knowledgePoint":"wait for",
+             "phraseMeaning":"等待", "phraseExerciseType":"固定搭配选择",
+             "explanation":"wait for + 等待对象。"}
+        builder.validate_question(q, "英语", {})
+        for override in [{"phraseMeaning":""}, {"phraseExerciseType":"填空"}, {"explanation":""},
+                         {"type":"fill","options":[],"answer":None,"reference":"for"}]:
+            with self.subTest(override=override), self.assertRaises(builder.BankError):
+                builder.validate_question({**q, **override}, "英语", {})
+
     def test_duplicate_json_key_rejected(self):
         with self.assertRaisesRegex(builder.BankError, "duplicate JSON object key"):
             builder.parse('{"id":1,"id":2}')

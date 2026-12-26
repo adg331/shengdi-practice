@@ -29,6 +29,7 @@ const verifyBank=(previous,current)=>{
     assert.equal(n.subject,q.subject,"Published subject changed: "+q.id);
     assert.equal(n.type,q.type,"Published question type changed: "+q.id);
     assert.deepEqual(n.answer,q.answer,"Published answer encoding changed: "+q.id);
+    assert.deepEqual(n.grading,q.grading,"Published grading contract changed: "+q.id);
     // Detect an exact permutation of the old options. Copy-editing option text remains allowed.
     if(q.type!=="fill"&&Array.isArray(q.options)&&Array.isArray(n.options)&&JSON.stringify(q.options)!==JSON.stringify(n.options))
       assert.notDeepEqual([...q.options].sort(),[...n.options].sort(),"Published option positions reordered: "+q.id);

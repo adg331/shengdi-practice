@@ -91,6 +91,26 @@ def validate_question(q, subject, papers):
         # OCR gaps/figure options are only allowed if the original paper is linked and the problem is explicitly marked.
         if len(set(opts)) != 4 or any(not o.strip() for o in opts):
             require(q.get("paper") and (q.get("optionImage") or q.get("optionMissing")) and q.get("textStatus"), f"{ident}: incomplete or repeated options must carry a marked original-paper reference")
+    if subject == "英语":
+        require(q.get("skillCategory") in ("词形变换", "重点短语", "典型句式", "语法专项"), f"{ident}: invalid English skill category")
+        require(isinstance(q.get("knowledgePoint"), str) and q["knowledgePoint"].strip(), f"{ident}: missing knowledge point")
+        if q["skillCategory"] == "词形变换":
+            family = q.get("wordFamily")
+            require(isinstance(family, list) and 3 <= len(family) <= 30 and all(isinstance(x, dict) and isinstance(x.get("word"), str) and x["word"].strip() and isinstance(x.get("description"), str) and x["description"].strip() for x in family), f"{ident}: invalid word family")
+            words = [x["word"].lower() for x in family]
+            require(len(set(words)) == len(words), f"{ident}: duplicate word family entry")
+            target = q.get("reference") if typ == "fill" else opts[answer] if typ == "single" else None
+            require(isinstance(target, str) and target.lower() in words, f"{ident}: answer missing from word family")
+            require(typ in ("single", "fill") and (typ != "fill" or "grading" in q), f"{ident}: word formation needs single choice or exact fill grading")
+    if "grading" in q:
+        require(subject == "英语" and typ == "fill", f"{ident}: grading is limited to English fill")
+        g = q["grading"]
+        require(isinstance(g, dict) and g.get("mode") == "exact" and type(g.get("caseSensitive")) is bool, f"{ident}: invalid exact grading contract")
+        accepted = g.get("accepted")
+        require(isinstance(accepted, list) and 1 <= len(accepted) <= 10 and all(isinstance(a, str) and re.fullmatch(r"[A-Za-z]+(?:[-' ][A-Za-z]+)*", a) for a in accepted), f"{ident}: invalid accepted answers")
+        norm = accepted if g["caseSensitive"] else [a.lower() for a in accepted]
+        require(len(set(norm)) == len(norm), f"{ident}: duplicate accepted answers")
+        require(q.get("reference") == accepted[0] and q["prompt"].count("____") == 1 and not q.get("paper"), f"{ident}: exact grading needs matching reference and one blank")
     if "grade" in q:
         require(type(q["grade"]) is int and q["grade"] in (7, 8, 9), f"{ident}: invalid grade")
     if "semester" in q:

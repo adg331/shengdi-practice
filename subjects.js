@@ -367,5 +367,53 @@ const SUBJECTS = Object.freeze([
     "legacyQuestionLessons": [],
     "topicLessons": {},
     "questionBank": "banks/history.json"
+  },
+  {
+    "id": "english",
+    "name": "英语",
+    "enabled": true,
+    "mark": "英",
+    "style": "eng",
+    "lessonOrder": 4,
+    "legacyPrefix": "ENG",
+    "lessonHome": null,
+    "exam": null,
+    "chapters": [
+      [
+        "Unit 1 · Look it up!",
+        null
+      ],
+      [
+        "Unit 2 · Amazing numbers",
+        null
+      ],
+      [
+        "Unit 3 · Our digital lives",
+        null
+      ],
+      [
+        "Unit 4 · Inventions",
+        null
+      ],
+      [
+        "Unit 5 · Going on an exchange trip",
+        null
+      ],
+      [
+        "Unit 6 · Wisdom counts",
+        null
+      ],
+      [
+        "Unit 7 · The secret of memory",
+        null
+      ],
+      [
+        "Unit 8 · Pets and us",
+        null
+      ]
+    ],
+    "legacyQuestionLessons": [],
+    "topicLessons": {},
+    "questionBank": "banks/english.json"
   }
 ].map(Object.freeze));

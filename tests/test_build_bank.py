@@ -107,6 +107,28 @@ class BuilderTests(unittest.TestCase):
         with self.assertRaisesRegex(builder.BankError, "fill needs"):
             builder.assemble(self.root)
 
+    def test_english_grading(self):
+        q = {**self.his, "id":"ENG-TEST", "subject":"英语", "type":"fill",
+             "prompt":"The ____ (organize) is helpful.", "options":[], "answer":None,
+             "skillCategory":"词形变换", "knowledgePoint":"organize",
+             "wordFamily":[{"word":word, "description":"test"} for word in ["organize","organization","organized"]],
+             "reference":"organization", "grading":{"mode":"exact","accepted":["organization","organisation"],"caseSensitive":False}}
+        builder.validate_question(q, "英语", {})
+        for grading in [
+            {"mode":"exact","accepted":[],"caseSensitive":False},
+            {"mode":"exact","accepted":["organization","ORGANIZATION"],"caseSensitive":False},
+            {"mode":"exact","accepted":["organization"],"caseSensitive":0},
+            {"mode":"fuzzy","accepted":["organization"],"caseSensitive":False},
+            {"mode":"exact","accepted":["organization "],"caseSensitive":False},
+        ]:
+            with self.subTest(grading=grading), self.assertRaises(builder.BankError):
+                builder.validate_question({**q, "grading":grading}, "英语", {})
+        for overrides in [{"prompt":"____ and ____"}, {"reference":"organisation"}, {"skillCategory":"invalid"}, {"wordFamily":[]}, {"grading":None}]:
+            with self.subTest(overrides=overrides), self.assertRaises(builder.BankError):
+                builder.validate_question({**q, **overrides}, "英语", {})
+        with self.assertRaisesRegex(builder.BankError, "limited to English"):
+            builder.validate_question({**q, "subject":"历史"}, "历史", {})
+
     def test_duplicate_json_key_rejected(self):
         with self.assertRaisesRegex(builder.BankError, "duplicate JSON object key"):
             builder.parse('{"id":1,"id":2}')

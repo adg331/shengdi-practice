@@ -1,4 +1,4 @@
-# 多学科题库维护规范（V12）
+# 多学科题库维护规范（V14）
 
 本目录是正式题库的唯一维护源；发布站点继续使用构建产物 `bank.json` 和 `index.html` 内嵌题库，无需额外网络请求或改变 PWA 数据库。
 
@@ -7,6 +7,7 @@
 | biology.json | 生物学科题目 |
 | geography.json | 地理学科题目 |
 | history.json | 历史学科题目（含八上 21 课原创练习） |
+| english.json | 八上英语词形变换原创专项（240 题） |
 | shared.json | 全局原卷元数据、题库描述、历史去重/选项映射 |
 | question-order.json | 已发布题目稳定排列；新题自动追加，不手工重排 |
 
@@ -15,7 +16,7 @@
 1. 在 `subjects.js` 的 JSON 配置中新增稳定学科 ID 和显示名称，配置 `questionBank: "banks/<学科ID>.json"`。已有的历史学科已经注册。
 2. 维护学科 JSON：根对象为 `{"subject":"历史","questions":[…]}`。仅允许单选 `single`、多选 `multi`、填空 `fill`。
 3. 每题必需字段：`id`（全局唯一）、`subject`、`topic`、`prompt`、`type`、`options`、`answer`、`source`、`kind`。新 ID 推荐学科前缀，如 `HIS-年份-地区-卷标-题号`；不要使用字面示例作为真实 ID。
-4. 选择题四个固定选项位置；单选 answer 为 0–3（A–D），多选为四位 bit mask（A=1、B=2、C=4、D=8，正确项相加）。填空 options=[]、answer=null，提供 reference 或原卷答案页；按现有 App 自评。OCR 部分缺失须标出 textStatus、optionMissing/optionImage 及原卷。
+4. 选择题四个固定选项位置；单选 answer 为 0–3（A–D），多选为四位 bit mask（A=1、B=2、C=4、D=8，正确项相加）。填空 options=[]、answer=null，提供 reference 或原卷答案页；默认按现有 App 自评；只有显式配置精确判分规则的英语填空自动判分。OCR 部分缺失须标出 textStatus、optionMissing/optionImage 及原卷。
 5. 源文件明确年级、学期时才写 `grade`: 7/8/9、`semester`: 七上/七下/八上/八下/九上/九下、`semesterChapter`；保留题源、答案出处、OCR 状态和材料。缺少可靠信息不猜测。
 6. 原卷在 shared.json 的 papers 中使用唯一键及现有 qfile/afile/start/end/astart/aend 结构，配图保存在 assets/<folder>/<三位页码>.webp。新卷不覆盖旧资产。原卷图默认隐藏；新增路径由构建器自动附加到 Service Worker 缓存清单。
 7. `dedupmap` 是历史 ID 及选项映射，不可删除或覆盖，也不可使用 alias ID 创建新题。对于疑似同题，先人工复核，保留原题及出处，不自动删除已发布 ID。
@@ -29,6 +30,7 @@ python3 tests/test_build_bank.py
 node tests/compatibility.test.cjs
 node tests/rewards.test.cjs
 node tests/multisubject.test.cjs
+node tests/english.test.cjs
 ```
 
 - `--write` 验证所有源文件，再生成 bank.json、HTML 内嵌 JSON、追加新 ID 到 question-order.json、新原卷文件到 sw.js FILES。生成内容可重复构建；仅在发生差异时写入。
@@ -38,3 +40,6 @@ node tests/multisubject.test.cjs
 - 学习记录只同步原有 Supabase 答题事件，题库源文件不包含任何用户学习记录或密码。
 
 V12 原创历史题 ID 为 HIS-G8A-L01-001 至 HIS-G8A-L21-012（逐课编号）；标注 `kind`、`knowledgePoint`、`sourcePages`、`answerOrigin` 和解释，区分原创练习与真题，不发布原始 PDF。
+
+
+V14 英语使用 ENG-G8A-U01-001 等 ID（逐单元编号），`skillCategory` 标识专项，`knowledgePoint` 标识源词族，`wordFamily` 提供带词性/含义的对照列表（提交后展示）。自动填空使用 `grading: {"mode":"exact","accepted":["organization","organisation"],"caseSensitive":false}`，首个允许答案必须与 reference 相同，只有一个空；choice 仍以用户原始输入字符串存储，self=false。已发布 grading 不得静默调整。未配置 grading 的既有填空保持自评。此规则只用于正式内置题库；本机自定义导入仍按原格式自评。

@@ -127,7 +127,9 @@ function verifyRules(prior,current,checkFuture=false,today=new Date(Date.now()+8
   assert.deepEqual(current.slice(0,prior.length),prior,"Previously published reward rule rewritten");
   for(let i=0;i<current.length;i++){
     const r=current[i];
-    assert.deepEqual(Object.keys(r).sort(),["from","target","version"]);
+    const expanded=r.mode==="multiple"&&r.catalog==="expanded";
+    assert.deepEqual(Object.keys(r).sort(),expanded?["catalog","from","mode","target","version"]:["from","target","version"]);
+    if(expanded)assert.ok(r.version>1,"Expanded collection requires a new rule version");
     assert.equal(r.version,i+1);
     assert.match(r.from,/^\d{4}-\d\d-\d\d$/);
     assert.equal(new Date(r.from+"T00:00:00Z").toISOString().slice(0,10),r.from,"Invalid reward rule date");
@@ -149,6 +151,12 @@ const oldCatalog=prev.run('JSON.stringify(REWARD_CATALOG.map(c=>c.id))');
 assert.equal(candidate.run('JSON.stringify(REWARD_CATALOG.map(c=>c.id))'),oldCatalog,"Published collectible catalog order changed");
 const cardMap='JSON.stringify(Array.from({length:240},(_,i)=>{let c=rewardCard(i);return [c.id,c.edition,c.editionName]}))';
 assert.equal(candidate.run(cardMap),prev.run(cardMap),"Historical collectible editions or identities changed");
+if(prev.run('typeof REWARD_EXPANDED_CATALOG!=="undefined"')){
+  assert.equal(candidate.run('JSON.stringify(REWARD_EXPANDED_CATALOG)'),prev.run('JSON.stringify(REWARD_EXPANDED_CATALOG)'),"Published V2 catalog or metadata changed");
+  const expandedMap='JSON.stringify(Array.from({length:360},(_,i)=>{let c=rewardExpandedCard(i);return [c.key,c.id,c.edition,c.editionName]}))';
+  assert.equal(candidate.run(expandedMap),prev.run(expandedMap),"Published V2 collectible identity or edition changed");
+}
+
 
 // Prove the guard actually catches destructive changes, rather than just passing the good case.
 const tiny={questions:[{id:"q1",type:"single",answer:0,options:["a","b","c","d"]}],dedupmap:{alias:{id:"q1",choiceMap:[0,1,2,3]}}};

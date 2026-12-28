@@ -91,6 +91,43 @@ assert.ok(bank.filter(q=>/^PAPER-33-03[12]$/.test(q.id)).every(q=>!q.material),"
 const qReflex=bank.find(q=>q.id==="PAPER-22-生物I-029");
 assert.match(qReflex.fillScope,/原答案中和原图标号不符/);
 assert.match(qReflex.reference,/神经中枢.*效应器.*神经冲动.*脊髓/);
+// V21: remaining source-verified fill questions; preserve self-grading, reject
+// the four with unavailable or conflicting evidence.
+const v21Batches=[
+  ["PAPER-16-",{"029":4,"030":6,"031":3,"032":5}],
+  ["PAPER-20-",{"031":5,"033":5,"034":5}],
+  ["PAPER-21-",{"031":5,"032":4,"033":4,"034":5}],
+  ["PAPER-22-生物III-",{"021":3,"022":6,"023":3,"024":5,"025":4}],
+  ["PAPER-14-",{"031":8,"032":8}],
+  ["PAPER-24-",{"031":4,"032":5}],
+  ["PAPER-25-",{"031":6,"032":5}],
+  ["PAPER-26-",{"031":6,"032":4}],
+  ["PAPER-27-",{"031":7}],
+  ["PAPER-28-",{"031":3,"032":2}],
+  ["PAPER-29-",{"031":6,"032":4}],
+  ["TERM26-03-",{"026":9,"027":7,"028":10,"029":5}]
+];
+let v21Count=0;
+for(const [prefix,counts] of v21Batches) for(const [suffix,count] of Object.entries(counts)){
+  const id=prefix+suffix,q=bank.find(q=>q.id===id);
+  assert.ok(q,id);assert.equal(q.textStatus,"manual_checked",id);
+  assert.equal(q.type,"fill",id);assert.equal(q.answer,null,id);
+  assert.deepEqual(q.options,[],id);assert.equal(q.grading,undefined,id);
+  assert.match(q.textOrigin,/对照原卷第.*页图像逐项核对/);
+  assert.match(q.answerOrigin,/原卷参考答案第.*页/);
+  assert.ok(q.reference.trim(),id);
+  assert.equal(q.prompt.match(/____/g).length,count,id);
+  assert.ok(q.fillScope.includes("共"+count+"空"),id);
+  assert.equal(run('practiceEligible(builtin.find(q=>q.id==='+JSON.stringify(id)+'))'),true,id);
+  assert.equal(run('needsSelfGrade(builtin.find(q=>q.id==='+JSON.stringify(id)+'))'),true,id);
+  v21Count++;
+}
+assert.equal(v21Count,33);
+for(const id of ["PAPER-12-034","PAPER-20-032","PAPER-22-生物III-026","PAPER-27-032"]) {
+  assert.ok(expected.includes(id),id+" must remain held until conflicting or missing evidence is resolved");
+}
+assert.match(bank.find(q=>q.id==="PAPER-16-031").fillScope,/呼吸作用与呼吸过程混淆/);
+assert.match(bank.find(q=>q.id==="TERM26-03-027").prompt,/地势特征：____/);
 const q23=repaired.find(q=>q.id.endsWith('023'));
 assert.match(q23.material,/2\.5亿美元/);assert.match(q23.prompt,/阿尔卑斯山峰/);assert.match(q23.reference,/冰岛.*大西洋.*欧盟.*发达.*C、B/);
 assert.ok(!/BAW|SLANG|原卷（4）为简答/.test(q23.prompt));
@@ -152,5 +189,5 @@ assert.equal(run('questionBank().length'),total+20);
 run('state.attempts=questionBank().filter(q=>practiceEligible(q)&&DAILY_GROUPS[1].subjects.includes(q.subject)).map((q,i)=>event(q,true,Date.now()-i));page="home";render()');
 assert.equal(run('dailyGroupPool(DAILY_GROUPS[1],questionBank(),rewardStatus()).length'),0);
 click({act:'daily',dailyGroup:'combined'});assert.equal(run('page'),'home');
-run('page="settings";render()');assert.match(nodes['#main'].innerHTML,/V20 · /);assert.match(nodes['#main'].innerHTML,/道待核对/);
-console.log("PASS V18–V20: quality holds never enter automatic practice/review, repaired source sample eligible and self-graded, original image opt-in, held history/counters/reward preserved, counts and empty-pool behavior.");
+run('page="settings";render()');assert.match(nodes['#main'].innerHTML,/V21 · /);assert.match(nodes['#main'].innerHTML,/道待核对/);
+console.log("PASS V18–V21: quality holds never enter automatic practice/review, repaired source sample eligible and self-graded, original image opt-in, held history/counters/reward preserved, counts and empty-pool behavior.");

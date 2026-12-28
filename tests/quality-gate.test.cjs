@@ -1,0 +1,96 @@
+const fs=require("node:fs"),path=require("node:path"),vm=require("node:vm"),assert=require("node:assert/strict");
+const root=path.resolve(__dirname,".."),html=fs.readFileSync(path.join(root,"index.html"),"utf8");
+const nodes={};for(const id of ["builtin","papers","dedupmap"]){nodes["#"+id]={textContent:html.match(new RegExp('<script type="application/json" id="'+id+'">([\\s\\S]*?)</script>'))[1]}}
+nodes["#main"]={innerHTML:""};
+const events={},storage=new Map(),dialogs=[],audioCalls=[];
+let fixed=Date.parse("2026-12-29T08:00:00Z");
+class Clock extends Date{constructor(...a){super(...(a.length?a:[fixed]))}static now(){return fixed}}
+class FakeAudio{constructor(src){this.src=src;this.currentTime=0}play(){audioCalls.push(this.src);return Promise.resolve()}pause(){}}
+function dialog(){const handlers={},status={textContent:""};return {open:false,innerHTML:"",setAttribute(k){if(k==="open")this.open=true},showModal(){this.open=true},close(){this.open=false;handlers.close?.()},remove(){const i=dialogs.indexOf(this);if(i>=0)dialogs.splice(i,1)},addEventListener(k,fn){handlers[k]=fn},querySelector(){return status}}}
+const document={querySelector:s=>nodes[s]||null,querySelectorAll:()=>[],createElement:()=>dialog(),body:{appendChild:d=>dialogs.push(d)},addEventListener:(k,fn)=>(events[k]||=[]).push(fn)};
+const ctx={Date:Clock,console,document,window:{scrollTo:()=>{}},Audio:FakeAudio,localStorage:{getItem:k=>storage.has(k)?storage.get(k):null,setItem:(k,v)=>storage.set(k,v)},syncSchedule:()=>{},syncMini:()=>"",syncPanel:()=>"",syncBinding:null,confirm:()=>true};
+vm.createContext(ctx);
+vm.runInContext(fs.readFileSync(path.join(root,"subjects.js"),"utf8"),ctx);
+vm.runInContext(fs.readFileSync(path.join(root,"rewards.js"),"utf8"),ctx);
+const script=html.match(/<script>\s*"use strict";([\s\S]*?)<\/script>/)[1].replace(/load\(\)\.then\(\(\)=>\{if\(migrateState\(\)\)save\(\);syncInit\(\);render\(\)\}\);/,"");
+vm.runInContext(script,ctx);
+const run=s=>vm.runInContext(s,ctx);
+function click(data){const b={dataset:data,disabled:false};for(const fn of events.click)fn({target:{dataset:data,closest:s=>s==="button"||s==="[data-reward]"&&data.reward?b:null}})}
+/* V18: synthetic records only; verify independent quality-selection and reward contracts. */
+const clone=x=>JSON.parse(JSON.stringify(x));
+const bank=JSON.parse(fs.readFileSync(path.join(root,'bank.json'),'utf8')).questions;
+const statusHold=new Set(['ocr_check','partial','source_check','original_only']);
+const expected=bank.filter(q=>statusHold.has(q.textStatus)||(q.type==='fill'&&!(typeof q.reference==='string'&&q.reference.trim()))).map(q=>q.id).sort();
+assert.deepEqual(clone(run('builtin.filter(q=>!practiceEligible(q)).map(q=>q.id).sort()')),expected);
+assert.equal(run('questionBank().length'),bank.length);
+const repaired=bank.filter(q=>/^PAPER-22-地理II-02[123]$/.test(q.id));
+assert.equal(repaired.length,3);
+for(const [i,q] of repaired.entries()){
+  assert.equal(q.textStatus,'manual_checked');assert.equal(q.type,'fill');assert.equal(q.answer,null);
+  assert.ok(q.reference&&q.fillScope&&q.requiresFigure);assert.equal(q.qpage,27);assert.equal(q.apage,37);
+  assert.equal(q.prompt.match(/____/g).length,[6,4,6][i]);
+  assert.equal(q.grading,undefined,"Previously self-graded fill must remain self-graded");
+}
+const q23=repaired.find(q=>q.id.endsWith('023'));
+assert.match(q23.material,/2\.5亿美元/);assert.match(q23.prompt,/阿尔卑斯山峰/);assert.match(q23.reference,/冰岛.*大西洋.*欧盟.*发达.*C、B/);
+assert.ok(!/BAW|SLANG|原卷（4）为简答/.test(q23.prompt));
+run('globalThis.repaired=builtin.filter(q=>/^PAPER-22-地理II-02[123]$/.test(q.id))');
+assert.equal(run('repaired.every(practiceEligible)'),true);
+assert.equal(run('repaired.every(q=>needsSelfGrade(q))'),true);
+run('start([repaired[2]],"QA")');
+assert.match(nodes['#main'].innerHTML,/共6空/);assert.match(nodes['#main'].innerHTML,/2\.5亿美元/);
+assert.ok(!/<img\b/.test(nodes['#main'].innerHTML));assert.ok(!nodes['#main'].innerHTML.includes('冰岛、大西洋'));
+click({act:'toggleOriginal'});assert.match(nodes['#main'].innerHTML,/assets\/22\/027\.webp/);
+click({act:'toggleOriginal'});run('selected="冰岛；大西；欧盟；发达；C；B";submit()');assert.match(nodes['#main'].innerHTML,/冰岛、大西洋/);
+click({self:'1'});assert.equal(run('state.attempts.length'),1);assert.equal(run('state.attempts[0].id'),q23.id);assert.equal(run('state.attempts[0].self'),true);
+// Synthetic quarantined questions in the full bank, separate from the published catalog.
+run([
+'state.attempts=[];globalThis.held1={...repaired[0],id:"QA-HOLD-OCR",textStatus:"ocr_check",prompt:"乱码 QA-GARBLED",topic:"QA-quality-only"};',
+'globalThis.held2={...repaired[1],id:"QA-HOLD-NO-REF",textStatus:"source_text",reference:" ",topic:"QA-quality-only"};',
+'globalThis.regular=builtin.find(q=>q.subject==="地理"&&q.type==="single"&&practiceEligible(q));',
+'state.imported=[held1,held2];globalThis.event=(q,correct,time)=>({id:q.id,choice:qtype(q)==="fill"?"QA":0,correct,time,self:qtype(q)==="fill"});',
+'globalThis.old=Date.now()-86400000;',
+'for(let i=0;i<10;i++)state.attempts.push(event(held1,false,old+i));',
+'state.attempts.push(event(held2,false,old+20),event(regular,false,old+30));',
+'globalThis.sel=()=>session.items.map(id=>questionBank().find(q=>q.id===id));'
+].join('\n'));
+assert.equal(run('practiceEligible(held1)'),false);assert.equal(run('practiceEligible(held2)'),false);
+assert.equal(run('practiceEligible({...held1,textStatus:"source_check"})'),false);
+assert.equal(run('practiceEligible({...held1,textStatus:"partial"})'),false);
+assert.equal(run('practiceEligible({...held1,textStatus:"original_only"})'),false);
+assert.equal(run('practiceEligible({...held1,textStatus:"manual_checked"})'),true);
+assert.equal(run('practiceEligible({...regular,textStatus:"figure_options"})'),true);
+assert.equal(run('progress().get(held1.id).reviewScore'),20);
+assert.ok(run('wrongItems("全部",false).some(q=>q.id===held1.id)'));
+assert.equal(run('practiceMix([held1,held2,regular],20).length'),1);
+const total=run('questionBank().length');
+assert.equal(total,bank.length+2);
+// In all automatic pickers, even a very high-priority held item is never selected.
+click({act:'daily',dailyGroup:'combined'});assert.equal(run('session.items.length'),20);assert.equal(run('sel().every(practiceEligible)'),true);
+run('startPractice("全部","全部",0,"全部","全部")');assert.equal(run('session.items.length'),bank.length-expected.length);assert.equal(run('sel().every(practiceEligible)'),true);
+run('page="practice";subject="地理";topic="QA-quality-only";render()');
+assert.match(nodes['#main'].innerHTML,/0 道可练 · 2 道待核对/);
+assert.match(nodes['#main'].innerHTML,/data-act="practice" disabled/);
+click({act:'practice'});assert.equal(run('page'),"practice");
+click({act:'reviewAll'});assert.deepEqual(clone(run('session.items')),[run('regular.id')]);
+run('page="wrong";wrongSubject="全部";showMastered=false;render()');assert.match(nodes['#main'].innerHTML,/1 道可练 · 2 道待核对/);assert.match(nodes['#main'].innerHTML,/暂缓练习 · 查看原卷/);assert.ok(!nodes['#main'].innerHTML.includes('QA-GARBLED'));
+click({act:'redo'});assert.deepEqual(clone(run('session.items')),[run('regular.id')]);
+// Direct source view preserves wrong counters, hides garbled prompt, never records a grade.
+click({single:'QA-HOLD-OCR'});assert.match(nodes['#main'].innerHTML,/本题暂缓练习/);assert.ok(!nodes['#main'].innerHTML.includes('QA-GARBLED'));assert.ok(!nodes['#main'].innerHTML.includes('submitAnswer'));
+assert.ok(!/<img\b/.test(nodes['#main'].innerHTML));
+click({act:'toggleOriginal'});assert.match(nodes['#main'].innerHTML,/assets\/22\/027\.webp/);
+const before=run('JSON.stringify(state.attempts)');run('selected="QA";record(true);submit()');assert.equal(run('JSON.stringify(state.attempts)'),before);
+click({act:'qualityBack'});assert.equal(run('page'),'wrong');
+assert.equal(run('progress().get(held1.id).reviewScore'),20);
+// Quarantined historical questions still count toward original rewards. Exhausting eligible
+// questions must not cause the held ones (or another group) to leak into the new pool.
+run('state.attempts=[];globalThis.historic=Array.from({length:20},(_,i)=>({...held1,id:"QA-HOLD-HISTORY-"+i}));state.imported.push(...historic);state.attempts=historic.map((q,i)=>event(q,false,Date.now()-i));');
+assert.equal(run('historic.length'),20);assert.equal(run('rewardStatus().todayCount'),20);assert.equal(run('rewardStatus().cards.length'),1);
+const reward=run('JSON.stringify(rewardStatus().cards)');
+run('page="home";render()');assert.equal(run('JSON.stringify(rewardStatus().cards)'),reward);
+assert.equal(run('questionBank().length'),total+20);
+run('state.attempts=questionBank().filter(q=>practiceEligible(q)&&DAILY_GROUPS[1].subjects.includes(q.subject)).map((q,i)=>event(q,true,Date.now()-i));page="home";render()');
+assert.equal(run('dailyGroupPool(DAILY_GROUPS[1],questionBank(),rewardStatus()).length'),0);
+click({act:'daily',dailyGroup:'combined'});assert.equal(run('page'),'home');
+run('page="settings";render()');assert.match(nodes['#main'].innerHTML,/V18 · /);assert.match(nodes['#main'].innerHTML,/道待核对/);
+console.log("PASS V18: quality holds never enter automatic practice/review, repaired source sample eligible and self-graded, original image opt-in, held history/counters/reward preserved, counts and empty-pool behavior.");

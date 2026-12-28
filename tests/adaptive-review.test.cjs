@@ -82,7 +82,7 @@ assert.equal(run('session.items.length'),20);assert.deepEqual(clone(run('groupCo
 run('state.attempts=builtin.filter(q=>q.subject==="英语").slice(0,-3).map((q,i)=>event(q,true,Date.now()-i));page="home";render()');
 assert.match(nodes["#main"].innerHTML,/开始 3 题/);click({act:"daily",dailyGroup:"english"});assert.equal(run("session.items.length"),3);
 run('state.attempts.push(...sessionQuestions().map(q=>event(q,true,Date.now())));page="home";render()');
-assert.match(nodes["#main"].innerHTML,/今日不同题已全部完成/);click({act:"daily",dailyGroup:"english"});assert.equal(run('page'),"home");
+assert.match(nodes["#main"].innerHTML,/今日可练的不同题已全部完成/);click({act:"daily",dailyGroup:"english"});assert.equal(run('page'),"home");
 // Ordinary filtered practice also gets 30% pending, and dedicated review retains priority.
 run('state.attempts=[];for(let i=0;i<10;i++)for(let j=0;j<i+1;j++)state.attempts.push(event(english[i],false,yesterday+i*100+j));startPractice("英语","全部",20,"全部","全部")');
 assert.equal(run('(()=>{const p=progress();return sessionQuestions().filter(q=>isPending(p.get(q.id))).length})()'),6);

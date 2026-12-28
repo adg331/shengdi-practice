@@ -3441,7 +3441,7 @@
       "id": "PAPER-01-005",
       "subject": "生物",
       "topic": "消化与血液循环",
-      "prompt": "图是人体消化系统部分示意图，关于广东肉粽在人体内的消化，下列说法正确的是 ( )",
+      "prompt": "图是人体消化系统部分示意图，关于广东肉粽在人体内的消化，下列说法正确的是（ ）",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -3453,28 +3453,25 @@
       "aend": 11,
       "answer": 3,
       "options": [
-        "",
-        "",
-        "轩能分泌消化绿豆的胆汁",
-        ""
+        "①能产生消化花生的消化酶",
+        "②是糯米开始消化的部位",
+        "③能分泌消化绿豆的胆汁",
+        "④是消化猪肉的主要场所"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        1,
-        3
-      ],
       "material": "",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第2页图像逐项核对",
+      "answerOrigin": "原卷参考答案第11—12页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-01-006",
       "subject": "生物",
       "topic": "消化与血液循环",
-      "prompt": "肉粽中的营养成分被吸收进入血液后，首先到达心脏的 ( )",
+      "prompt": "肉粽中的营养成分被吸收进入血液后，首先到达心脏的（ ）",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -3488,21 +3485,23 @@
       "options": [
         "左心房",
         "左心室",
-        "Ab",
-        "Fit»"
+        "右心房",
+        "右心室"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第2页图像逐项核对",
+      "answerOrigin": "原卷参考答案第11—12页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-01-007",
       "subject": "生物",
       "topic": "生物的分类",
-      "prompt": "市民在深圳美术馆观疝到罗湖学子的美术作品，下图是视物时外界物体成像示意图，下列说法错误的是 ( )外界物体成像示意图 Se",
+      "prompt": "市民在深圳美术馆观赏到罗湖学子的美术作品，下图是视物时外界物体成像示意图，下列说法错误的是（ ）",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -3515,22 +3514,24 @@
       "answer": 1,
       "options": [
         "物像的形成部位在视网膜",
-        "看远物时晶状体田度变大",
-        "看远处可以缓解视觉大劳",
-        "可戴四透镜斤正近视服"
+        "看远物时晶状体曲度变大",
+        "看远处可以缓解视觉疲劳",
+        "可戴凹透镜矫正近视眼"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "近年来，罗湖教育坚持让美衣成为学生成长过程中不可或缺的一部分，打造 < 向美而生 * 育人特色。罗湖学子在学习和生活中发现美、践行关、传递关，请回答下面小题。",
+      "material": "近年来，罗湖教育坚持让美育成为学生成长过程中不可或缺的一部分，打造“向美而生”育人特色。罗湖学子在学习和生活中发现美、践行美、传递美，请回答下面小题。",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第2页图像逐项核对",
+      "answerOrigin": "原卷参考答案第12—13页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-01-008",
       "subject": "生物",
       "topic": "人的生殖、青春期与营养",
-      "prompt": "用生物学的知识找出，下列学生做法中与美译理念不符的是 (“)",
+      "prompt": "用生物学的知识找出，下列学生做法中与美育理念不符的是（ ）",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -3542,23 +3543,25 @@
       "aend": 13,
       "answer": 3,
       "options": [
-        "非处方药简称 OTC，购买时不需要医生处广",
+        "非处方药简称OTC，购买时不需要医生处方",
         "健康是身体、心理和社会适应方面的良好状态",
-        "悬挂人工岛梨，可供鸟类繁殖和育欠",
-        "过了保质期但没发者的食品仍可食用"
+        "悬挂人工鸟巢，可供鸟类繁殖和育雏",
+        "过了保质期但没发霉的食品仍可食用"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "",
+      "material": "近年来，罗湖教育坚持让美育成为学生成长过程中不可或缺的一部分，打造“向美而生”育人特色。罗湖学子在学习和生活中发现美、践行美、传递美，请回答下面小题。",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第2页图像逐项核对",
+      "answerOrigin": "原卷参考答案第12—13页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-01-009",
       "subject": "生物",
       "topic": "生物的特征与细胞分裂",
-      "prompt": "果农会给植株间小、叶片发黄的荔枝施加使其正常生长，该肥料通过荔枝内部的 _ 运输全身。",
+      "prompt": "果农会给植株瘦小、叶片发黄的荔枝施加____使其正常生长，该肥料通过荔枝内部的____运输全身。",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -3570,23 +3573,25 @@
       "aend": 13,
       "answer": 2,
       "options": [
-        "Bh G4",
-        "IR. Sir",
+        "磷、导管",
+        "磷肥、筛管",
         "氮肥、导管",
         "氮肥、筛管"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": ".荔枝花开开千多，结来果实酬贵妃\"，作为我国茹枝主产区的深圳，每年上市的本土匣枝深受市民喜爱，请回答下面小题。",
+      "material": "“荔枝花开开千多，结来果实醉贵妃”，作为我国荔枝主产区的深圳，每年上市的本土荔枝深受市民喜爱，请回答下面小题。",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第2—3页图像逐项核对",
+      "answerOrigin": "原卷参考答案第13—14页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-01-010",
       "subject": "生物",
       "topic": "生物的生殖和发育",
-      "prompt": "图是药枝结构图，以下说法正确的是 ( )®@®",
+      "prompt": "图是荔枝结构图，以下说法正确的是（ ）",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -3598,27 +3603,25 @@
       "aend": 13,
       "answer": 1,
       "options": [
-        "四是果皮，由子房发育而来了",
-        "",
-        "图是果肉，主要是输导组织",
-        ""
+        "①是果皮，由子房发育而来",
+        "②是种子，由胚珠发育而来",
+        "③是果肉，主要是输导组织",
+        "②中的胚是由卵细胞发育而来"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        1,
-        3
-      ],
-      "material": "",
+      "material": "“荔枝花开开千多，结来果实醉贵妃”，作为我国荔枝主产区的深圳，每年上市的本土荔枝深受市民喜爱，请回答下面小题。",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第3页图像逐项核对",
+      "answerOrigin": "原卷参考答案第13—14页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-01-011",
       "subject": "生物",
       "topic": "光合作用与呼吸作用",
-      "prompt": "药枝保鲜难度大，为探究壳多糖对荔枝的保鲜作用，科研人员将含过多糖的物质均匀涂抹在荔枝果实表面，常温保存并检测果实的有机物消耗。结果如图，有关叙述错误的是 ( )= 20 ”= 15 无处理Eo oe 2 MASH= ss 全施加壳多糖 +YC 0 1 2 3 4 5 6贮藏天数 (d)",
+      "prompt": "荔枝保鲜难度大，为探究壳多糖对荔枝的保鲜作用，科研人员将含壳多糖的物质均匀涂抹在荔枝果实表面，常温保存并检测果实的有机物消耗。结果如图，有关叙述错误的是（ ）",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -3630,23 +3633,25 @@
       "aend": 13,
       "answer": 2,
       "options": [
-        "药枝通过呼吸作用消耗有机物",
+        "荔枝通过呼吸作用消耗有机物",
         "呼吸作用主要在线粒体中进行",
         "涂抹壳多糖促进果实的呼吸作用",
-        "涂抹壳多糖 +VC 保鲜效果最好"
+        "涂抹壳多糖+VC保鲜效果最好"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第3页图像逐项核对",
+      "answerOrigin": "原卷参考答案第13—14页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-01-012",
       "subject": "生物",
       "topic": "光合作用与呼吸作用",
-      "prompt": "为提高荔枝产量，研究人员针对荔枝叶面积指数 ( 叶面积指数 = 叶片总面积 /土地面积对光合作用和呼吸作用强度的影响进行了研究，结果如图所示。下列叙述正确的是 ( )强 a 呼吸作用i ‘a 光合作用0 2 5 7 7 ene",
+      "prompt": "为提高荔枝产量，研究人员针对荔枝叶面积指数（叶面积指数=叶片总面积/土地面积）对光合作用和呼吸作用强度的影响进行了研究，结果如图所示。下列叙述正确的是（ ）",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -3659,16 +3664,18 @@
       "answer": 1,
       "options": [
         "叶面积指数越大，光合作用强度越强",
-        "a 点时，光合作用强度等于呼吸作用强度",
+        "a点时，光合作用强度等于呼吸作用强度",
         "叶面积指数越大，叶片积累的有机物越多",
-        "叶面积指数是 9 时，对增产最有利"
+        "叶面积指数是9时，对增产最有利"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第3页图像逐项核对",
+      "answerOrigin": "原卷参考答案第13—14页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-01-013",
@@ -3702,7 +3709,7 @@
       "id": "PAPER-01-014",
       "subject": "生物",
       "topic": "深圳湾的生态系统",
-      "prompt": "下列实例中，能反映生态系统多样性的是 ( )",
+      "prompt": "下列实例中，能反映生态系统多样性的是（ ）",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -3714,23 +3721,25 @@
       "aend": 15,
       "answer": 1,
       "options": [
-        "深圳的荔枝有太米故、桂味、妃子笑等",
-        "深圳有洪湖公园、东湖公园、红树林湿地公园竺",
-        "大有海洋的鱼类有石班鱼、海铠鱼、马鲜鱼等",
-        "梧桐山的植物有毛棉杜鹏、红楠、亮叶冬青竺"
+        "深圳的荔枝有糯米糍、桂味、妃子笑等",
+        "深圳有洪湖公园、东湖公园、红树林湿地公园等",
+        "大鹏海洋的鱼类有石斑鱼、海鲈鱼、马鲛鱼等",
+        "梧桐山的植物有毛棉杜鹃、红楠、亮叶冬青等"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第4页图像逐项核对",
+      "answerOrigin": "原卷参考答案第15页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-01-015",
       "subject": "生物",
       "topic": "深圳湾的生态系统",
-      "prompt": "如图是生物圈中碳循环示意网，甲、乙、丙分别表示三种不同的生物成分，四、@、图、由、句表示生理过程。\n据图分析错误的是 (》大气中的二氧化碳® 三 “ayy fe)A 2 a",
+      "prompt": "如图是生物圈中碳循环示意图，甲、乙、丙分别表示三种不同的生物成分，①、②、③、④、⑤表示生理过程。据图分析错误的是（ ）",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -3742,27 +3751,25 @@
       "aend": 16,
       "answer": 3,
       "options": [
-        "",
-        "",
-        "由表示生产者通过光合作用吸收大气中的二氧化碳",
-        "加表示含碳的有机物通过食物链由消费者流向分解者"
+        "①可表示分解者将动、植物遗体中的有机物分解产生二氧化碳",
+        "②、③表示生产者及消费者通过呼吸作用释放出二氧化碳",
+        "④表示生产者通过光合作用吸收大气中的二氧化碳",
+        "⑤表示含碳的有机物通过食物链由消费者流向分解者"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        1
-      ],
       "material": "",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第4页图像逐项核对",
+      "answerOrigin": "原卷参考答案第15—16页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-01-016",
       "subject": "生物",
       "topic": "综合或待归类",
-      "prompt": "下列探究实验，叙述正确的是 ( )",
+      "prompt": "下列探究实验，叙述正确的是（ ）",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -3774,23 +3781,25 @@
       "aend": 16,
       "answer": 2,
       "options": [
-        "探究烟草浸出液对水蚤心率影响实验，实验变量是水蚤心率了",
-        "探完土壤潮湿度对鼠妇生活的影响，要设置明亮和阴暗两种环境",
-        "探完馒头在口腔中的变化，将试管放入 37eC 温水中，是模拟口腔的温度",
-        "探完小鼠走迷宫获取食物行为的实验前，应给小鼠投嘿足够的食物"
+        "探究烟草浸出液对水蚤心率影响实验，实验变量是水蚤心率",
+        "探究土壤潮湿度对鼠妇生活的影响，要设置明亮和阴暗两种环境",
+        "探究馒头在口腔中的变化，将试管放入37℃温水中，是模拟口腔的温度",
+        "探究小鼠走迷宫获取食物行为的实验前，应给小鼠投喂足够的食物"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "探究实践是科学家进行科学研究的重要工作方式，也是我们获取知识、理解科学概念、解决生物学实际问题的主要途径，请回答下面小题。",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第4页图像逐项核对",
+      "answerOrigin": "原卷参考答案第16页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-01-017",
       "subject": "生物",
       "topic": "显微镜与细胞",
-      "prompt": "小组为了探完光合作用的奥秘，采摘生长旺盛的绿叶做了如图所示的实验。下列说法正确的是 ( )Oh 光照 it 光照处理 | 有气泡产生 | 。 | 无气泡产生无气泡产生一一一一 >甲 at Zz =a绿叶含有叶绿体的悬浮液 “除去叶绿体的悬浮流",
+      "prompt": "小组为了探究光合作用的奥秘，采摘生长旺盛的绿叶做了如图所示的实验。下列说法正确的是（ ）",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -3803,22 +3812,24 @@
       "answer": 0,
       "options": [
         "甲和乙可形成对照实验，变量是光照",
-        "乙和两对照可以证明光合作用的场所是叶绿体",
+        "乙和丙对照可以证明光合作用的场所是叶绿体",
         "该实验可证明绿叶进行光合作用产生了淀粉",
         "甲中产生的气体能使澄清的石灰水变浑浊"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "",
+      "material": "探究实践是科学家进行科学研究的重要工作方式，也是我们获取知识、理解科学概念、解决生物学实际问题的主要途径，请回答下面小题。",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第4—5页图像逐项核对",
+      "answerOrigin": "原卷参考答案第16页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-01-018",
       "subject": "生物",
       "topic": "遗传与变异",
-      "prompt": "太空育种是利用宇宙飞船把种子带到太空，利用太空的特殊环境诱发种子发生变异，再返回地面选育新品种的过程。下列对太空育种的说法，正确的是 ( )",
+      "prompt": "太空育种是利用宇宙飞船把种子带到太空，利用太空的特殊环境诱发种子发生变异，再返回地面选育新品种的过程。下列对太空育种的说法，正确的是（ ）",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -3837,16 +3848,18 @@
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "",
+      "material": "探究实践是科学家进行科学研究的重要工作方式，也是我们获取知识、理解科学概念、解决生物学实际问题的主要途径，请回答下面小题。",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第5页图像逐项核对",
+      "answerOrigin": "原卷参考答案第16—17页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-01-019",
       "subject": "生物",
       "topic": "植物、动物与微生物的类群",
-      "prompt": "动物的生活离不开氧气。下列选项中动物与其进行气体交换的结构对应正确的是 )Obie] 一体壁 Ohh 一气门 Oita 一鳃 OIE 一鳃和皮肤 OAi— 肺和气训 @@ 家免一肺",
+      "prompt": "动物的生活离不开氧气。下列选项中动物与其进行气体交换的结构对应正确的是（ ）\n①蚯蚓—体壁 ②蝗虫—气门 ③鲫鱼—鳃 ④青蛙—鳃和皮肤 ⑤家鸽—肺和气囊 ⑥家兔—肺",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -3858,29 +3871,25 @@
       "aend": 17,
       "answer": 3,
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "①②⑥",
+        "③④⑤",
+        "①③⑤",
+        "①③⑥"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        1,
-        2,
-        3
-      ],
       "material": "",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第5页图像逐项核对",
+      "answerOrigin": "原卷参考答案第17页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-01-020",
       "subject": "生物",
       "topic": "生物的生殖和发育",
-      "prompt": "以下关于不同生物生殖与发育的描述中，错误的是 ( )和",
+      "prompt": "以下关于不同生物生殖与发育的描述中，错误的是（ ）",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -3893,16 +3902,18 @@
       "answer": 2,
       "options": [
         "胎儿通过脐带和胎盘从母体获取营养物质和氧",
-        "家钢卵中含细胞核能钱化成雏鸟的结构是胚盘",
-        "嫁接、植物的组织培养、试管秽儿都是无性生殖",
-        "扬子稣动物的生殖与发育过程摆脱了对水的依赖"
+        "家鸽卵中含细胞核能孵化成雏鸟的结构是胚盘",
+        "嫁接、植物的组织培养、试管婴儿都是无性生殖",
+        "扬子鳄动物的生殖与发育过程摆脱了对水的依赖"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第5页图像逐项核对",
+      "answerOrigin": "原卷参考答案第17—18页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-01-021",
@@ -3936,7 +3947,7 @@
       "id": "PAPER-01-022",
       "subject": "生物",
       "topic": "遗传与变异",
-      "prompt": "如图表示的是 “基因身份证 ?上与遗传信息相关的知识概念图，图中代码办、@@、@@、田依次为 (  )\nea",
+      "prompt": "如图表示的是“基因身份证”上与遗传信息相关的知识概念图，图中代码①、②、③、④依次为（ ）",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -3948,23 +3959,25 @@
       "aend": 19,
       "answer": 1,
       "options": [
-        "ANNI. Yet tk. DNA, ie",
+        "细胞质、染色体、DNA、遗传信息",
         "细胞核、染色体、性状、DNA",
-        "细胞质、染色体、性状、DNA.",
-        "细胞核 _DNA、染色体、性状"
+        "细胞质、染色体、性状、DNA",
+        "细胞核、DNA、染色体、性状"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第6页图像逐项核对",
+      "answerOrigin": "原卷参考答案第18—19页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-01-023",
       "subject": "生物",
       "topic": "遗传与变异",
-      "prompt": "深圳市兰科中心可以观赏到野生兜兰。兜兰具有特殊的欺骗性传粉技巧，它通过精巧的唇瘀结构模拟昆虫产卵环境来吸引肉虫传粉，并且兜兰的唇淤结构越逼真，传粉成功率越高。对兜兰演化过程的解释，下列说法正确的是( )er",
+      "prompt": "深圳市兰科中心可以观赏到野生兜兰。兜兰具有特殊的欺骗性传粉技巧，它通过精巧的唇瓣结构模拟昆虫产卵环境来吸引雌虫传粉，并且兜兰的唇瓣结构越逼真，传粉成功率越高。对兜兰演化过程的解释，下列说法正确的是（ ）",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -3976,28 +3989,25 @@
       "aend": 19,
       "answer": 2,
       "options": [
-        "",
-        "",
-        "",
+        "为了吸引雌虫，兜兰会主动改变唇瓣结构",
+        "兜兰的唇瓣结构改变是人工选择的结果",
+        "唇瓣结构越逼真的兜兰，自然存活率越高",
         "长期传粉刺激诱导兜兰基因产生定向变异"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        1,
-        2
-      ],
       "material": "",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第6页图像逐项核对",
+      "answerOrigin": "原卷参考答案第19页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-01-024",
       "subject": "生物",
       "topic": "植物、动物与微生物的类群",
-      "prompt": "人类对细菌和真菌的利用已广泛深入到生活中的方方面面，下列搭配不正确的是 ( )",
+      "prompt": "人类对细菌和真菌的利用已广泛深入到生活中的方方面面，下列搭配不正确的是（ ）",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -4009,23 +4019,25 @@
       "aend": 19,
       "answer": 1,
       "options": [
-        "泡菜的制作 -乳酸菌",
-        "酸奶一一酵母菌",
-        "酯的制作一醋酸菌",
-        "沼气的产生一一甲烷菌"
+        "泡菜的制作—乳酸菌",
+        "酸奶—酵母菌",
+        "醋的制作—醋酸菌",
+        "沼气的产生—甲烷菌"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第6页图像逐项核对",
+      "answerOrigin": "原卷参考答案第19页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-01-025",
       "subject": "生物",
       "topic": "人体的呼吸与废物排出",
-      "prompt": "截止至 2024 年 6 月，深圳市公共场所共安装 AED (自动体外除赢仪 ) 超过 4.3 万台，唤布地铁、机场、学校等人流密集公共场所，覆盖率位居全国第一。如果学校一名学生突发心跳骤停，能采取的措施是 ( )",
+      "prompt": "截止至2024年6月，深圳市公共场所共安装AED（自动体外除颤仪）超过4.3万台，遍布地铁、机场、学校等人流密集公共场所，覆盖率位居全国第一。如果学校一名学生突发心跳骤停，能采取的措施是（ ）",
       "type": "single",
       "kind": "区级模拟/调研",
       "source": "2025深圳罗湖区八年级生物学业水平调研卷",
@@ -4037,17 +4049,19 @@
       "aend": 20,
       "answer": 1,
       "options": [
-        "立即背起患者赶往医院，并拨打 119 急救电话",
-        "立即进行心肺复苏并尽快使用 AED 进行救治",
-        "做人工呼吸时，先口对口吹气，再开放和气道",
-        "让患者平策，等待医护人员到达后再处理"
+        "立即背起患者赶往医院，并拨打119急救电话",
+        "立即进行心肺复苏并尽快使用AED进行救治",
+        "做人工呼吸时，先口对口吹气，再开放气道",
+        "让患者平躺，等待医护人员到达后再处理"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第6页图像逐项核对",
+      "answerOrigin": "原卷参考答案第19—20页",
+      "textNote": "原卷历史情境中的急救知识选择题，仅作考试复习。"
     },
     {
       "id": "PAPER-01-026",
@@ -5695,9 +5709,10 @@
       "material": "",
       "requiresFigure": true,
       "optionImage": false,
-      "textStatus": "source_check",
-      "textOrigin": "原图核对转录",
-      "textNote": "原卷选项标号误印为 A、A、B、D；按从上到下的四个位置显示，保留题库答案。"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第2页图像逐项核对",
+      "textNote": "原卷第2、3个选项的字母印刷有误；严格按原卷四个选项的物理顺序显示，正确答案D保持不变。",
+      "answerOrigin": "原卷参考答案第1页"
     },
     {
       "id": "PAPER-04-014",
@@ -6492,11 +6507,11 @@
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "",
+      "material": "平均温度（℃）｜甲｜乙\n白天｜33｜33\n晚上｜12｜22",
       "requiresFigure": false,
       "optionImage": false,
-      "textStatus": "source_check",
-      "textOrigin": "原图核对转录",
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第9页图像逐项核对",
       "materialTable": [
         [
           "平均温度（℃）",
@@ -6513,7 +6528,9 @@
           "12",
           "22"
         ]
-      ]
+      ],
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-06-001",
@@ -12286,8 +12303,10 @@
       "material": "",
       "requiresFigure": false,
       "optionImage": false,
-      "textStatus": "source_check",
-      "textOrigin": "原图核对转录"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第2—3页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-18-021",

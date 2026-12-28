@@ -128,6 +128,49 @@ for(const id of ["PAPER-12-034","PAPER-20-032","PAPER-22-生物III-026","PAPER-2
 }
 assert.match(bank.find(q=>q.id==="PAPER-16-031").fillScope,/呼吸作用与呼吸过程混淆/);
 assert.match(bank.find(q=>q.id==="TERM26-03-027").prompt,/地势特征：____/);
+// V22: source-verified multiple-choice text, exact historic answer encoding and
+// option position; no blanks, placeholders, or missing option flags.
+const v22Batches=[
+  ["PAPER-00-",{"008":"A","009":"C","010":"C","011":"B","012":"D","013":"A","014":"C","015":"D","016":"B","017":"A","018":"C","019":"D","020":"C","021":"D","022":"A","023":"B","024":"B","025":"D"}],
+  ["PAPER-01-",{"005":"D","006":"C","007":"B","008":"D","009":"C","010":"B","011":"C","012":"B","014":"B","015":"D","016":"C","017":"A","018":"C","019":"D","020":"C","022":"B","023":"C","024":"B","025":"B"}],
+  ["PAPER-04-",{"013":"D","080":"CD"}],
+  ["PAPER-18-",{"020":"A"}]
+];
+let v22Count=0;
+for(const [prefix,answers] of v22Batches) for(const [suffix,letters] of Object.entries(answers)){
+  const id=prefix+suffix,q=bank.find(q=>q.id===id);
+  assert.ok(q,id);assert.equal(q.textStatus,"manual_checked",id);
+  assert.equal(q.type,letters.length===1?"single":"multi",id);
+  const code=letters.length===1?letters.charCodeAt(0)-65:[...letters].reduce((bits,c)=>bits|(1<<(c.charCodeAt(0)-65)),0);
+  assert.equal(q.answer,code,id);assert.equal(q.grading,undefined,id);
+  assert.equal(q.options.length,4,id);assert.ok(q.options.every(o=>typeof o==="string"&&o.trim()),id);
+  assert.ok(!q.optionMissing?.length&&!q.optionImage,id);
+  assert.match(q.textOrigin,/对照原卷第.*页图像逐项核对/);
+  assert.match(q.answerOrigin,/原卷参考答案第.*页/);
+  assert.equal(run('practiceEligible(builtin.find(q=>q.id==='+JSON.stringify(id)+'))'),true,id);
+  assert.equal(run('needsSelfGrade(builtin.find(q=>q.id==='+JSON.stringify(id)+'))'),false,id);
+  v22Count++;
+}
+assert.equal(v22Count,40);
+for(const id of ["PAPER-02-062","PAPER-04-020","PAPER-04-031","PAPER-01-013","PAPER-01-021"]) {
+  assert.ok(expected.includes(id),id+" missing option or problematic original wording: must stay held");
+}
+assert.deepEqual(bank.find(q=>q.id==="PAPER-00-008").options,["①③","③④","①②","②④"]);
+assert.match(bank.find(q=>q.id==="PAPER-00-011").material,/河西走廊/);
+assert.match(bank.find(q=>q.id==="PAPER-00-014").material,/年平均气温14℃以上/);
+assert.match(bank.find(q=>q.id==="PAPER-01-015").options[3],/⑤表示含碳的有机物/);
+assert.match(bank.find(q=>q.id==="PAPER-04-080").material,/白天｜33｜33\n晚上｜12｜22/);
+run('globalThis.choiceSample=builtin.find(q=>q.id==="PAPER-00-008");start([choiceSample],"QA")');
+assert.match(nodes['#main'].innerHTML,/节约粮食/);assert.match(nodes['#main'].innerHTML,/①③/);
+assert.ok(!nodes['#main'].innerHTML.includes('原文待核对'));assert.ok(!/<img\b/.test(nodes['#main'].innerHTML));
+run('selected=choiceSample.answer;submit()');
+assert.equal(run('state.attempts[0].id'),"PAPER-00-008");assert.equal(run('state.attempts[0].correct'),true);
+assert.equal(run('state.attempts[0].self'),false);
+run('state.attempts=[];globalThis.multiSample=builtin.find(q=>q.id==="PAPER-04-080");start([multiSample],"QA")');
+assert.match(nodes['#main'].innerHTML,/白天｜33｜33/);assert.match(nodes['#main'].innerHTML,/晚上｜12｜22/);
+run('selected=multiSample.answer;submit()');assert.equal(run('state.attempts[0].choice'),12);
+assert.equal(run('state.attempts[0].correct'),true);
+run('state.attempts=[]');
 const q23=repaired.find(q=>q.id.endsWith('023'));
 assert.match(q23.material,/2\.5亿美元/);assert.match(q23.prompt,/阿尔卑斯山峰/);assert.match(q23.reference,/冰岛.*大西洋.*欧盟.*发达.*C、B/);
 assert.ok(!/BAW|SLANG|原卷（4）为简答/.test(q23.prompt));
@@ -189,5 +232,5 @@ assert.equal(run('questionBank().length'),total+20);
 run('state.attempts=questionBank().filter(q=>practiceEligible(q)&&DAILY_GROUPS[1].subjects.includes(q.subject)).map((q,i)=>event(q,true,Date.now()-i));page="home";render()');
 assert.equal(run('dailyGroupPool(DAILY_GROUPS[1],questionBank(),rewardStatus()).length'),0);
 click({act:'daily',dailyGroup:'combined'});assert.equal(run('page'),'home');
-run('page="settings";render()');assert.match(nodes['#main'].innerHTML,/V21 · /);assert.match(nodes['#main'].innerHTML,/道待核对/);
-console.log("PASS V18–V21: quality holds never enter automatic practice/review, repaired source sample eligible and self-graded, original image opt-in, held history/counters/reward preserved, counts and empty-pool behavior.");
+run('page="settings";render()');assert.match(nodes['#main'].innerHTML,/V22 · /);assert.match(nodes['#main'].innerHTML,/道待核对/);
+console.log("PASS V18–V22: quality holds never enter automatic practice/review, repaired source sample eligible and self-graded, original image opt-in, held history/counters/reward preserved, counts and empty-pool behavior.");

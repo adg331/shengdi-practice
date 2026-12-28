@@ -31,6 +31,34 @@ for(const [i,q] of repaired.entries()){
   assert.equal(q.prompt.match(/____/g).length,[6,4,6][i]);
   assert.equal(q.grading,undefined,"Previously self-graded fill must remain self-graded");
 }
+// V19: reviewed original papers and answers; the number of visible blanks must
+// agree with the scope. Previously held IDs are eligible and still self-graded.
+const batches=[
+  ["PAPER-12-",{"031":5,"032":6,"033":5,"065":8,"066":8}],
+  ["PAPER-18-",{"031":5,"032":5,"033":4,"034":4}],
+  ["PAPER-30-",{"031":5,"032":3,"033":4,"034":5}],
+  ["PAPER-32-",{"031":5,"032":4,"033":5,"034":5}],
+  ["PAPER-34-",{"031":5,"032":3,"033":5,"034":4}],
+  ["PAPER-36-",{"031":5,"032":5,"033":4,"034":5}],
+  ["PAPER-22-地理III-",{"031":9,"032":8,"033":5,"034":2}]
+];
+let v19Count=0;
+for(const [prefix,counts] of batches) for(const [suffix,count] of Object.entries(counts)){
+  const id=prefix+suffix,q=bank.find(q=>q.id===id);
+  assert.ok(q,id);assert.equal(q.textStatus,"manual_checked",id);
+  assert.equal(q.type,"fill",id);assert.equal(q.answer,null,id);
+  assert.deepEqual(q.options,[],id);assert.equal(q.grading,undefined,id);
+  assert.match(q.textOrigin,/对照原卷第.*页图像逐项核对/);
+  assert.match(q.answerOrigin,/原卷参考答案第.*页/);
+  assert.ok(q.reference.trim(),id);
+  assert.equal(q.prompt.match(/____/g).length,count,id);
+  assert.ok(q.fillScope.includes("共"+count+"空"),id);
+  assert.equal(run('practiceEligible(builtin.find(q=>q.id==='+JSON.stringify(id)+'))'),true,id);
+  assert.equal(run('needsSelfGrade(builtin.find(q=>q.id==='+JSON.stringify(id)+'))'),true,id);
+  v19Count++;
+}
+assert.equal(v19Count,29);
+assert.ok(expected.includes("PAPER-12-034"),"Source answer for question 34(3) is absent; keep held until verified.");
 const q23=repaired.find(q=>q.id.endsWith('023'));
 assert.match(q23.material,/2\.5亿美元/);assert.match(q23.prompt,/阿尔卑斯山峰/);assert.match(q23.reference,/冰岛.*大西洋.*欧盟.*发达.*C、B/);
 assert.ok(!/BAW|SLANG|原卷（4）为简答/.test(q23.prompt));
@@ -92,5 +120,5 @@ assert.equal(run('questionBank().length'),total+20);
 run('state.attempts=questionBank().filter(q=>practiceEligible(q)&&DAILY_GROUPS[1].subjects.includes(q.subject)).map((q,i)=>event(q,true,Date.now()-i));page="home";render()');
 assert.equal(run('dailyGroupPool(DAILY_GROUPS[1],questionBank(),rewardStatus()).length'),0);
 click({act:'daily',dailyGroup:'combined'});assert.equal(run('page'),'home');
-run('page="settings";render()');assert.match(nodes['#main'].innerHTML,/V18 · /);assert.match(nodes['#main'].innerHTML,/道待核对/);
+run('page="settings";render()');assert.match(nodes['#main'].innerHTML,/V19 · /);assert.match(nodes['#main'].innerHTML,/道待核对/);
 console.log("PASS V18: quality holds never enter automatic practice/review, repaired source sample eligible and self-graded, original image opt-in, held history/counters/reward preserved, counts and empty-pool behavior.");

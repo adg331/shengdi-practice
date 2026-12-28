@@ -179,7 +179,8 @@ async function checkStoredData(ref){
   assert.deepEqual(after.saved,b,"IndexedDB save did not retain all records");
   assert.deepEqual(clone(after.run("SYNC_KEYS")),clone(before.run("SYNC_KEYS")),"Authentication or binding storage keys changed");
   assert.equal(after.run("SYNC_TABLE"),before.run("SYNC_TABLE"),"Cloud attempt table changed");
-  const snapshot='JSON.stringify([...progress().entries()].filter(([id,p])=>p.attempts>0).sort((a,b)=>a[0].localeCompare(b[0])))';
+  // V17 adds derived review fields; the six published historical counters must remain identical.
+  const snapshot='JSON.stringify([...progress().entries()].filter(([id,p])=>p.attempts>0).map(([id,{attempts,correct,wrong,streak,lastWrong,last}])=>[id,{attempts,correct,wrong,streak,lastWrong,last}]).sort((a,b)=>a[0].localeCompare(b[0])))';
   assert.equal(after.run(snapshot),before.run(snapshot),"Historical wrong/correct/streak counters changed");
   const wrong='JSON.stringify(wrongItems().map(q=>q.id).sort())';
   assert.equal(after.run(wrong),before.run(wrong),"Historical wrong-question list changed");
@@ -227,6 +228,14 @@ function compareRewardHistory(ref){
   const known=[...catalogIds],expr='JSON.stringify((()=>{let r=rewardCompute(fixtureAttempts,new Set(fixtureIds),fixtureNow);return {days:r.days,cards:r.cards.map(c=>[c.id,c.edition,c.editionName,c.date]),streak:r.streak,best:r.best,corrected:r.corrected}})())';
   for(const rt of [prior,fresh])Object.assign(rt.ctx,{fixtureAttempts:samples,fixtureIds:known,fixtureNow:testNow});
   assert.equal(fresh.run(expr),prior.run(expr),"Historically earned reward/card identity changed");
+  if(priorRules.some(r=>r.mode==="multiple")&&!newRule){
+    const multiRule=priorRules.find(r=>r.mode==="multiple"),t=Date.parse(multiRule.from+"T12:00:00+08:00"),more=[];
+    for(let d=0;d<13;d++){let limit=[19,20,40,60,39,80][d%6];for(let i=0;i<limit;i++)more.push(attempt(initialBank.questions[i].id,0,i%3!==0,t+d*86400000+i));if(limit)more.push({...more.at(-1)})}
+    const all=[...samples.filter(a=>a.time<t),...more],now=t+12*86400000+60000;
+    const exact='JSON.stringify((()=>{let r=rewardCompute(fixtureAttempts,new Set(fixtureIds),fixtureNow);return {...r,todayIds:[...r.todayIds].sort()}})())';
+    for(const rt of [prior,fresh])Object.assign(rt.ctx,{fixtureAttempts:all,fixtureIds:known,fixtureNow:now});
+    assert.equal(fresh.run(exact),prior.run(exact),"V17 changed exact V16 rewards, keys, dates, rounds or partial progress");
+  }
 }
 async function testCacheActivation(){
   let activate;const deleted=[],ctx={self:{location:{origin:"https://example.test"},clients:{claim:async()=>{}},addEventListener(k,fn){if(k==="activate")activate=fn}},caches:{keys:async()=>["shengdi-old-static","other-app-storage",sw.match(/const CACHE="([^"]+)"/)[1]],delete:async k=>deleted.push(k)}};

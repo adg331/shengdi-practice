@@ -31,6 +31,7 @@ jobs:
           node tests/compatibility.test.cjs
           node tests/rewards.test.cjs
           node tests/rewards-v2.test.cjs
+          node tests/adaptive-review.test.cjs
           node tests/multisubject.test.cjs
           node tests/english.test.cjs
           node tests/phrases.test.cjs

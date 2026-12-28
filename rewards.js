@@ -1665,19 +1665,33 @@ function rewardPlaySound(force=false){
     return Promise.resolve(rewardAudio.play()).then(()=>true).catch(()=>false);
   }catch(_){return Promise.resolve(false)}
 }
-function rewardStartDaily(){
-  const r=rewardStatus(),bank=questionBank(),pr=progress(),pool=shuffled(bank.filter(q=>!r.todayIds.has(q.id)));
-  pool.sort((a,b)=>(pr.get(a.id)?.attempts>0)-(pr.get(b.id)?.attempts>0));
-  const n=r.todayComplete&&!r.todayMulti?10:Math.max(1,r.todayLeft);
-  if(!pool.length){startPractice("全部","全部",10,"全部","全部");return}
-  start(pool.slice(0,n),"每日打卡练习");
+const DAILY_GROUPS=Object.freeze([
+  Object.freeze({id:"english",name:"英语打卡",subjects:Object.freeze(["英语"])}),
+  Object.freeze({id:"combined",name:"生物 / 地理 / 历史打卡",subjects:Object.freeze(["生物","地理","历史"])})
+]);
+function dailyGroupPool(group,bank,r){return bank.filter(q=>group.subjects.includes(q.subject)&&!r.todayIds.has(q.id))}
+function rewardStartDaily(id="combined"){
+  const group=DAILY_GROUPS.find(g=>g.id===id);if(!group)return;
+  const r=rewardStatus(),bank=questionBank(),pool=dailyGroupPool(group,bank,r);
+  if(!pool.length)return;
+  // Rotate the light subject by Beijing calendar day and completed mixed batches,
+  // without introducing device-specific state or new synchronized fields.
+  const completed=bank.filter(q=>group.subjects.includes(q.subject)&&r.todayIds.has(q.id)).length;
+  const rotation=(Math.floor(Date.parse(r.today+"T00:00:00Z")/86400000)+Math.floor(completed/20))%group.subjects.length;
+  start(practiceMix(pool,20,progress(bank),group.subjects,rotation),group.name);
+}
+function dailyLaunches(r,bank){
+  return '<div class="daily-launches">'+DAILY_GROUPS.map((g,i)=>{
+    const n=Math.min(20,dailyGroupPool(g,bank,r).length);
+    return '<button class="daily-launch '+(i===0?'primary':'secondary')+'" data-act="daily" data-daily-group="'+g.id+'" '+(!n?'disabled':'')+'><span class="daily-label"><strong>'+h(g.name)+'</strong><small>'+(n?'目标 30% 错题 · 优先薄弱题':'今日不同题已全部完成')+'</small></span><span class="daily-count">'+(n?'开始 '+n+' 题':'已完成')+'</span></button>';
+  }).join("")+'</div><button class="secondary checkin-collection" data-page="collection">收藏馆</button>';
 }
 function rewardHome(){
   const r=rewardStatus(),n=r.todayProgress,left=r.todayLeft,more=r.todayMulti||!r.todayComplete;
-  const available=questionBank().length-r.todayIds.size;
+  const bank=questionBank(),available=bank.length-r.todayIds.size;
   return '<section class="card checkin-card"><div class="checkin-top"><div><div class="small">每日打卡 · 北京时间</div><h3>'+(r.todayComplete?(r.todayMulti?'今日已获 '+r.todayRounds+' 张 · 继续挑战':'今日打卡成功'):'今天的学习挑战')+'</h3></div><span class="checkin-count">'+n+'<small> / '+r.todayTarget+'</small></span></div>'+bar(pct(n,r.todayTarget))+
   '<div class="checkin-prize"><img alt="" src="'+h(r.next.image)+'"><div><strong>下一张收藏卡 · '+h(r.next.name)+'</strong><small>'+h(r.next.editionName)+' · '+(more?(available>=left?'再答 '+left+' 道不同的题即可解锁':'今日剩余不同题不足 '+left+' 道'):'明日继续打卡解锁')+'</small><button class="reward-text-button" data-reward="detail" data-key="'+h(r.next.key)+'" data-index="'+r.next.index+'">图鉴与图片署名</button></div></div>'+
-  '<div class="checkin-actions"><button class="primary" data-act="daily">'+(more&&available?'开始 '+Math.min(available,left)+' 题':'继续练习 10 题')+'</button><button class="secondary" data-page="collection">收藏馆</button></div><div class="checkin-meta"><span>连续打卡 '+r.streak+' 天</span><span>已收藏 '+r.cards.length+' 张</span><button class="reward-text-button" data-reward="sound" aria-pressed="'+rewardSoundEnabled()+'">'+(rewardSoundEnabled()?'♫ 音乐开':'♫ 音乐关')+'</button></div>'+(r.todayMulti?'<div class="small">今日累计 '+r.todayCount+' 道不同题 · 每满 '+r.todayTarget+' 题解锁一张，跨学科累计</div>':'')+'</section>';
+  dailyLaunches(r,bank)+'<div class="checkin-meta"><span>连续打卡 '+r.streak+' 天</span><span>已收藏 '+r.cards.length+' 张</span><button class="reward-text-button" data-reward="sound" aria-pressed="'+rewardSoundEnabled()+'">'+(rewardSoundEnabled()?'♫ 音乐开':'♫ 音乐关')+'</button></div>'+(r.todayMulti?'<div class="small">今日累计 '+r.todayCount+' 道不同题 · 每满 '+r.todayTarget+' 题解锁一张，跨学科累计</div>':'')+'</section>';
 }
 function rewardSessionHint(){
   const r=rewardStatus(),n=r.todayProgress;

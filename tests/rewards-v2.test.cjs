@@ -62,8 +62,8 @@ assert.equal(run(`(()=>{
 })()`),true,"Late historic sync must not remove previously unlocked identities");
 // Simulated real quiz button events, two complete subject rounds.
 run('state.attempts=rows(english.slice(0,19),newDay);render()');
-assert.match(nodes["#main"].innerHTML,/开始 1 题/);
-click({act:"daily"});assert.equal(run("session.items.length"),1);assert.equal(run("rewardStatus().todayIds.has(session.items[0])"),false);
+assert.match(nodes["#main"].innerHTML,/再答 1 道不同的题/);
+click({act:"daily",dailyGroup:"english"});assert.equal(run("session.items.length"),20);assert.equal(run("rewardStatus().todayIds.has(session.items[0])"),false);
 run('start([english[19]],"英语 QA")');click({choice:"0"});click({act:"submit"});
 assert.equal(run("rewardStatus().todayRounds"),1);assert.equal(dialogs.length,1);assert.equal(audioCalls.length,1);assert.match(dialogs[0].innerHTML,/第 1 轮达标/);
 click({reward:"close"});run('page="home";render()');assert.match(nodes["#main"].innerHTML,/今日已获 1 张/);assert.match(nodes["#main"].innerHTML,/开始 20 题/);

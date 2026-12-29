@@ -14026,7 +14026,7 @@
       "id": "PAPER-22-地理I-001",
       "subject": "地理",
       "topic": "天气预报与自然灾害",
-      "prompt": "某地某日出现了一种灾害性天气一一龙卷风，平时善于观察的刘路路同学将龙卷风始发地 A 及运动方向，在经纬网地图上进行了较为准确的标示。 112。 113°据此回答 1-2 题1. 龙卷风始发地的经纬度位置是",
+      "prompt": "龙卷风始发地的经纬度位置是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理I",
@@ -14038,23 +14038,25 @@
       "aend": 36,
       "answer": 0,
       "options": [
-        "29。N 112° E",
-        "29° N 112° W 29° n",
-        "29° S 112° E",
-        "29° S 112° W | Pl"
+        "29°N，112°E",
+        "29°N，112°W",
+        "29°S，112°E",
+        "29°S，112°W"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "",
+      "material": "某地某日出现了一种灾害性天气——龙卷风，平时善于观察的刘路路同学将龙卷风始发地A及运动方向，在经纬网地图上进行了较为准确的标示。",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第18页图像逐项核对",
+      "answerOrigin": "原卷参考答案第34页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理I-002",
       "subject": "地理",
       "topic": "天气预报与自然灾害",
-      "prompt": "龙卷风运动的方向是 28",
+      "prompt": "龙卷风运动的方向是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理I",
@@ -14073,16 +14075,18 @@
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "",
-      "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "material": "某地某日出现了一种灾害性天气——龙卷风，平时善于观察的刘路路同学将龙卷风始发地A及运动方向，在经纬网地图上进行了较为准确的标示。",
+      "requiresFigure": true,
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第18页图像逐项核对",
+      "answerOrigin": "原卷参考答案第34页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理I-003",
       "subject": "地理",
       "topic": "地图与地形",
-      "prompt": "某班学生计划分成四个登山活动小组，目标是图中等高线所示的山峰，沿图中的 OO@@G@虚线方向进行攀登。其中一组想沿坡度较陡的山谷攀登，其路线是",
+      "prompt": "某班学生计划分成四个登山活动小组，目标是图中等高线所示的山峰，沿图中的①②③④虚线方向进行攀登。其中一组想沿坡度较陡的山谷攀登，其路线是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理I",
@@ -14094,29 +14098,25 @@
       "aend": 36,
       "answer": 1,
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "①",
+        "②",
+        "③",
+        "④"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "material": "读下图回答 3-4 题NS[2 N\n(4)",
+      "material": "",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第18页图像逐项核对",
+      "answerOrigin": "原卷参考答案第34页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理I-004",
       "subject": "地理",
       "topic": "地图与地形",
-      "prompt": "此处地形的最高点海拔可能是",
+      "prompt": "此处地形的最高点海拔可能是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理I",
@@ -14128,23 +14128,25 @@
       "aend": 36,
       "answer": 1,
       "options": [
-        "500 米",
-        "565 米",
-        "600 K",
-        "665 米"
+        "500米",
+        "565米",
+        "600米",
+        "665米"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "读下图回答 3-4 题NS[2 N\n(4)",
+      "material": "读原卷等高线图（第3～4题共用图）。",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第18页图像逐项核对",
+      "answerOrigin": "原卷参考答案第34页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理I-005",
       "subject": "地理",
       "topic": "海陆变迁与板块运动",
-      "prompt": "板块构造理论不能解释的现象是",
+      "prompt": "板块构造理论不能解释的现象是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理I",
@@ -14158,21 +14160,23 @@
       "options": [
         "日本多温泉",
         "美国多飓风",
-        "印尼多地震。。”",
+        "印尼多地震",
         "意大利多火山"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第18页图像逐项核对",
+      "answerOrigin": "原卷参考答案第34页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理I-006",
       "subject": "地理",
       "topic": "地球与经纬网",
-      "prompt": "A、B 两图是以极点为中心的俯视图，箭头表示地球自转方向，对图中 A、B 两图的描述错误的是",
+      "prompt": "对图中A、B两图的描述错误的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理I",
@@ -14184,29 +14188,25 @@
       "aend": 36,
       "answer": 3,
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "A图表示北半球",
+        "B图表示南半球",
+        "图中最大的圆圈纬度是0度",
+        "④点的经度是90°E"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "material": "读下图完成 6-7 题省A",
+      "material": "A、B两图是以极点为中心的俯视图，箭头表示地球自转方向。",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第18页图像逐项核对",
+      "answerOrigin": "原卷参考答案第34页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理I-007",
       "subject": "地理",
       "topic": "公转与四季",
-      "prompt": "既没有四季变化，又没有昼夜长短变化的点是",
+      "prompt": "既没有四季变化，又没有昼夜长短变化的点是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理I",
@@ -14218,20 +14218,19 @@
       "aend": 36,
       "answer": 3,
       "options": [
-        "OF",
-        "",
-        "Ox",
-        "OAK"
+        "①点",
+        "②点",
+        "③点",
+        "④点"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        1
-      ],
-      "material": "读下图完成 6-7 题省A",
+      "material": "A、B两图是以极点为中心的俯视图，箭头表示地球自转方向。",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第18页图像逐项核对",
+      "answerOrigin": "原卷参考答案第34页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理I-008",
@@ -14586,7 +14585,7 @@
       "id": "PAPER-22-地理I-020",
       "subject": "地理",
       "topic": "水循环与河流",
-      "prompt": "“三江源自然保护区 ”中的三江，除澜沧江以外，另外两条是",
+      "prompt": "“三江源自然保护区”中的三江，除澜沧江以外，另外两条是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理I",
@@ -14598,27 +14597,25 @@
       "aend": 36,
       "answer": 0,
       "options": [
-        "",
-        "",
-        "黄河、珠江 ”",
+        "长江、黄河",
+        "长江、雅鲁藏布江",
+        "黄河、珠江",
         "珠江、塔里木河"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        1
-      ],
-      "material": "读下图 “我国西部部分地区图 ”，完成 19-20 题。\neel f 7 ™ie ~ |一 <ara NAP 2021 年深圳生地会考考前 15 天必刷 6 套郑下-|",
-      "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "material": "",
+      "requiresFigure": false,
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第20页图像逐项核对",
+      "answerOrigin": "原卷参考答案第34页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理I-021",
       "subject": "地理",
       "topic": "中国的产业与交通",
-      "prompt": "图中 A、B 两个城市间的铁路线名称是ail 地. A“3 a aé ° ‘a-™ - 4 Wad Ye",
+      "prompt": "图中A、B两个城市间的铁路线名称是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理I",
@@ -14631,22 +14628,24 @@
       "answer": 2,
       "options": [
         "济青线",
-        "RAK",
+        "兖石线",
         "胶济线",
         "陇海线"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "读下图 “我国某地示意图 ”，完成 21-22 题。",
+      "material": "读图“我国某地示意图”。",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第20页图像逐项核对",
+      "answerOrigin": "原卷参考答案第34页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理I-022",
       "subject": "地理",
       "topic": "区域地理环境与未来图景",
-      "prompt": "夏季 A 城市比 B 城市气温高，其主要影响因素是",
+      "prompt": "夏季A城市比B城市气温高，其主要影响因素是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理I",
@@ -14665,16 +14664,18 @@
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "读下图 “我国某地示意图 ”，完成 21-22 题。",
+      "material": "读图“我国某地示意图”。",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第20页图像逐项核对",
+      "answerOrigin": "原卷参考答案第34页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理I-023",
       "subject": "地理",
       "topic": "区域地理环境与未来图景",
-      "prompt": "下列旅游景点与所在县 (市 ) 搭配正确的是",
+      "prompt": "下列旅游景点与所在县（市）搭配正确的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理I",
@@ -14686,26 +14687,25 @@
       "aend": 36,
       "answer": 1,
       "options": [
-        "，云门山风景区一一临胸 Be 仰天山一一青州",
-        "",
-        "青云山民俗游乐园一一昌邑",
-        "温泉老龙湾一一诸城"
+        "云门山风景区——临朐",
+        "仰天山——青州",
+        "青云山民俗游乐园——昌邑",
+        "温泉老龙湾——诸城"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        1
-      ],
       "material": "",
-      "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "requiresFigure": false,
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第20页图像逐项核对",
+      "answerOrigin": "原卷参考答案第34页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理I-024",
       "subject": "地理",
       "topic": "天气与气候",
-      "prompt": "滩坊市农业发达的社会经济条件是",
+      "prompt": "潍坊市农业发达的社会经济条件是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理I",
@@ -14726,8 +14726,10 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第20页图像逐项核对",
+      "answerOrigin": "原卷参考答案第34页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理I-025",
@@ -15126,7 +15128,7 @@
       "id": "PAPER-22-地理II-008",
       "subject": "地理",
       "topic": "认识大洲",
-      "prompt": "下列四幅图中箭头所示的海峡，不是两大洲分界线的是",
+      "prompt": "下列四幅图中箭头所示的海峡，不是两大洲分界线的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理II",
@@ -15138,29 +15140,25 @@
       "aend": 39,
       "answer": 0,
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "图A",
+        "图B",
+        "图C",
+        "图D"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        1,
-        2,
-        3
-      ],
       "material": "",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第25页图像逐项核对",
+      "answerOrigin": "原卷参考答案第37页",
+      "textNote": "已核对原卷地图选项A～D顺序及参考答案；选项以图中字母呈现，需查看原图。"
     },
     {
       "id": "PAPER-22-地理II-009",
       "subject": "地理",
       "topic": "了解地区",
-      "prompt": "下列关于东南亚与南亚地理特征相同点的叙述，正确的是",
+      "prompt": "下列关于东南亚与南亚地理特征相同点的叙述，正确的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理II",
@@ -15173,22 +15171,24 @@
       "answer": 0,
       "options": [
         "都有热带季风气候分布，农业生产具有良好的水热条件",
-        "大部分地区属于高原地形，地形平坦，士壤肥沃",
-        "河流众多，水量丰富，均自北向南注入印度洋 4",
-        "均有丰富的煤和石油资源了 Jes"
+        "大部分地区属于高原地形，地形平坦，土壤肥沃",
+        "河流众多，水量丰富，均自北向南注入印度洋",
+        "均有丰富的煤和石油资源"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第25页图像逐项核对",
+      "answerOrigin": "原卷参考答案第37页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理II-010",
       "subject": "地理",
       "topic": "走近国家",
-      "prompt": "右图为 “日本略图 ”，据此判断下列叙述正确的是 4 -一",
+      "prompt": "右图为“日本略图”，据此判断下列叙述正确的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理II",
@@ -15200,27 +15200,25 @@
       "aend": 39,
       "answer": 2,
       "options": [
-        "",
-        "",
-        "上日本重要的海港主要分布在 A 大洋沿岸 LA",
-        "日本工业集中分布在海域沿岸扫 9 aC a和区 /了"
+        "日本领土由图中的①、②、③、④四个大岛组成",
+        "图中⑤是日本的首都东京，位于濑户内海沿岸",
+        "日本重要的海港主要分布在A大洋沿岸",
+        "日本工业集中分布在B海域沿岸"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        1
-      ],
       "material": "",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第25页图像逐项核对",
+      "answerOrigin": "原卷参考答案第37页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理II-011",
       "subject": "地理",
       "topic": "中国的自然资源",
-      "prompt": "右图是 “俄罗斯亚洲部分和欧洲部分几种资源所占比例示意图 ”，读后判断俄罗斯亚洲部分占优势的资源是的‘90",
+      "prompt": "右图是“俄罗斯亚洲部分和欧洲部分几种资源所占比例示意图”，读后判断俄罗斯亚洲部分占优势的资源是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理II",
@@ -15233,22 +15231,24 @@
       "answer": 3,
       "options": [
         "淡水资源、科技力量",
-        "科技力量、人口 |",
-        "As 土地资源 ‘a 国欧洲部分",
-        "淡水资源、土地资源 20"
+        "科技力量、人口",
+        "人口、土地资源",
+        "淡水资源、土地资源"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第25页图像逐项核对",
+      "answerOrigin": "原卷参考答案第37页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理II-012",
       "subject": "地理",
       "topic": "水循环与河流",
-      "prompt": "根据我国夏季风的进退和雨带推移规律 , 结合雨带在工、贡地区的时间，| -一钢可以推断，一般年份，雨带推移至了地区〈长江流域 ) 的时间大致是 ry",
+      "prompt": "根据我国夏季风的进退和雨带推移规律，结合雨带在Ⅰ、Ⅲ地区的时间，可以推断，一般年份，雨带推移至Ⅱ地区（长江流域）的时间大致是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理II",
@@ -15260,23 +15260,25 @@
       "aend": 39,
       "answer": 1,
       "options": [
-        "5 月",
-        "6 月 2",
-        "7 月",
-        "8 月"
+        "5月",
+        "6月",
+        "7月",
+        "8月"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "CREE ht 淡水资源 AD 土地资源读 “我国东部雨带示意图 ”，完成 12 一 13 题。",
+      "material": "读“我国东部雨带示意图”。",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第25页图像逐项核对",
+      "answerOrigin": "原卷参考答案第37页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理II-013",
       "subject": "地理",
       "topic": "天气预报与自然灾害",
-      "prompt": "如果 7 月以后，雨带仍未推移进入工地区，我国东部地区将可能产生 ELE的灾害状况是二",
+      "prompt": "如果7月以后，雨带仍未推移进入Ⅰ地区，我国东部地区将可能产生的灾害状况是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理II",
@@ -15288,28 +15290,25 @@
       "aend": 39,
       "answer": 3,
       "options": [
-        "南时北涝 Bk BPE 了",
-        "",
-        "",
-        ""
+        "南旱北涝",
+        "南北皆旱",
+        "南北皆涝",
+        "南涝北旱"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        1,
-        2,
-        3
-      ],
-      "material": "",
+      "material": "读“我国东部雨带示意图”。",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第25页图像逐项核对",
+      "answerOrigin": "原卷参考答案第37页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理II-014",
       "subject": "地理",
       "topic": "中国的自然资源",
-      "prompt": "这幅漫画揭示的主要问题是 =",
+      "prompt": "这幅漫画揭示的主要问题是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理II",
@@ -15322,22 +15321,24 @@
       "answer": 2,
       "options": [
         "土地资源紧张",
-        "生物种类减少 LFF",
+        "生物种类减少",
         "水资源短缺",
-        "矿产资源村 OS) _—"
+        "矿产资源枯竭"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "读漫画，回答 14-15 题。",
-      "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "material": "读原卷漫画（第14～15题共用图）。",
+      "requiresFigure": true,
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第25页图像逐项核对",
+      "answerOrigin": "原卷参考答案第37页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理II-015",
       "subject": "地理",
       "topic": "中国的自然资源",
-      "prompt": "这一问题在我国十分突出，其解决途径主要有 RY 一@D 十分珍惜和合理利用每一寸土地，切实保护耕地 1 全 2 王|@@ 跨流域调水 “图节约用水，防治水污染鳃制定矿产资源保护法",
+      "prompt": "这一问题在我国十分突出，其解决途径主要有（　）\n①十分珍惜和合理利用每一寸土地，切实保护耕地\n②跨流域调水\n③节约用水，防治水污染\n④制定矿产资源保护法",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理II",
@@ -15349,29 +15350,25 @@
       "aend": 39,
       "answer": 1,
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "①②",
+        "②③",
+        "③④",
+        "①④"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "material": "读漫画，回答 14-15 题。",
+      "material": "读原卷漫画（第14～15题共用图）。",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第25—26页图像逐项核对",
+      "answerOrigin": "原卷参考答案第37页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理II-016",
       "subject": "地理",
       "topic": "天气与气候",
-      "prompt": "该山脉与淮河构成我国东部重要的地理界线，它们大致 <SRE we ‘ Ce OA OCSHRA ©1600 SKESMKEA OFMAKG Go 2 网非季风区的界线 “国亚热带与暖温带的界线 Te 2 Ks 2",
+      "prompt": "该山脉与淮河构成我国东部重要的地理界线，它们大致与我国的____吻合。\n①一月0℃等温线\n②1600毫米年等降水量线\n③季风区与非季风区的界线\n④亚热带与暖温带的界线",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理II",
@@ -15383,29 +15380,25 @@
       "aend": 39,
       "answer": 3,
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "①②",
+        "③④",
+        "①③",
+        "①④"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "material": "我国有一座很奇特的山脉，山脉以北夏秋季节革果挂满枝头，冬季树木落叶 ; 山脉以南稻田连片，柑桶满山，树木四季长青。据此，结合右图回答 16-17 A. .D> egal",
+      "material": "我国有一座很奇特的山脉，山脉以北夏秋季节苹果挂满枝头，冬季树木落叶；山脉以南稻田连片，柑橘满山，树木四季长青。据此，结合右图回答。",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第26页图像逐项核对",
+      "answerOrigin": "原卷参考答案第37页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理II-017",
       "subject": "地理",
       "topic": "水循环与河流",
-      "prompt": "关于该地理界线南、北两侧地理特征的叙述，正确的是",
+      "prompt": "关于该地理界线南、北两侧地理特征的叙述，正确的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理II",
@@ -15417,23 +15410,25 @@
       "aend": 39,
       "answer": 2,
       "options": [
-        "该线以北耕地以水为田主",
+        "该线以北耕地以水田为主",
         "该线以南冬季河流封冻",
-        "该线以北主要粮食作物是小麦、玉米“你们那边太冷了，我们受不了啊 ! ”",
-        "该线以南农作物一年一熟或两年三熟 ° ."
+        "该线以北主要粮食作物是小麦、玉米",
+        "该线以南农作物一年一熟或两年三熟"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "",
-      "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "material": "我国有一座很奇特的山脉，山脉以北夏秋季节苹果挂满枝头，冬季树木落叶；山脉以南稻田连片，柑橘满山，树木四季长青。据此，结合右图回答。",
+      "requiresFigure": true,
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第26页图像逐项核对",
+      "answerOrigin": "原卷参考答案第37页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理II-018",
       "subject": "地理",
       "topic": "区域地理环境与未来图景",
-      "prompt": "2010 年世博会举办城市的简称是 EXPO",
+      "prompt": "2010年世博会举办城市的简称是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理II",
@@ -15445,28 +15440,25 @@
       "aend": 39,
       "answer": 2,
       "options": [
-        "",
+        "京",
         "津",
-        "",
-        ""
+        "沪",
+        "渝"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        2,
-        3
-      ],
-      "material": "AB 2010 年世博会的会徽。据此回答 18 - 19 题。",
+      "material": "右图是2010年世博会的会徽。",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第26页图像逐项核对",
+      "answerOrigin": "原卷参考答案第37页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理II-019",
       "subject": "地理",
       "topic": "中国的产业与交通",
-      "prompt": "家住西安的张强同学，随和爸爸、妈妈乘火车经徐州去参观世博会，他们沿途经过的铁路干线应是ie 2% Be i Be Oy a 成 tt",
+      "prompt": "家住西安的张强同学，随爸爸、妈妈乘火车经徐州去参观世博会，他们沿途经过的铁路干线应是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理II",
@@ -15478,29 +15470,25 @@
       "aend": 39,
       "answer": 3,
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "陇海—京广",
+        "陇海—宝成",
+        "陇海—京九",
+        "陇海—京沪"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "material": "AB 2010 年世博会的会徽。据此回答 18 - 19 题。",
-      "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "material": "右图是2010年世博会的会徽。",
+      "requiresFigure": false,
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第26页图像逐项核对",
+      "answerOrigin": "原卷参考答案第37页",
+      "textNote": "原卷四个铁路示意图中的线路名称按实际位置A～D转为文字，答案与原卷一致。"
     },
     {
       "id": "PAPER-22-地理II-020",
       "subject": "地理",
       "topic": "中国的自然资源",
-      "prompt": "关于我国工业的叙述，正确的是GD 我国最大的煤炭基地是陕西@@ 京津唐地区煤、铁、石油等矿产资源丰富，是我国北方地区重要的工业基地图位于黄河流域的钢铁工业基地有包头、太原等国上海钢铁工业基地发展的资源条件是靠近我国著名的铁矿产地",
+      "prompt": "关于我国工业的叙述，正确的是（　）\n①我国最大的煤炭基地是陕西\n②京津唐地区煤、铁、石油等矿产资源丰富，是我国北方地区重要的工业基地\n③位于黄河流域的钢铁工业基地有包头、太原等\n④上海钢铁工业基地发展的资源条件是靠近我国著名的铁矿产地",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理II",
@@ -15512,23 +15500,19 @@
       "aend": 39,
       "answer": 1,
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "①②",
+        "②③",
+        "③④",
+        "②④"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        1,
-        2,
-        3
-      ],
       "material": "",
-      "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "requiresFigure": false,
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第26—27页图像逐项核对",
+      "answerOrigin": "原卷参考答案第37页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理II-021",
@@ -16099,7 +16083,7 @@
       "id": "PAPER-22-地理III-012",
       "subject": "地理",
       "topic": "水循环与河流",
-      "prompt": "图中所示的河流是 )",
+      "prompt": "图中所示的河流是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理III",
@@ -16112,27 +16096,24 @@
       "answer": 2,
       "options": [
         "长江",
-        "",
-        "",
-        ""
+        "海河",
+        "黄河",
+        "黑龙江"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        1,
-        2,
-        3
-      ],
-      "material": "",
+      "material": "读我国某大河流域示意图，依据图示信息并结合所学知识作答。",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第32页图像逐项核对",
+      "answerOrigin": "原卷参考答案第40页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理III-013",
       "subject": "地理",
       "topic": "综合或待归类",
-      "prompt": "我国古籍中以 “河水一石，其泥六斗 ”描述该河的多沙状况。\n这种状况出现的河段是 (  )",
+      "prompt": "我国古籍中以“河水一石，其泥六斗”描述该河的多沙状况。这种状况出现的河段是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理III",
@@ -16144,29 +16125,25 @@
       "aend": 41,
       "answer": 2,
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "①②",
+        "②④",
+        "③④",
+        "①③"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "material": "",
+      "material": "读我国某大河流域示意图，依据图示信息并结合所学知识作答。",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第32页图像逐项核对",
+      "answerOrigin": "原卷参考答案第40页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理III-014",
       "subject": "地理",
       "topic": "天气与气候",
-      "prompt": "造成 “河水一石，其泥六斗 ” 的人为原因是 (  )\n人",
+      "prompt": "造成“河水一石，其泥六斗”的人为原因是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理III",
@@ -16179,22 +16156,24 @@
       "answer": 3,
       "options": [
         "气候干旱",
-        "士质疏松，易容于水 Zz",
+        "土质疏松，易溶于水",
         "降水集中，多暴雨",
-        "开垦、采矿、修路等活动破坏地表、利"
+        "开垦、采矿、修路等活动破坏地表"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "",
+      "material": "读我国某大河流域示意图，依据图示信息并结合所学知识作答。",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第32页图像逐项核对",
+      "answerOrigin": "原卷参考答案第40页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理III-015",
       "subject": "地理",
       "topic": "公转与四季",
-      "prompt": "读右图，我国土地利用类型的百分比示意图，可利用草地 32.69\n下列说法正确的是 (  ) 林地 16.6%",
+      "prompt": "读右图，我国土地利用类型的百分比示意图，下列说法正确的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理III",
@@ -16206,27 +16185,25 @@
       "aend": 41,
       "answer": 3,
       "options": [
-        "我国的土地资源类型齐全，耕地、林地比重大。 Raa 地",
-        "我国的土地资源中介地比重小，难利用地比重小。 Tn NRE",
-        "",
-        ""
+        "我国的土地资源类型齐全，耕地、林地比重大。",
+        "我国的土地资源中草地比重小，难利用地比重小。",
+        "我国的土地资源类型齐全，后备土地充足。",
+        "我国的土地资源类型齐全，耕地、林地比重小。"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        2,
-        3
-      ],
-      "material": "",
-      "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "material": "原图各类土地面积百分比：\n可利用草地32.6%；林地16.6%；耕地13.5%；工矿交通城市用地和内陆水域等15.7%；沙漠、石头、山地、永久积雪和冰川21.6%（难利用土地）。",
+      "requiresFigure": false,
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第32页图像逐项核对",
+      "answerOrigin": "原卷参考答案第40页",
+      "textNote": "已按原图数字转写土地利用类型及占比，可通过原图核对；不作为当前年份统计数据。"
     },
     {
       "id": "PAPER-22-地理III-016",
       "subject": "地理",
       "topic": "综合或待归类",
-      "prompt": "“芒种 ”时济南的昼夜长短的情况是 (  ) > <“",
+      "prompt": "“芒种”时济南的昼夜长短的情况是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理III",
@@ -16238,23 +16215,25 @@
       "aend": 41,
       "answer": 0,
       "options": [
-        "异长夜短。",
-        "昼短夜长 os -",
+        "昼长夜短",
+        "昼短夜长",
         "昼夜等长",
-        "昼最长夜最短上"
+        "昼最长夜最短"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "中国 “二十四节气 ”被列入联合国教科文组织人类非物质文化遗产代表作名录。二十四节气是根据太阳在黄道〈即地球绕太阳公转的轨道 ) 上的位置来划分的。开国示意全 “二十四节气 ”，读图完成 16~17 题。 ws RES x",
+      "material": "中国“二十四节气”被列入联合国教科文组织人类非物质文化遗产代表作名录。二十四节气是根据太阳在黄道（即地球绕太阳公转的轨道）上的位置来划分的。下图示意一年“二十四节气”。",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第32页图像逐项核对",
+      "answerOrigin": "原卷参考答案第40页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理III-017",
       "subject": "地理",
       "topic": "综合或待归类",
-      "prompt": "二十四节气文化内涵丰富，指导农时是其重要作用之一。\n根据二十四节气名称推测，以下地区中，最适宜用二十四 = oa\n节气指导农时的地区是 (  ) at te\nA 黄河中下游地区",
+      "prompt": "二十四节气文化内涵丰富，指导农时是其重要作用之一。根据二十四节气名称推测，以下地区中，最适宜用二十四节气指导农时的地区是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理III",
@@ -16266,26 +16245,25 @@
       "aend": 41,
       "answer": 0,
       "options": [
-        "",
-        "南沙群岛 > her,",
+        "黄河中下游地区",
+        "南沙群岛",
         "青藏高原",
-        "海南岛 2 oe€ { = % cs"
+        "海南岛"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0
-      ],
-      "material": "中国 “二十四节气 ”被列入联合国教科文组织人类非物质文化遗产代表作名录。二十四节气是根据太阳在黄道〈即地球绕太阳公转的轨道 ) 上的位置来划分的。开国示意全 “二十四节气 ”，读图完成 16~17 题。 ws RES x",
+      "material": "中国“二十四节气”被列入联合国教科文组织人类非物质文化遗产代表作名录。二十四节气是根据太阳在黄道（即地球绕太阳公转的轨道）上的位置来划分的。下图示意一年“二十四节气”。",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第32页图像逐项核对",
+      "answerOrigin": "原卷参考答案第40页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理III-018",
       "subject": "地理",
       "topic": "走近国家",
-      "prompt": "前来参加我国阅兵活动的国家中，面积最大的是 (  )",
+      "prompt": "前来参加我国阅兵活动的国家中，面积最大的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理III",
@@ -16298,25 +16276,24 @@
       "answer": 1,
       "options": [
         "墨西哥",
-        "RE OC. 巴基斯坦",
-        "",
+        "俄罗斯",
+        "巴基斯坦",
         "蒙古"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        2
-      ],
-      "material": "纪念中国人民抗日战争暨世界反法西斯战争胜利 70 周年阅兵式于 2015 年 9 月 3 日在北京隆重举行。多个国家的元首、政府首脑及高级官员应邀出席。据此完成 18-20 题。",
-      "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "material": "纪念中国人民抗日战争暨世界反法西斯战争胜利70周年阅兵式于2015年9月3日在北京隆重举行。多个国家的元首、政府首脑及高级官员应邀出席。",
+      "requiresFigure": false,
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第32页图像逐项核对",
+      "answerOrigin": "原卷参考答案第40页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理III-019",
       "subject": "地理",
       "topic": "世界的居民与文化",
-      "prompt": "我国历次阅兵式都安排在北京举行，这体现了北京的哪一种城市职能 ? (  )",
+      "prompt": "我国历次阅兵式都安排在北京举行，这体现了北京的哪一种城市职能？（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理III",
@@ -16328,17 +16305,19 @@
       "aend": 41,
       "answer": 1,
       "options": [
-        "国际交往中心 “",
+        "国际交往中心",
         "全国政治中心",
-        "全国经济中心 ”",
+        "全国经济中心",
         "全国文化中心"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "纪念中国人民抗日战争暨世界反法西斯战争胜利 70 周年阅兵式于 2015 年 9 月 3 日在北京隆重举行。多个国家的元首、政府首脑及高级官员应邀出席。据此完成 18-20 题。",
+      "material": "纪念中国人民抗日战争暨世界反法西斯战争胜利70周年阅兵式于2015年9月3日在北京隆重举行。多个国家的元首、政府首脑及高级官员应邀出席。",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第32页图像逐项核对",
+      "answerOrigin": "原卷参考答案第40页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理III-020",
@@ -16375,7 +16354,7 @@
       "id": "PAPER-22-地理III-021",
       "subject": "地理",
       "topic": "世界的居民与文化",
-      "prompt": "关于日本的地理特征，下列描述不正确的是 (  ) (下 ee2",
+      "prompt": "关于日本的地理特征，下列描述不正确的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理III",
@@ -16387,27 +16366,25 @@
       "aend": 41,
       "answer": 2,
       "options": [
-        "Sil, Whe OB. 海岸线曲折，多优良港湾 &",
-        "",
-        "矿产资源丰富 oD. 是东西方文化兼容的典型 wd A",
-        ""
+        "多火山、地震",
+        "海岸线曲折，多优良港湾",
+        "矿产资源丰富",
+        "是东西方文化兼容的典型"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        1,
-        3
-      ],
-      "material": "读右图，日本略图，回答 21-22 题。 RB sl",
+      "material": "读右图，日本略图。",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第32页图像逐项核对",
+      "answerOrigin": "原卷参考答案第40页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理III-022",
       "subject": "地理",
       "topic": "世界的居民与文化",
-      "prompt": "日本工业集中分布在图中阴影地区，主要是因为该地区 (  )",
+      "prompt": "日本工业集中分布在图中阴影地区，主要是因为该地区（　）\n①城市和人口集中，是国内最大的消费地\n②环境污染较轻\n③港口条件优越，巨型船舶可以停靠\n④原料、燃料主要依靠进口，产品主要依靠出口",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理III",
@@ -16419,28 +16396,25 @@
       "aend": 41,
       "answer": 3,
       "options": [
-        "DO",
-        "",
-        "",
-        ""
+        "①②③",
+        "②③④",
+        "①②④",
+        "①③④"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        1,
-        2,
-        3
-      ],
-      "material": "读右图，日本略图，回答 21-22 题。",
+      "material": "读右图，日本略图。",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第32—33页图像逐项核对",
+      "answerOrigin": "原卷参考答案第40页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理III-023",
       "subject": "地理",
       "topic": "公转与四季",
-      "prompt": "我国南极科学考察站中，不会出现极尽极夜的是〔 ) 人 SQ),",
+      "prompt": "我国南极科学考察站中，不会出现极昼极夜的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理III",
@@ -16452,23 +16426,25 @@
       "aend": 41,
       "answer": 0,
       "options": [
-        "长城站。",
-        "昆仓站 SR MWg 了",
-        "泰山站 ”",
-        "中山站人 oy feo RA"
+        "长城站",
+        "昆仑站",
+        "泰山站",
+        "中山站"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "20读右图，南极地区略图，读图完成 23-24 题。 SUE.",
+      "material": "读右图，南极地区略图。",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第33页图像逐项核对",
+      "answerOrigin": "原卷参考答案第40页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理III-024",
       "subject": "地理",
       "topic": "认识大洲",
-      "prompt": "关于南极洲地理环境特征叙述，正确的是〈 ) ie Lae :",
+      "prompt": "关于南极洲地理环境特征叙述，正确的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理III",
@@ -16480,26 +16456,25 @@
       "aend": 41,
       "answer": 2,
       "options": [
-        "四周临海，气候炎热 a AZIN Y",
-        "",
-        "AVE, ACERT ‘六 \\ 5",
-        "冰雪覆盖，没有生物 LN"
+        "四周临海，气候炎热",
+        "地势低平，烈风较多",
+        "纬度最高，终年酷寒",
+        "冰雪覆盖，没有生物"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        1
-      ],
-      "material": "20读右图，南极地区略图，读图完成 23-24 题。 SUE.",
+      "material": "读右图，南极地区略图。",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第33页图像逐项核对",
+      "answerOrigin": "原卷参考答案第40页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理III-025",
       "subject": "地理",
       "topic": "中国的自然资源",
-      "prompt": "下列自然资源中，属于非可再生资源的是 (  )",
+      "prompt": "下列自然资源中，属于非可再生资源的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理III",
@@ -16511,23 +16486,25 @@
       "aend": 41,
       "answer": 3,
       "options": [
-        "和森林资源",
+        "森林资源",
         "耕地资源",
         "水资源",
-        "WPA"
+        "矿产资源"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第33页图像逐项核对",
+      "answerOrigin": "原卷参考答案第40页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理III-026",
       "subject": "地理",
       "topic": "综合或待归类",
-      "prompt": "我国海岸线漫长，海域辽阔。图中四所在海域名称是 ( )",
+      "prompt": "我国海岸线漫长，海域辽阔。图中①所在海域名称是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理III",
@@ -16541,21 +16518,23 @@
       "options": [
         "黄海",
         "渤海",
-        "F",
+        "青海",
         "东海"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "右图为我国局部地区油料作物、糖料作物分布示意图。据此回答 26-28 题。",
+      "material": "右图为我国局部地区油料作物、糖料作物分布示意图。",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第33页图像逐项核对",
+      "answerOrigin": "原卷参考答案第40页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理III-027",
       "subject": "地理",
       "topic": "东北地区",
-      "prompt": "山东鲁花集团有限公司是一家大型的民营企业、中国民族品牌、农业 RAD产业化国家重点龙头企业，花生油年生产能力 80 ime, RES OS",
+      "prompt": "山东鲁花集团有限公司是一家大型的民营企业、中国民族品牌、农业产业化国家重点龙头企业，花生油年生产能力80万吨，为中国花生油第一品牌。根据图文材料可以判断该公司生产花生油的主要原料来自（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理III",
@@ -16567,26 +16546,25 @@
       "aend": 41,
       "answer": 3,
       "options": [
-        "一品牌。根据图文材料可以判断该司生产花生油的主要原料来自 ( 。 ) “fs人 .长江中下游平原",
-        "",
+        "长江中下游平原",
+        "南部沿海",
         "东北平原",
-        "华北地区 rane"
+        "华北地区"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        1
-      ],
-      "material": "",
+      "material": "右图为我国局部地区油料作物、糖料作物分布示意图。",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第33页图像逐项核对",
+      "answerOrigin": "原卷参考答案第40页",
+      "textNote": "原卷企业背景信息为历史考试材料；按图示作答，不将其作为当前企业产能或市场地位数据。"
     },
     {
       "id": "PAPER-22-地理III-028",
       "subject": "地理",
       "topic": "综合或待归类",
-      "prompt": "从四种农作物的分布来看，按照对热量需求由低到高顺序排列，\n正确的是 (  )",
+      "prompt": "从四种农作物的分布来看，按照对热量需求由低到高顺序排列，正确的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理III",
@@ -16599,26 +16577,24 @@
       "answer": 2,
       "options": [
         "甘蔗、油菜、花生、甜菜",
-        "",
-        "醋菜、花生、油菜、甘蘑",
-        ""
+        "甜菜、花生、甘蔗、油菜",
+        "甜菜、花生、油菜、甘蔗",
+        "甜菜、油菜、花生、甘蔗"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        1,
-        3
-      ],
-      "material": "右图为我国局部地区油料作物、糖料作物分布示意图。据此回答 26-28 题。",
+      "material": "右图为我国局部地区油料作物、糖料作物分布示意图。",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第33页图像逐项核对",
+      "answerOrigin": "原卷参考答案第40页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-地理III-029",
       "subject": "地理",
       "topic": "世界的居民与文化",
-      "prompt": "关于我国人口叙述正确的是 (  )",
+      "prompt": "关于我国人口叙述正确的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理III",
@@ -16630,23 +16606,25 @@
       "aend": 41,
       "answer": 3,
       "options": [
-        "我国改变了人口的基本国策。",
+        "我国改变了人口的基本国策",
         "我国人口基数大，但新增加的人口数量不大",
         "我国人口东少西多",
         "我国城镇人口已经多于农村人口"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "",
+      "material": "2014年1月至6月，全国各省陆续实施单独二孩政策。2015年10月29日，十八届五中全会公报提出，全面实施一对夫妇可生育两个孩子政策。据此作答。",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第33页图像逐项核对",
+      "answerOrigin": "原卷参考答案第40页",
+      "textNote": "按原卷2014—2015年历史材料背景作答，不作为当前人口数据。"
     },
     {
       "id": "PAPER-22-地理III-030",
       "subject": "地理",
       "topic": "世界的居民与文化",
-      "prompt": "我国人口政策由单独二孩到全面二孩的实施有利于 (  )",
+      "prompt": "我国人口政策由单独二孩到全面二孩的实施有利于（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 地理III",
@@ -16661,14 +16639,16 @@
         "提高我国人口素质",
         "解决我国人口基数过大问题",
         "延缓我国人口老龄化的进程",
-        "改变我国人口负增长现状二、综合是 Z"
+        "改变我国人口负增长现状"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "",
+      "material": "2014年1月至6月，全国各省陆续实施单独二孩政策。2015年10月29日，十八届五中全会公报提出，全面实施一对夫妇可生育两个孩子政策。据此作答。",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第33页图像逐项核对",
+      "answerOrigin": "原卷参考答案第40页",
+      "textNote": "仅按原卷历史政策语境作答，并非当前人口政策。"
     },
     {
       "id": "PAPER-22-地理III-031",

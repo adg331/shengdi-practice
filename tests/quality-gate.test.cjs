@@ -275,6 +275,101 @@ run('selected=v23Sample.answer;submit()');assert.equal(run('state.attempts[0].id
 assert.equal(run('state.attempts[0].correct'),true);assert.equal(run('state.attempts[0].self'),false);
 run('state.attempts=[]');
 
+
+// V24: original-source geography choice review, with retained image labels and shared stems.
+const v24Batches=[
+  [
+    "PAPER-22-地理I-",
+    {
+      "001": "A",
+      "002": "B",
+      "003": "B",
+      "004": "B",
+      "005": "B",
+      "006": "D",
+      "007": "D",
+      "020": "A",
+      "021": "C",
+      "022": "B",
+      "023": "B",
+      "024": "C"
+    }
+  ],
+  [
+    "PAPER-22-地理II-",
+    {
+      "008": "A",
+      "009": "A",
+      "010": "C",
+      "011": "D",
+      "012": "B",
+      "013": "D",
+      "014": "C",
+      "015": "B",
+      "016": "D",
+      "017": "C",
+      "018": "C",
+      "019": "D",
+      "020": "B"
+    }
+  ],
+  [
+    "PAPER-22-地理III-",
+    {
+      "012": "C",
+      "013": "C",
+      "014": "D",
+      "015": "D",
+      "016": "A",
+      "017": "A",
+      "018": "B",
+      "019": "B",
+      "021": "C",
+      "022": "D",
+      "023": "A",
+      "024": "C",
+      "025": "D",
+      "026": "A",
+      "027": "D",
+      "028": "C",
+      "029": "D",
+      "030": "C"
+    }
+  ]
+];
+
+let v24Count=0;
+for(const [prefix,answers] of v24Batches) for(const [suffix,letter] of Object.entries(answers)){
+  const id=prefix+suffix,q=bank.find(q=>q.id===id);
+  assert.ok(q,id);assert.equal(q.textStatus,"manual_checked",id);
+  assert.equal(q.type,"single",id);assert.equal(q.answer,letter.charCodeAt(0)-65,id);
+  assert.equal(q.grading,undefined,id);assert.equal(q.options.length,4,id);
+  assert.ok(q.options.every(o=>typeof o==="string"&&o.trim()),id);
+  assert.ok(!q.optionMissing?.length&&!q.optionImage,id);
+  assert.match(q.textOrigin,/对照原卷第.*页图像逐项核对/);
+  assert.match(q.answerOrigin,/原卷参考答案第.*页/);
+  assert.equal(run('practiceEligible(builtin.find(q=>q.id==='+JSON.stringify(id)+'))'),true,id);
+  assert.equal(run('needsSelfGrade(builtin.find(q=>q.id==='+JSON.stringify(id)+'))'),false,id);
+  v24Count++;
+}
+assert.equal(v24Count,43);
+for(const id of ["PAPER-22-地理I-008","PAPER-22-地理I-019","PAPER-22-地理I-025","PAPER-22-地理III-020"]){
+  assert.ok(expected.includes(id),id+" original ambiguity or inconsistent answer must stay held");
+}
+assert.equal(bank.find(q=>q.id==="PAPER-22-地理I-001").material,bank.find(q=>q.id==="PAPER-22-地理I-002").material);
+assert.equal(bank.find(q=>q.id==="PAPER-22-地理I-002").requiresFigure,true);
+assert.deepEqual(bank.find(q=>q.id==="PAPER-22-地理II-015").options,["①②","②③","③④","①④"]);
+assert.deepEqual(bank.find(q=>q.id==="PAPER-22-地理II-019").options,["陇海—京广","陇海—宝成","陇海—京九","陇海—京沪"]);
+assert.match(bank.find(q=>q.id==="PAPER-22-地理III-015").material,/32\.6%.*16\.6%.*13\.5%.*15\.7%.*21\.6%/);
+assert.match(bank.find(q=>q.id==="PAPER-22-地理III-030").material,/2015年10月29日/);
+run('globalThis.v24Sample=builtin.find(q=>q.id==="PAPER-22-地理II-008");start([v24Sample],"QA")');
+assert.match(nodes['#main'].innerHTML,/图A/);assert.ok(!/<img\b/.test(nodes['#main'].innerHTML));
+click({act:'toggleOriginal'});assert.match(nodes['#main'].innerHTML,/assets\/22\/025\.webp/);
+run('selected=v24Sample.answer;submit()');
+assert.equal(run('state.attempts[0].id'),"PAPER-22-地理II-008");assert.equal(run('state.attempts[0].correct'),true);
+assert.equal(run('state.attempts[0].self'),false);
+run('state.attempts=[]');
+
 const q23=repaired.find(q=>q.id.endsWith('023'));
 assert.match(q23.material,/2\.5亿美元/);assert.match(q23.prompt,/阿尔卑斯山峰/);assert.match(q23.reference,/冰岛.*大西洋.*欧盟.*发达.*C、B/);
 assert.ok(!/BAW|SLANG|原卷（4）为简答/.test(q23.prompt));
@@ -336,5 +431,5 @@ assert.equal(run('questionBank().length'),total+20);
 run('state.attempts=questionBank().filter(q=>practiceEligible(q)&&DAILY_GROUPS[1].subjects.includes(q.subject)).map((q,i)=>event(q,true,Date.now()-i));page="home";render()');
 assert.equal(run('dailyGroupPool(DAILY_GROUPS[1],questionBank(),rewardStatus()).length'),0);
 click({act:'daily',dailyGroup:'combined'});assert.equal(run('page'),'home');
-run('page="settings";render()');assert.match(nodes['#main'].innerHTML,/V23 · /);assert.match(nodes['#main'].innerHTML,/道待核对/);
-console.log("PASS V18–V23: quality holds never enter automatic practice/review, repaired source sample eligible and self-graded, original image opt-in, held history/counters/reward preserved, counts and empty-pool behavior.");
+run('page="settings";render()');assert.match(nodes['#main'].innerHTML,/V24 · /);assert.match(nodes['#main'].innerHTML,/道待核对/);
+console.log("PASS V18–V24: quality holds never enter automatic practice/review, repaired source sample eligible and self-graded, original image opt-in, held history/counters/reward preserved, counts and empty-pool behavior.");

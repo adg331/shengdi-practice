@@ -1667,7 +1667,9 @@ function rewardPlaySound(force=false){
 }
 const DAILY_GROUPS=Object.freeze([
   Object.freeze({id:"english",name:"英语打卡",subjects:Object.freeze(["英语"])}),
-  Object.freeze({id:"combined",name:"生物 / 地理 / 历史打卡",subjects:Object.freeze(["生物","地理","历史"])})
+  // Keep the existing combined launcher key; it now covers only biology and geography.
+  Object.freeze({id:"combined",name:"生地打卡",subjects:Object.freeze(["生物","地理"])}),
+  Object.freeze({id:"history",name:"历史打卡",subjects:Object.freeze(["历史"])})
 ]);
 function dailyGroupPool(group,bank,r){return bank.filter(q=>group.subjects.includes(q.subject)&&practiceEligible(q)&&!r.todayIds.has(q.id))}
 function rewardStartDaily(id="combined"){
@@ -1683,7 +1685,7 @@ function rewardStartDaily(id="combined"){
 function dailyLaunches(r,bank){
   return '<div class="daily-launches">'+DAILY_GROUPS.map((g,i)=>{
     const n=Math.min(20,dailyGroupPool(g,bank,r).length);
-    return '<button class="daily-launch '+(i===0?'primary':'secondary')+'" data-act="daily" data-daily-group="'+g.id+'" '+(!n?'disabled':'')+'><span class="daily-label"><strong>'+h(g.name)+'</strong><small>'+(n?'目标 30% 错题 · 优先薄弱题':'今日可练的不同题已全部完成')+'</small></span><span class="daily-count">'+(n?'开始 '+n+' 题':'已完成')+'</span></button>';
+    return '<button class="daily-launch '+(i===0?'primary':'secondary')+'" data-act="daily" data-daily-group="'+g.id+'" '+(!n?'disabled':'')+'><span class="daily-label"><strong>'+h(g.name)+'</strong><small>'+(n?(g.id==='combined'?'生物 · 地理 · ':'')+'目标 30% 错题 · 优先薄弱题':'今日可练的不同题已全部完成')+'</small></span><span class="daily-count">'+(n?'开始 '+n+' 题':'已完成')+'</span></button>';
   }).join("")+'</div><button class="secondary checkin-collection" data-page="collection">收藏馆</button>';
 }
 function rewardHome(){

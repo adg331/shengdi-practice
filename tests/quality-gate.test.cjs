@@ -405,7 +405,11 @@ assert.equal(run('practiceMix([held1,held2,regular],20).length'),1);
 const total=run('questionBank().length');
 assert.equal(total,bank.length+2);
 // In all automatic pickers, even a very high-priority held item is never selected.
-click({act:'daily',dailyGroup:'combined'});assert.equal(run('session.items.length'),20);assert.equal(run('sel().every(practiceEligible)'),true);
+for(const [group,subjects] of [["english",["英语"]],["combined",["生物","地理"]],["history",["历史"]]]){
+  click({act:'daily',dailyGroup:group});
+  assert.equal(run('session.items.length'),20);assert.equal(run('sel().every(practiceEligible)'),true);
+  assert.equal(run('sel().every(q=>'+JSON.stringify(subjects)+'.includes(q.subject))'),true);
+}
 run('startPractice("全部","全部",0,"全部","全部")');assert.equal(run('session.items.length'),bank.length-expected.length);assert.equal(run('sel().every(practiceEligible)'),true);
 run('page="practice";subject="地理";topic="QA-quality-only";render()');
 assert.match(nodes['#main'].innerHTML,/0 道可练 · 2 道待核对/);
@@ -431,5 +435,8 @@ assert.equal(run('questionBank().length'),total+20);
 run('state.attempts=questionBank().filter(q=>practiceEligible(q)&&DAILY_GROUPS[1].subjects.includes(q.subject)).map((q,i)=>event(q,true,Date.now()-i));page="home";render()');
 assert.equal(run('dailyGroupPool(DAILY_GROUPS[1],questionBank(),rewardStatus()).length'),0);
 click({act:'daily',dailyGroup:'combined'});assert.equal(run('page'),'home');
-run('page="settings";render()');assert.match(nodes['#main'].innerHTML,/V24 · /);assert.match(nodes['#main'].innerHTML,/道待核对/);
-console.log("PASS V18–V24: quality holds never enter automatic practice/review, repaired source sample eligible and self-graded, original image opt-in, held history/counters/reward preserved, counts and empty-pool behavior.");
+assert.match(nodes['#main'].innerHTML,/data-daily-group="combined" disabled/);
+assert.doesNotMatch(nodes['#main'].innerHTML,/data-daily-group="history" disabled/);
+click({act:'daily',dailyGroup:'history'});assert.equal(run('session.items.length'),20);assert.equal(run('sel().every(q=>q.subject==="历史"&&practiceEligible(q))'),true);
+run('page="settings";render()');assert.match(nodes['#main'].innerHTML,/V25 · /);assert.match(nodes['#main'].innerHTML,/道待核对/);
+console.log("PASS V18–V25: quality holds never enter automatic practice/review, repaired source sample eligible and self-graded, original image opt-in, held history/counters/reward preserved, counts and empty-pool behavior.");

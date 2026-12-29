@@ -44,8 +44,9 @@ assert.deepEqual(clone(run(`(()=>{let q=english[1],arr=[event(q,true,yesterday),
 run(`state.attempts=[];for(let i=0;i<10;i++){for(let j=0;j<i+1;j++)state.attempts.push(event(english[i],false,yesterday+i*100+j))}state.attempts.push(event(english[9],false,Date.now()));
 state.attempts.push(event(english[10],true,yesterday));
 globalThis.expectedTop=wrongItems("英语",false).filter(q=>!rewardStatus().todayIds.has(q.id)).slice(0,6).map(q=>q.id).sort();page="home";render()`);
-assert.match(nodes["#main"].innerHTML,/英语打卡/);assert.match(nodes["#main"].innerHTML,/生物 \/ 地理 \/ 历史打卡/);
-assert.equal((nodes["#main"].innerHTML.match(/开始 20 题/g)||[]).length,2);
+assert.match(nodes["#main"].innerHTML,/英语打卡/);assert.match(nodes["#main"].innerHTML,/生地打卡/);assert.match(nodes["#main"].innerHTML,/历史打卡/);
+assert.equal((nodes["#main"].innerHTML.match(/开始 20 题/g)||[]).length,3);
+assert.deepEqual(clone(run("DAILY_GROUPS.map(g=>[g.id,g.name,[...g.subjects]])")),[["english","英语打卡",["英语"]],["combined","生地打卡",["生物","地理"]],["history","历史打卡",["历史"]]]);
 assert.match(nodes["#main"].innerHTML,/30% 错题/);
 click({act:"daily",dailyGroup:"english"});
 assert.equal(run("session.items.length"),20);
@@ -61,24 +62,40 @@ assert.equal(run('wrongItems("英语",false)[0].id'),run('english[21].id'));
 assert.deepEqual(clone(run(`(()=>{let p=progress(),items=practiceMix(english.slice(20,50),20,p);return [items.length,items.filter(q=>isPending(p.get(q.id))).length]})()`)),[20,2]);
 run('state.attempts=english.slice(0,30).map((q,i)=>event(q,false,yesterday+i))');
 assert.deepEqual(clone(run(`(()=>{let p=progress(),items=practiceMix(english.slice(0,25),20,p);return [items.length,items.filter(q=>isPending(p.get(q.id))).length,practiceMix(english.slice(0,7),20,p).length]})()`)),[20,20,7]);
-// Mixed session: 7/7/6, top six eligible review questions, no English.
+// V25: biology/geography split 10/10; high-score history items cannot leak into that pool.
 run(`state.attempts=[];for(const qs of [bio,geo,history])for(let i=0;i<8;i++)state.attempts.push(event(qs[i],false,yesterday+i));
 for(let i=0;i<7;i++)for(let j=0;j<5;j++)state.attempts.push(event(bio[i],false,yesterday+500+i*10+j));
-globalThis.topMixed=wrongItems("全部",false).slice(0,6).map(q=>q.id).sort();page="home";render()`);
+for(let i=0;i<8;i++)for(let j=0;j<12;j++)state.attempts.push(event(history[i],false,yesterday+1000+i*20+j));
+globalThis.topMixed=wrongItems("全部",false).filter(q=>["生物","地理"].includes(q.subject)&&practiceEligible(q)).slice(0,6).map(q=>q.id).sort();page="home";render()`);
 click({act:"daily",dailyGroup:"combined"});
 assert.equal(run("session.items.length"),20);
-assert.deepEqual(Object.values(clone(run("groupCounts()"))).sort(),[6,7,7]);
+assert.deepEqual(clone(run("groupCounts()")),{生物:10,地理:10,历史:0});
 assert.deepEqual(clone(run('(()=>{const p=progress();return sessionQuestions().filter(q=>isPending(p.get(q.id))).map(q=>q.id).sort()})()')),clone(run("topMixed")));
-assert.equal(run('sessionQuestions().every(q=>q.subject!=="英语")'),true);
-const firstLight=Object.entries(clone(run("groupCounts()"))).find(([,n])=>n===6)[0];
+assert.equal(run('sessionQuestions().every(q=>["生物","地理"].includes(q.subject))'),true);
 run('state.attempts.push(...sessionQuestions().map((q,i)=>event(q,true,Date.now()-i)))');
 click({act:"daily",dailyGroup:"combined"});
 assert.equal(run('session.items.some(id=>rewardStatus().todayIds.has(id))'),false);
-assert.deepEqual(Object.values(clone(run("groupCounts()"))).sort(),[6,7,7]);
-assert.notEqual(Object.entries(clone(run("groupCounts()"))).find(([,n])=>n===6)[0],firstLight);
-// If a subject is exhausted today, reallocate only to the other allowed subjects, never repeat.
-run('state.attempts=builtin.filter(q=>q.subject==="历史").map((q,i)=>event(q,true,Date.now()-i));rewardStartDaily("combined")');
-assert.equal(run('session.items.length'),20);assert.deepEqual(clone(run('groupCounts()')),{生物:10,地理:10,历史:0});
+assert.deepEqual(clone(run("groupCounts()")),{生物:10,地理:10,历史:0});
+// History is entirely separate, prioritizes six highest pending scores, and excludes today.
+run('state.attempts.push(event(history[0],false,Date.now()));globalThis.topHistory=wrongItems("历史",false).filter(q=>practiceEligible(q)&&!rewardStatus().todayIds.has(q.id)).slice(0,6).map(q=>q.id).sort()');
+click({act:"daily",dailyGroup:"history"});
+assert.equal(run("session.items.length"),20);
+assert.equal(run('sessionQuestions().every(q=>q.subject==="历史")'),true);
+assert.equal(run('session.items.some(id=>rewardStatus().todayIds.has(id))'),false);
+assert.deepEqual(clone(run('(()=>{const p=progress();return sessionQuestions().filter(q=>isPending(p.get(q.id))).map(q=>q.id).sort()})()')),clone(run("topHistory")));
+// If biology is exhausted, fill only from geography; never borrow history.
+run('state.attempts=builtin.filter(q=>q.subject==="生物").map((q,i)=>event(q,true,Date.now()-i));rewardStartDaily("combined")');
+assert.equal(run('session.items.length'),20);assert.deepEqual(clone(run('groupCounts()')),{生物:0,地理:20,历史:0});
+// History with only three remaining starts three, then disables only its own launcher.
+run('state.attempts=builtin.filter(q=>q.subject==="历史"&&practiceEligible(q)).slice(0,-3).map((q,i)=>event(q,true,Date.now()-i));page="home";render()');
+assert.match(nodes["#main"].innerHTML,/data-daily-group="history"[^>]*>.*?开始 3 题/);
+click({act:"daily",dailyGroup:"history"});assert.equal(run('session.items.length'),3);
+assert.equal(run('sessionQuestions().every(q=>q.subject==="历史")'),true);
+run('state.attempts.push(...sessionQuestions().map(q=>event(q,true,Date.now())));page="home";render()');
+assert.match(nodes["#main"].innerHTML,/data-daily-group="history" disabled/);
+assert.doesNotMatch(nodes["#main"].innerHTML,/data-daily-group="combined" disabled/);
+assert.doesNotMatch(nodes["#main"].innerHTML,/data-daily-group="english" disabled/);
+click({act:"daily",dailyGroup:"history"});assert.equal(run('page'),"home");
 run('state.attempts=builtin.filter(q=>q.subject==="英语").slice(0,-3).map((q,i)=>event(q,true,Date.now()-i));page="home";render()');
 assert.match(nodes["#main"].innerHTML,/开始 3 题/);click({act:"daily",dailyGroup:"english"});assert.equal(run("session.items.length"),3);
 run('state.attempts.push(...sessionQuestions().map(q=>event(q,true,Date.now())));page="home";render()');
@@ -98,4 +115,11 @@ assert.equal(run('rewardStatus().todayRounds'),1);assert.equal(audioCalls.length
 run('state.attempts.push(...bio.slice(0,19).map((q,i)=>event(q,true,Date.now()-i)));start([bio[19]],"QA");selected=activeQ().answer;submit()');
 assert.equal(run('rewardStatus().todayRounds'),2);assert.equal(audioCalls.length,2);assert.equal(dialogs.length,1);
 click({reward:"close"});
-console.log("PASS V17: review +2/-1, floor zero, history and synced event dedup/order, pending/mastered UI, high-score and oldest first, 30% mix, new-first fill, two group buttons, rotated 7/7/6, shortage and same-day exclusion, exact 20/40 rewards.");
+// Third earned card comes from the history entrance without changing the first two cards.
+const savedCards=clone(run('rewardStatus().cards'));
+run('state.attempts.push(...history.slice(0,19).map((q,i)=>event(q,true,Date.now()-i)));start([history[19]],"QA");selected=activeQ().answer;submit()');
+assert.equal(run('rewardStatus().todayRounds'),3);
+assert.equal(audioCalls.length,3);assert.equal(dialogs.length,1);
+assert.deepEqual(clone(run('rewardStatus().cards.slice(0,2)')),savedCards);
+click({reward:"close"});
+console.log("PASS V17/V25: review +2/-1, floor zero, history and synced event dedup/order, pending/mastered UI, high-score and oldest first, 30% mix, new-first fill, three group buttons, biology/geography 10/10, independent history, shortage and same-day exclusion, exact 20/40/60 rewards.");

@@ -171,6 +171,110 @@ assert.match(nodes['#main'].innerHTML,/白天｜33｜33/);assert.match(nodes['#m
 run('selected=multiSample.answer;submit()');assert.equal(run('state.attempts[0].choice'),12);
 assert.equal(run('state.attempts[0].correct'),true);
 run('state.attempts=[]');
+
+// V23: restored choices from the three 2021 pre-exam biology papers.
+const v23Batches=[
+  [
+    "PAPER-22-生物I-",
+    {
+      "001": "C",
+      "002": "A",
+      "003": "C",
+      "004": "C",
+      "005": "C",
+      "006": "A",
+      "007": "B",
+      "008": "C",
+      "009": "C",
+      "010": "B",
+      "011": "B",
+      "012": "D",
+      "013": "D",
+      "015": "A",
+      "017": "C",
+      "018": "D",
+      "019": "B",
+      "020": "A",
+      "021": "A",
+      "022": "A",
+      "023": "D",
+      "024": "C",
+      "025": "D"
+    }
+  ],
+  [
+    "PAPER-22-生物II-",
+    {
+      "001": "A",
+      "002": "B",
+      "004": "A",
+      "005": "D",
+      "006": "B",
+      "008": "A",
+      "009": "D",
+      "010": "B",
+      "011": "C",
+      "012": "A",
+      "013": "B",
+      "014": "C",
+      "015": "C",
+      "016": "C",
+      "018": "B",
+      "019": "C",
+      "021": "B",
+      "022": "D",
+      "024": "A",
+      "025": "C"
+    }
+  ],
+  [
+    "PAPER-22-生物III-",
+    {
+      "005": "C",
+      "006": "B",
+      "007": "B",
+      "008": "D",
+      "010": "B",
+      "013": "B",
+      "014": "D",
+      "015": "A",
+      "016": "B",
+      "017": "C",
+      "018": "D",
+      "020": "D"
+    }
+  ]
+];
+
+let v23Count=0;
+for(const [prefix,answers] of v23Batches) for(const [suffix,letter] of Object.entries(answers)){
+  const id=prefix+suffix,q=bank.find(q=>q.id===id);
+  assert.ok(q,id);assert.equal(q.textStatus,"manual_checked",id);
+  assert.equal(q.type,"single",id);assert.equal(q.answer,letter.charCodeAt(0)-65,id);
+  assert.equal(q.grading,undefined,id);assert.equal(q.options.length,4,id);
+  assert.ok(q.options.every(o=>typeof o==="string"&&o.trim()),id);
+  assert.ok(!q.optionMissing?.length&&!q.optionImage,id);
+  assert.match(q.textOrigin,/对照原卷第.*页图像逐项核对/);
+  assert.match(q.answerOrigin,/原卷参考答案第.*页/);
+  assert.equal(run('practiceEligible(builtin.find(q=>q.id==='+JSON.stringify(id)+'))'),true,id);
+  assert.equal(run('needsSelfGrade(builtin.find(q=>q.id==='+JSON.stringify(id)+'))'),false,id);
+  v23Count++;
+}
+assert.equal(v23Count,55);
+const v23Held=["PAPER-22-生物I-014","PAPER-22-生物I-016","PAPER-22-生物II-003","PAPER-22-生物II-007","PAPER-22-生物II-017","PAPER-22-生物II-020","PAPER-22-生物II-023","PAPER-22-生物III-009","PAPER-22-生物III-011","PAPER-22-生物III-019"];
+for(const id of v23Held) assert.ok(expected.includes(id),id+" source issue must remain held");
+assert.deepEqual(bank.find(q=>q.id==="PAPER-22-生物I-010").options,["②④","①②④","②③","①③④"]);
+assert.equal(bank.find(q=>q.id==="PAPER-22-生物I-023").requiresFigure,true);
+assert.match(bank.find(q=>q.id==="PAPER-22-生物III-008").material,/温度｜37℃｜37℃｜37℃｜0℃｜100℃/);
+assert.deepEqual(bank.find(q=>q.id==="PAPER-22-生物II-022").options,["图A","图B","图C","图D"]);
+run('globalThis.v23Sample=builtin.find(q=>q.id==="PAPER-22-生物II-022");start([v23Sample],"QA")');
+assert.match(nodes['#main'].innerHTML,/图D/);assert.ok(!/<img\b/.test(nodes['#main'].innerHTML));
+click({act:'toggleOriginal'});assert.match(nodes['#main'].innerHTML,/assets\/22\/008\.webp/);
+click({view:'paper',delta:'1'});assert.match(nodes['#main'].innerHTML,/assets\/22\/009\.webp/);
+run('selected=v23Sample.answer;submit()');assert.equal(run('state.attempts[0].id'),"PAPER-22-生物II-022");
+assert.equal(run('state.attempts[0].correct'),true);assert.equal(run('state.attempts[0].self'),false);
+run('state.attempts=[]');
+
 const q23=repaired.find(q=>q.id.endsWith('023'));
 assert.match(q23.material,/2\.5亿美元/);assert.match(q23.prompt,/阿尔卑斯山峰/);assert.match(q23.reference,/冰岛.*大西洋.*欧盟.*发达.*C、B/);
 assert.ok(!/BAW|SLANG|原卷（4）为简答/.test(q23.prompt));
@@ -232,5 +336,5 @@ assert.equal(run('questionBank().length'),total+20);
 run('state.attempts=questionBank().filter(q=>practiceEligible(q)&&DAILY_GROUPS[1].subjects.includes(q.subject)).map((q,i)=>event(q,true,Date.now()-i));page="home";render()');
 assert.equal(run('dailyGroupPool(DAILY_GROUPS[1],questionBank(),rewardStatus()).length'),0);
 click({act:'daily',dailyGroup:'combined'});assert.equal(run('page'),'home');
-run('page="settings";render()');assert.match(nodes['#main'].innerHTML,/V22 · /);assert.match(nodes['#main'].innerHTML,/道待核对/);
-console.log("PASS V18–V22: quality holds never enter automatic practice/review, repaired source sample eligible and self-graded, original image opt-in, held history/counters/reward preserved, counts and empty-pool behavior.");
+run('page="settings";render()');assert.match(nodes['#main'].innerHTML,/V23 · /);assert.match(nodes['#main'].innerHTML,/道待核对/);
+console.log("PASS V18–V23: quality holds never enter automatic practice/review, repaired source sample eligible and self-graded, original image opt-in, held history/counters/reward preserved, counts and empty-pool behavior.");

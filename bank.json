@@ -29063,7 +29063,7 @@
       "id": "PAPER-22-生物I-001",
       "subject": "生物",
       "topic": "综合或待归类",
-      "prompt": "生物既能适应环境，也能影响环境。下列现象中，属于影响环境的是〈)",
+      "prompt": "生物既能适应环境，也能影响环境。下列现象中，属于影响环境的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29084,14 +29084,16 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第1页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-002",
       "subject": "生物",
       "topic": "综合或待归类",
-      "prompt": "植物光合作用和呼吸作用吸收利用的气体分别是〈)",
+      "prompt": "植物光合作用和呼吸作用吸收利用的气体分别是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29112,14 +29114,16 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第1页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-003",
       "subject": "生物",
       "topic": "生物的分类",
-      "prompt": "下面可以看作一个生态系统的是〈)",
+      "prompt": "下面可以看作一个生态系统的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29132,7 +29136,7 @@
       "answer": 2,
       "options": [
         "一片森林里所有的树木和所有的动物",
-        "一个鱼缸中的所有人金鱼、水草和鱼虫",
+        "一个鱼缸中的所有金鱼、水草和鱼虫",
         "一个烧杯中取自池塘的水、泥土和浮游生物",
         "一个池塘中的所有水蚤、分解者和水草"
       ],
@@ -29140,14 +29144,16 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第1页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-004",
       "subject": "生物",
       "topic": "综合或待归类",
-      "prompt": "农民给作物施肥时，如果一次施肥过多，会造成 “烧苗 ”的现象，产生这种现象的原因是〈)",
+      "prompt": "农民给作物施肥时，如果一次施肥过多，会造成“烧苗”的现象，产生这种现象的原因是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29168,14 +29174,16 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第1页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-005",
       "subject": "生物",
       "topic": "反射与眼睛",
-      "prompt": "人类与动物在神经调节方面最本质的区别是〈)",
+      "prompt": "人类与动物在神经调节方面最本质的区别是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29196,14 +29204,16 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第1页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-006",
       "subject": "生物",
       "topic": "生物的特征与细胞分裂",
-      "prompt": "生长激素具有调节人体生长发育的作用，分泌生长激素的是〈)",
+      "prompt": "生长激素具有调节人体生长发育的作用，分泌生长激素的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29224,14 +29234,16 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第1页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-007",
       "subject": "生物",
       "topic": "人体的呼吸与废物排出",
-      "prompt": "一个人意外摔倒，体表未见大量出血，但心跳和呼吸都又然停止。他受损伤的部位可能是 O",
+      "prompt": "一个人意外摔倒，体表未见大量出血，但心跳和呼吸都骤然停止。他受损伤的部位可能是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29246,20 +29258,22 @@
         "小脑",
         "脑干",
         "运动中枢",
-        "Atti 下|"
+        "脊髓"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第1—2页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-008",
       "subject": "生物",
       "topic": "光合作用与呼吸作用",
-      "prompt": "植被覆盖率高的地方，气候条件往往较好，如降雨量较多，夏天也较凉爽。这主要是利用植物的何种生理作用 “〔〈)",
+      "prompt": "植被覆盖率高的地方，气候条件往往较好，如降雨量较多，夏天也较凉爽。这主要是利用植物的何种生理作用（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29280,14 +29294,16 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第2页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-009",
       "subject": "生物",
       "topic": "植物的一生与蒸腾作用",
-      "prompt": "绿色开花植物完成受精作用后，发育成果实和种子的结构分别是〈)",
+      "prompt": "绿色开花植物完成受精作用后，发育成果实和种子的结构分别是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29308,14 +29324,16 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第2页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-010",
       "subject": "生物",
       "topic": "光合作用与呼吸作用",
-      "prompt": "在植树过程中，为了提高树苗成活率，应该采取的措施是〈)",
+      "prompt": "在植树过程中，为了提高树苗成活率，应该采取的措施是（　）\n①带土移栽　②去掉部分叶片移栽　③在烈日炎炎的中午移栽　④尽量利用早晚移栽",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29327,29 +29345,25 @@
       "aend": 2,
       "answer": 1,
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "②④",
+        "①②④",
+        "②③",
+        "①③④"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        1,
-        2,
-        3
-      ],
       "material": "",
-      "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "requiresFigure": false,
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第2页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-011",
       "subject": "生物",
       "topic": "消化与血液循环",
-      "prompt": "静脉血流经心脏各腔及有关血管时，正确的流动途径是〈)",
+      "prompt": "静脉血流经心脏各腔及有关血管时，正确的流动途径是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29361,23 +29375,25 @@
       "aend": 2,
       "answer": 1,
       "options": [
-        "左心房一左心室一主动脉",
-        "右心房一右心室一肺动脉",
-        "左心房一左心室一肺动脉",
-        "右心房一右心室一主动脉"
+        "左心房→左心室→主动脉",
+        "右心房→右心室→肺动脉",
+        "左心房→左心室→肺动脉",
+        "右心房→右心室→主动脉"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第2页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-012",
       "subject": "生物",
       "topic": "生物的特征与细胞分裂",
-      "prompt": "下图是细胞发生一系列变化，下列叙述错误的是〈)",
+      "prompt": "下图是细胞发生一系列变化，下列叙述错误的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29389,28 +29405,25 @@
       "aend": 2,
       "answer": 3,
       "options": [
-        "过程四表示细胞生长",
-        "",
-        "",
-        ""
+        "过程①表示细胞生长",
+        "过程②表示细胞分裂",
+        "过程③表示细胞分化",
+        "过程③表示细胞癌变"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        1,
-        2,
-        3
-      ],
       "material": "",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第2页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-013",
       "subject": "生物",
       "topic": "植物、动物与微生物的类群",
-      "prompt": "下列对蜘蛛织网行为的描述不正确的是",
+      "prompt": "下列对蜘蛛织网行为的描述不正确的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29423,20 +29436,18 @@
       "answer": 3,
       "options": [
         "动物的本能",
-        "",
-        "",
+        "由遗传物质控制",
+        "属于先天性行为",
         "通过学习获得的"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        1,
-        2
-      ],
       "material": "",
-      "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "requiresFigure": false,
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第2页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-014",
@@ -29470,7 +29481,7 @@
       "id": "PAPER-22-生物I-015",
       "subject": "生物",
       "topic": "运动、听觉与激素调节",
-      "prompt": "甲状腺是人体重要的内分刻腺，如果胎儿期甲状腺激素分泌不足，可能会引起的病症是〈)",
+      "prompt": "甲状腺是人体重要的内分泌腺，如果胎儿期甲状腺激素分泌不足，可能会引起的病症是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29491,8 +29502,10 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第2页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-016",
@@ -29526,7 +29539,7 @@
       "id": "PAPER-22-生物I-017",
       "subject": "生物",
       "topic": "反射与眼睛",
-      "prompt": "下列各反射活动中，属于条件反射的是〈)",
+      "prompt": "下列各反射活动中，属于条件反射的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29547,14 +29560,16 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第2页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-018",
       "subject": "生物",
       "topic": "显微镜与细胞",
-      "prompt": "与植物细胞相比 , 细菌的结构中没有〔〈)",
+      "prompt": "与植物细胞相比，细菌的结构中没有（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29575,14 +29590,16 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第2页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-019",
       "subject": "生物",
       "topic": "生物的分类",
-      "prompt": "黄山在遇到敌害追击时会杰放一种 “臭气 ”，利用这种气体将敌害 “击退 ” “击晕 ”。该行为属于()",
+      "prompt": "黄鼬在遇到敌害追击时会释放一种“臭气”，利用这种气体将敌害“击退”“击晕”。该行为属于（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29603,14 +29620,16 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第2—3页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-020",
       "subject": "生物",
       "topic": "遗传与变异",
-      "prompt": "人类的下列疾病中，一般不能遗传给后代的是 )",
+      "prompt": "人类的下列疾病中，一般不能遗传给后代的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29622,23 +29641,25 @@
       "aend": 2,
       "answer": 0,
       "options": [
-        "See",
-        "th S25",
+        "艾滋病",
+        "血友病",
         "白化病",
-        "RB PR"
+        "苯丙酮尿症"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第3页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-021",
       "subject": "生物",
       "topic": "显微镜与细胞",
-      "prompt": "在制作口腔上皮细胞临时装片时，滴一滴生理盐水而不是清水的作用是〈)",
+      "prompt": "在制作口腔上皮细胞临时装片时，滴一滴生理盐水而不是清水的作用是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29659,14 +29680,16 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第3页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-022",
       "subject": "生物",
       "topic": "健康地生活",
-      "prompt": "春夏是手足口病的多发季节。专家认为，经常清洗儿童的玩具或其它用品以及儿童养成勤洗手的习惯，都能起到很好的预防效果。这在预防传染病的措施中属于〈)",
+      "prompt": "春夏是手足口病的多发季节。专家认为，经常清洗儿童的玩具或其它用品以及儿童养成勤洗手的习惯，都能起到很好的预防效果。这在预防传染病的措施中属于（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29679,22 +29702,24 @@
       "answer": 0,
       "options": [
         "切断传播途径",
-        "控",
+        "控制传染源",
         "讲究个人卫生",
-        "保"
+        "保护易感人群"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第3页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-023",
       "subject": "生物",
       "topic": "生物的特征与细胞分裂",
-      "prompt": "下图的 A~-D 中，表示细胞分化的是〈)-ee",
+      "prompt": "下图的 A～D 中，表示细胞分化的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29706,28 +29731,25 @@
       "aend": 2,
       "answer": 3,
       "options": [
-        "",
-        "1",
-        "",
-        ""
+        "图中A所示过程",
+        "图中B所示过程",
+        "图中C所示过程",
+        "图中D所示过程"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        2,
-        3
-      ],
       "material": "",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第3页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷图中字母A～D的过程顺序和参考答案；选项为图中字母标注，需查看原图。"
     },
     {
       "id": "PAPER-22-生物I-024",
       "subject": "生物",
       "topic": "健康地生活",
-      "prompt": "2009 年四流肆让之际，在疫苗不能充足供应的情况下，威海市政府首先为医院医护人员和学校师生提供了甲流疫苗。甲流疫苗和注射甲流疫苗的免疫类型分别属于〈)",
+      "prompt": "2009年甲流肆虐之际，在疫苗不能充足供应的情况下，威海市政府首先为医院医护人员和学校师生提供了甲流疫苗。甲流疫苗和注射甲流疫苗的免疫类型分别属于（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29739,23 +29761,25 @@
       "aend": 2,
       "answer": 2,
       "options": [
-        "抗原。非特异性免疫",
-        "抗体特异性免疫",
-        "抗原特异性免疫",
-        "抗体非特异性免疫"
+        "抗原　非特异性免疫",
+        "抗体　特异性免疫",
+        "抗原　特异性免疫",
+        "抗体　非特异性免疫"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第3页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-025",
       "subject": "生物",
       "topic": "光合作用与呼吸作用",
-      "prompt": "“低矶生活 ”理念已进入寻常百姓脑海中，这是因为大气中的二氧化矶年度逐渐增加，“温室效应 ”越来越危及地球，以下哪一因素与二氧化碳增加无直接关系 O",
+      "prompt": "“低碳生活”理念已进入寻常百姓脑海中，这是因为大气中的二氧化碳年度逐渐增加，“温室效应”越来越危及地球，以下哪一因素与二氧化碳增加无直接关系（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物I",
@@ -29769,15 +29793,17 @@
       "options": [
         "砍伐热带雨林",
         "燃烧化石燃料",
-        "土地沙省化日益扩张",
-        "滥捕野生动物一 ane we二、识图题〈每空 1 分，共 30 分。) A"
+        "土地沙漠化日益扩张",
+        "滥捕野生动物"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第3页图像逐项核对",
+      "answerOrigin": "原卷参考答案第1页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物I-026",
@@ -29973,7 +29999,7 @@
       "id": "PAPER-22-生物II-001",
       "subject": "生物",
       "topic": "生物的特征与细胞分裂",
-      "prompt": "下表中有关生物的特征与生活实例搭配不当的是〈 )生物的特征生活实例",
+      "prompt": "下表中有关生物的特征与生活实例搭配不当的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -29985,26 +30011,25 @@
       "aend": 4,
       "answer": 0,
       "options": [
-        "能适应环境 SES. HEE A,",
-        "生活需要营养庄稼需要浇水、施肥c |。需要排出体内废物人体排汗",
-        "",
-        "| 能对外界刺激作出反应 “kai"
+        "能适应环境｜兔吃草、猫吃老鼠",
+        "生活需要营养｜庄稼需要浇水、施肥",
+        "需要排出体内废物｜人体排汗",
+        "能对外界刺激作出反应｜飞蛾扑火"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        2
-      ],
-      "material": "",
-      "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "material": "生物的特征｜生活实例",
+      "requiresFigure": false,
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第6页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物II-002",
       "subject": "生物",
       "topic": "显微镜与细胞",
-      "prompt": "制作口腔上皮细胞装片时，要将刮取的口腔上皮细胞涂抹到 0. 9% 的生理盐水中，而不能涂抹到清水中，目的是〈 )",
+      "prompt": "制作口腔上皮细胞装片时，要将刮取的口腔上皮细胞涂抹到0.9%的生理盐水中，而不能涂抹到清水中，目的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30025,8 +30050,10 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第6页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物II-003",
@@ -30060,7 +30087,7 @@
       "id": "PAPER-22-生物II-004",
       "subject": "生物",
       "topic": "综合或待归类",
-      "prompt": "“种豆南山下，草盛豆苗稀 ”，这句诗里暗含着生物知识，对此最恰当的解释是〈 )",
+      "prompt": "“种豆南山下，草盛豆苗稀”，这句诗里暗含着生物知识，对此最恰当的解释是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30081,14 +30108,16 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第6页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物II-005",
       "subject": "生物",
       "topic": "光合作用与呼吸作用",
-      "prompt": "将一棵银边天竺葵〈边缘量白色) 在黑暗中放置 24 小时后，选一健壮的叶片，用透气但不透光的黑纸将 1 处正反两面遮住 “如图 ) ，然后将植株移到阳光下。数小时后，将叶片摘下，去掉黑纸片，经酒精脱色处理后加数滴碘液。下列选项错误是 ( )",
+      "prompt": "将一棵银边天竺葵（边缘呈白色）在黑暗中放置24小时后，选一健壮的叶片，用透气但不透光的黑纸将1处正反两面遮住（如图），然后将植株移到阳光下。数小时后，将叶片摘下，去掉黑纸片，经酒精脱色处理后加数滴碘液。下列选项错误是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30100,23 +30129,25 @@
       "aend": 4,
       "answer": 3,
       "options": [
-        "1 处颜色不变蓝，原因是不见光，不能进行光合作用产生淀粉和 1",
-        "3 处颜色不变蓝，说明叶绿体是植物进行光合作用的重要条件 SA 2",
-        "用不透光的黑纸把 1 AMER BTUE, BATS 2 处对昭 C+ 3",
-        "将天竺葵在黑暗中放置 24 小时，是为了耗尽叶片中的氧气"
+        "1处颜色不变蓝，原因是不见光，不能进行光合作用产生淀粉",
+        "3处颜色不变蓝，说明叶绿体是植物进行光合作用的重要条件",
+        "用不透光的黑纸把1处从正反两面遮住，是为了与2处对照",
+        "将天竺葵在黑暗中放置24小时，是为了耗尽叶片中的氧气"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第6页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物II-006",
       "subject": "生物",
       "topic": "光合作用与呼吸作用",
-      "prompt": "现代农业基地利用温室进行蔬菜、瓜果等栽培，以下措施中不能提高作物产量的是 ( )",
+      "prompt": "现代农业基地利用温室进行蔬菜、瓜果等栽培，以下措施中不能提高作物产量的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30129,7 +30160,7 @@
       "answer": 1,
       "options": [
         "适当增加光照时间",
-        "尽量保持温室内温度平衡，避兔忽冷忽热",
+        "尽量保持温室内温度平衡，避免忽冷忽热",
         "适时除草、松土、施肥",
         "向温室内定期释放二氧化碳"
       ],
@@ -30137,8 +30168,10 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第6—7页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物II-007",
@@ -30172,7 +30205,7 @@
       "id": "PAPER-22-生物II-008",
       "subject": "生物",
       "topic": "综合或待归类",
-      "prompt": "中考第一天，妈妈为小明设计了一份午餐食谱 : 米饭、红烧鲫鱼、麻辣鸡丝、黑椒杏鲍菇。你认为添\n加下列哪项会使这份食谱更合理 (  )",
+      "prompt": "中考第一天，妈妈为小明设计了一份午餐食谱：米饭、红烧鲫鱼、麻辣鸡丝、黑椒杏鲍菇。你认为添加下列哪项会使这份食谱更合理（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30193,14 +30226,16 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第7页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物II-009",
       "subject": "生物",
       "topic": "人体的呼吸与废物排出",
-      "prompt": "如图是某人在一次平静呼吸中肺内气压的变化曲线。请分析曲线 BC 段的变化中，胸廊的前后径和左右径的变化分别是〈 ) _‘i与 |A B (a时间K&",
+      "prompt": "如图是某人在一次平静呼吸中肺内气压的变化曲线。请分析曲线BC段的变化中，胸廓的前后径和左右径的变化分别是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30221,14 +30256,16 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第7页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物II-010",
       "subject": "生物",
       "topic": "生物的分类",
-      "prompt": "从花营的情况和花着生的情况两方面看，桃花的花属于 ( )",
+      "prompt": "从花蕊的情况和花着生的情况两方面看，桃花的花属于（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30240,23 +30277,25 @@
       "aend": 4,
       "answer": 1,
       "options": [
-        "单性花 = BAAR TE",
-        "两性花 = RAR TE",
-        "两性花 ”花序",
-        "单性花 ”花序"
+        "单性花　单生花",
+        "两性花　单生花",
+        "两性花　花序",
+        "单性花　花序"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第7页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物II-011",
       "subject": "生物",
       "topic": "显微镜与细胞",
-      "prompt": "同学们在初中生物课中做过许多实验。以下是洋洋同学对几个实验的认识，其中错误的是  )",
+      "prompt": "同学们在初中生物课中做过许多实验。以下是洋洋同学对几个实验的认识，其中错误的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30269,22 +30308,24 @@
       "answer": 2,
       "options": [
         "在玉米种子剖面上滴一滴碘液，染成蓝色的是胚乳",
-        "在制作洋区鳞片叶内表皮细胞临时装片的过程中要用碘液染色",
-        "制作口腔上皮细胞临时装片的程序为 : 一擦一二刮一三涂一四染",
+        "在制作洋葱鳞片叶内表皮细胞临时装片的过程中要用碘液染色",
+        "制作口腔上皮细胞临时装片的程序为：一擦→二刮→三涂→四染",
         "用显微镜观察小鱼尾鳍内血液流动时，可见红细胞在最小血管中呈单行通过"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第7页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物II-012",
       "subject": "生物",
       "topic": "消化与血液循环",
-      "prompt": "如图所示的是进入和离开身体某器官的血液内四种物质的相对含量，该器官是 (  )\n口表示流入的血液8 国表示流出的血液氧气二氧化碳 MIME ”尿素",
+      "prompt": "如图所示的是进入和离开身体某器官的血液内四种物质的相对含量，该器官是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30305,14 +30346,16 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第7页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物II-013",
       "subject": "生物",
       "topic": "运动、听觉与激素调节",
-      "prompt": "下列各组疾病中均与激素无关的一组是 ( )",
+      "prompt": "下列各组疾病中均与激素无关的一组是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30324,26 +30367,25 @@
       "aend": 4,
       "answer": 1,
       "options": [
-        "呆小症、大脖子病、夜言症",
-        "伯偿病、贫血、坏血病CB AGE. (ei. FRI",
-        "",
-        "侏儒症、贫血、夜言症"
+        "呆小症、大脖子病、夜盲症",
+        "佝偻病、贫血、坏血病",
+        "巨人症、佝偻病、坏血病",
+        "侏儒症、贫血、夜盲症"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        2
-      ],
       "material": "",
-      "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "requiresFigure": false,
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第7页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物II-014",
       "subject": "生物",
       "topic": "反射与眼睛",
-      "prompt": "下列有关人体生命活动调节的描述中，不正确的是 ( )",
+      "prompt": "下列有关人体生命活动调节的描述中，不正确的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30355,23 +30397,25 @@
       "aend": 4,
       "answer": 2,
       "options": [
-        "人体神经细胞与其他细胞明显不同，它的细胞体生有许多突起-|",
+        "人体神经细胞与其他细胞明显不同，它的细胞体生有许多突起",
         "人醉酒后会出现语无伦次、走路不稳的现象，分别与大脑和小脑有关",
         "某同学抓起一个烫手馒头，先感觉烫后迅速松手",
-        "新生儿的嘴唇第一次接触奶头就会有史吸动作，这是非条件反射"
+        "新生儿的嘴唇第一次接触奶头就会有吮吸动作，这是非条件反射"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第7—8页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物II-015",
       "subject": "生物",
       "topic": "运动、听觉与激素调节",
-      "prompt": "有关人体结构与功能的下列叙述中，正确的是 (  )",
+      "prompt": "有关人体结构与功能的下列叙述中，正确的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30383,23 +30427,25 @@
       "aend": 4,
       "answer": 2,
       "options": [
-        "中医给病人 “切脉 ”时，感受的是手臂上静脉的搏动",
-        "在些神经分布较浅，肉眼就可以分辨，如手臂上的 “青筋 ”",
-        "某病人右侧躯体偏次时，最可能是左侧躯体运动中枢受损",
-        "在人蔷部肌肉注射青霉素时，主要由肌肉细胞将药物进行吸收"
+        "中医给病人“切脉”时，感受的是手臂上静脉的搏动",
+        "在些神经分布较浅，肉眼就可以分辨，如手臂上的“青筋”",
+        "某病人右侧躯体偏瘫时，最可能是左侧躯体运动中枢受损",
+        "在人体臀部肌肉注射青霉素时，主要由肌肉细胞将药物进行吸收"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第8页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷；B项开头原印“在些神经”，保留原文，不影响辨别；仅为教材结构与功能辨析。"
     },
     {
       "id": "PAPER-22-生物II-016",
       "subject": "生物",
       "topic": "生物的分类",
-      "prompt": "下列全都属于先天性行为的一组是〈 )",
+      "prompt": "下列全部属于先天性行为的一组是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30411,22 +30457,19 @@
       "aend": 4,
       "answer": 2,
       "options": [
-        "，狗辩主客、飞蛾扑火、老马识途",
-        "",
-        "",
-        ""
+        "狗辨主客、飞蛾扑火、老马识途",
+        "猫捉老鼠、蜻蜓点水、鹦鹉学舌",
+        "蜜蜂采蜜、蜘蛛结网、大雁南飞",
+        "望梅止渴、谈虎色变、孔雀开屏"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        1,
-        2,
-        3
-      ],
       "material": "",
-      "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "requiresFigure": false,
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第8页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷物理选项顺序；第三项原印B.C.，按第三项C保留。"
     },
     {
       "id": "PAPER-22-生物II-017",
@@ -30464,7 +30507,7 @@
       "id": "PAPER-22-生物II-018",
       "subject": "生物",
       "topic": "遗传与变异",
-      "prompt": "以下关于人体生殖和遗传的叙述，错误的是 CD)",
+      "prompt": "以下关于人体生殖和遗传的叙述，错误的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30477,7 +30520,7 @@
       "answer": 1,
       "options": [
         "禁止近亲结婚是降低人类遗传病的发生重要措施",
-        "女性体细胞中只含有 X 一种染色体，男性体细胞中含有 X、Y 两种染色体",
+        "女性体细胞中只含有X一种染色体，男性体细胞中含有X、Y两种染色体",
         "青春期男孩出现遗精，女孩出现月经是正常生理现象",
         "人的胎儿发育所需营养物质是通过胎盘和脐带从母体获得的"
       ],
@@ -30485,14 +30528,16 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第8页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物II-019",
       "subject": "生物",
       "topic": "遗传与变异",
-      "prompt": "右图是染色体和 DNA 的关系示意图，图中四、加、@@ 分别是 )",
+      "prompt": "右图是染色体和DNA的关系示意图，图中①、②、③分别是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30504,22 +30549,19 @@
       "aend": 4,
       "answer": 2,
       "options": [
-        "",
-        "DNA、染色体、蛋白质 %",
-        "",
-        ""
+        "染色体、DNA、蛋白质",
+        "DNA、染色体、蛋白质",
+        "染色体、蛋白质、DNA",
+        "蛋白质、DNA、染色体"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        2,
-        3
-      ],
       "material": "",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第8页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物II-020",
@@ -30553,7 +30595,7 @@
       "id": "PAPER-22-生物II-021",
       "subject": "生物",
       "topic": "生物的分类",
-      "prompt": "农科院的科研人员将油桃和蜂桃进行杂交，培育了油蜂桃，其利用的是  )",
+      "prompt": "农科院的科研人员将油桃和蟠桃进行杂交，培育了油蟠桃，其利用的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30574,14 +30616,16 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第8页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物II-022",
       "subject": "生物",
       "topic": "综合或待归类",
-      "prompt": "下列四幅图中，不具有细胞结构的是 (  )",
+      "prompt": "下列四幅图中，不具有细胞结构的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30593,22 +30637,19 @@
       "aend": 4,
       "answer": 3,
       "options": [
-        "",
-        "Cc",
-        "",
-        ""
+        "图A",
+        "图B",
+        "图C",
+        "图D"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        2,
-        3
-      ],
       "material": "",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第8—9页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷跨页图像A～D顺序与参考答案，选项为图中字母，需查看原图。"
     },
     {
       "id": "PAPER-22-生物II-023",
@@ -30645,7 +30686,7 @@
       "id": "PAPER-22-生物II-024",
       "subject": "生物",
       "topic": "生物的分类",
-      "prompt": "下列生物属于应用转基因技术培育出来的是 (  )\nALLL",
+      "prompt": "下列生物属于应用转基因技术培育出来的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30657,26 +30698,25 @@
       "aend": 4,
       "answer": 0,
       "options": [
-        "",
+        "抗虫棉",
         "杂交水稻",
         "脱毒土豆",
         "太空椒"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0
-      ],
       "material": "",
-      "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "requiresFigure": false,
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第9页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物II-025",
       "subject": "生物",
       "topic": "生物的分类",
-      "prompt": "今年 (201 年 ) 的世界卫生日 (4 月 7 日 ) ，世卫组织突出强调病媒传播疾病日益严重的威胁，并提出 “小小叮咬危害大 ”的口号。下列疾病属于此类传染病的是 ( )人",
+      "prompt": "今年（201年）的世界卫生日（4月7日），世卫组织突出强调病媒传播疾病日益严重的威胁，并提出“小小叮咬危害大”的口号。下列疾病属于此类传染病的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物II",
@@ -30688,7 +30728,7 @@
       "aend": 4,
       "answer": 2,
       "options": [
-        "流行性腮腺炎。。",
+        "流行性腮腺炎",
         "甲型肝炎",
         "流行性乙型脑炎",
         "血吸虫病"
@@ -30697,8 +30737,10 @@
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第9页图像逐项核对",
+      "answerOrigin": "原卷参考答案第3页",
+      "textNote": "已核对选项与原卷答案；年份原卷缺末位（201年），保留原文，不影响本题知识点辨析。"
     },
     {
       "id": "PAPER-22-生物II-026",
@@ -30982,7 +31024,7 @@
       "id": "PAPER-22-生物III-005",
       "subject": "生物",
       "topic": "植物的一生与蒸腾作用",
-      "prompt": "某岛的驻军官兵采用无土栽培的技术生产蔬菜、水果，基本做到自给自足。下图为菜豆种子和运用此\n技术培育的菜豆幼苗的结构示意图，下列说法错误的是 (  )",
+      "prompt": "某岛的驻军官兵采用无土栽培的技术生产蔬菜、水果，基本做到自给自足。下图为菜豆种子和运用此技术培育的菜豆幼苗的结构示意图，下列说法错误的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物III",
@@ -30994,28 +31036,25 @@
       "aend": 9,
       "answer": 2,
       "options": [
-        "回为胚，是新生植物体的幼体，由受精卵发育而来",
-        "",
-        "",
-        ""
+        "⑤为胚，是新生植物体的幼体，由受精卵发育而来",
+        "②为胚芽，发育成⑦，它在发育过程中所需的营养主要来自④",
+        "①为胚轴，发育成⑧，它在发育过程中所需的营养主要来自⑤",
+        "无土栽培的营养液中含量最多的无机盐是含氮、含磷和含钾的无机盐"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        1,
-        2,
-        3
-      ],
       "material": "",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第12—13页图像逐项核对",
+      "answerOrigin": "原卷参考答案第9页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物III-006",
       "subject": "生物",
       "topic": "光合作用与呼吸作用",
-      "prompt": "图是乔豆叶下表皮气孔张开和闭合的电镜扫描照片，下列有关令述错误的是 (  )",
+      "prompt": "图是蚕豆叶下表皮气孔张开和闭合的电镜扫描照片，下列有关叙述错误的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物III",
@@ -31027,29 +31066,25 @@
       "aend": 10,
       "answer": 1,
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "气孔是气体交换的“门户”，水分以气体形式也可以通过气孔散失",
+        "夜幕降临时，叶片大多数气孔呈①状态，蒸腾作用随之减弱",
+        "当太阳升起时，叶片气孔可由状态②转为状态①",
+        "气孔由状态①转为状态②，可能影响无机盐的运输"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0,
-        1,
-        2,
-        3
-      ],
       "material": "",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第13页图像逐项核对",
+      "answerOrigin": "原卷参考答案第10页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物III-007",
       "subject": "生物",
       "topic": "光合作用与呼吸作用",
-      "prompt": "下图是玉米植株置于一定条件下，测定其叶肉细胞内二氧化碳 (用 CO ea) 利用情况的示意图 (@、\n@@ 表示细胞内两种能量转换器 ) 。下列说法错误的是 (  )",
+      "prompt": "下图是玉米植株置于一定条件下，测定其叶肉细胞内二氧化碳（用CO₂表示）利用情况的示意图（①、②表示细胞内两种能量转换器）。下列说法错误的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物III",
@@ -31061,26 +31096,25 @@
       "aend": 11,
       "answer": 1,
       "options": [
-        "",
+        "图中①表示细胞结构中的线粒体，②表示细胞结构中的叶绿体",
         "甲图表示细胞只进行呼吸作用，丙图表示细胞只进行光合作用",
         "乙图表示细胞的呼吸作用强度大于光合作用强度",
         "丁图表示细胞的呼吸作用强度小于光合作用强度"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        0
-      ],
       "material": "",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第13页图像逐项核对",
+      "answerOrigin": "原卷参考答案第11页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物III-008",
       "subject": "生物",
       "topic": "综合或待归类",
-      "prompt": "某同学做探究 “馒头在口腔中的变化 ”实验时，设计的实验方案如下表。请分析并判断下列说法错误We CS)ar ae as a",
+      "prompt": "某同学做探究“馒头在口腔中的变化”实验时，设计的实验方案如下表。请分析并判断下列说法错误的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物III",
@@ -31092,17 +31126,19 @@
       "aend": 13,
       "answer": 3,
       "options": [
-        "WR 1 号和 2 号试管进行对照，实验的变量是唾液=|",
-        "要探究牙齿的咀嚼、舌的搅拌对馒头的消化作用，应选用 1 号和 3 号试管进行实验",
-        "根据唾液淀粉酶的作用推测，滴加碘液后，不变蓝色的是 1 号试管",
-        "如果 4 号试管中 A 处补全 2mL 唾液后，能和 2 号试管形成一组对照实验"
+        "如果1号和2号试管进行对照，实验的变量是唾液",
+        "要探究牙齿的咀嚼、舌的搅拌对馒头的消化作用，应选用1号和3号试管进行实验",
+        "根据唾液淀粉酶的作用推测，滴加碘液后，不变蓝色的是1号试管",
+        "如果4号试管中A处补全2mL唾液后，能和2号试管形成一组对照实验"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "material": "",
-      "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "material": "项目｜试管1｜试管2｜试管3｜试管4｜试管5\n馒头碎屑或块｜适量碎屑｜适量碎屑｜适量馒头块｜适量碎屑｜适量碎屑\n唾液有无｜2mL唾液｜2mL清水｜2mL唾液｜A｜2mL唾液\n是否搅拌｜搅拌｜搅拌｜不搅拌｜搅拌｜搅拌\n温度｜37℃｜37℃｜37℃｜0℃｜100℃\n加入碘液：各2滴",
+      "requiresFigure": false,
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第13—14页图像逐项核对",
+      "answerOrigin": "原卷参考答案第12页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物III-009",
@@ -31136,7 +31172,7 @@
       "id": "PAPER-22-生物III-010",
       "subject": "生物",
       "topic": "消化与血液循环",
-      "prompt": "若把一个成年人的小肠绒毛都展开，它的面积接近半个篮球场大小。如图是一段小肠、皱壁及小肠绒\n毛结构示意图，以下说法错误的是 (  )",
+      "prompt": "若把一个成年人的小肠绒毛都展开，它的面积接近半个篮球场大小。如图是一段小肠、皱襞及小肠绒毛结构示意图，以下说法错误的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物III",
@@ -31151,14 +31187,16 @@
         "小肠的蠕动能促进食物的消化，帮助营养物质的吸收",
         "小肠内的消化液中，都含有消化酶",
         "小肠绒毛壁和绒毛内的毛细血管壁都很薄，由一层细胞构成",
-        "小肠内表面有皱辟，它的表面又有很多小肠绒毛，大大增加了消化和吸收的表面积"
+        "小肠内表面有皱襞，它的表面又有很多小肠绒毛，大大增加了消化和吸收的表面积"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第14页图像逐项核对",
+      "answerOrigin": "原卷参考答案第14页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物III-011",
@@ -31197,7 +31235,7 @@
       "id": "PAPER-22-生物III-013",
       "subject": "生物",
       "topic": "运动、听觉与激素调节",
-      "prompt": "健步走是一项以促进身心健康为目的，讲究姿势、速度和时间的步行运动。下列关于健步走运动的氢述正确的是 ( ， )",
+      "prompt": "健步走是一项以促进身心健康为目的，讲究姿势、速度和时间的步行运动。下列关于健步走运动的叙述正确的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物III",
@@ -31209,23 +31247,25 @@
       "aend": 18,
       "answer": 1,
       "options": [
-        "，健步走所需要的动力来源于关节的转动",
+        "健步走所需要的动力来源于关节的转动",
         "在健步走运动时，关节的关节软骨和关节腔内的滑液使运动更加灵活",
-        "在健步走完成后休息时，两辟自然下重，有二头肌处于收缩状态",
-        "最简单的运动至少需要一块骨，一个关节，两块骨骼肌"
+        "在健步走完成后休息时，两臂自然下垂，肱二头肌处于收缩状态",
+        "最简单的运动至少需要一块骨、一个关节、两块骨骼肌"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第15页图像逐项核对",
+      "answerOrigin": "原卷参考答案第17页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物III-014",
       "subject": "生物",
       "topic": "植物、动物与微生物的类群",
-      "prompt": "病毒、细菌和许多真菌无影无踪，但又无处不在。以下关于它们的描述，正确的是 ( ， )",
+      "prompt": "病毒、细菌和许多真菌无影无踪，但又无处不在。以下关于它们的描述，正确的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物III",
@@ -31239,21 +31279,23 @@
       "options": [
         "病毒不能独立生活，只能寄生在其他动物体内",
         "所有细菌和真菌都是单细胞生物",
-        "细菌有氧无氧都可以生活，但真菌必须生活在有氧的环境中",
-        "一些细菌生活在牛、半四肠内，不但不引起牛、羊患病，还对牛、羊有好处"
+        "细菌有氧无氧都可以生活，但真菌都必须生活在有氧的环境中",
+        "一些细菌生活在牛、羊胃肠内，不但不引起牛、羊患病，还对牛、羊有好处"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第15页图像逐项核对",
+      "answerOrigin": "原卷参考答案第18页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物III-015",
       "subject": "生物",
       "topic": "综合或待归类",
-      "prompt": "下图是由 4 个方框所构成的相关概念问包含关系图，下表选项中与图示不相符的是 (  )\n加[4]fe生物多样性 | 生物种类多样性 | 基因多样性 | 生物系统多样性ra种子植物 | 。被子植物 | 裸子植物[ae [ax | ame [an]AU",
+      "prompt": "下图是由4个方框所构成的相关概念间包含关系图，下表选项中与图示不相符的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物III",
@@ -31265,27 +31307,25 @@
       "aend": 20,
       "answer": 0,
       "options": [
-        "B.",
-        "CC D.",
-        "",
-        ""
+        "生物多样性｜生物种类多样性｜基因多样性｜生物系统多样性",
+        "染色体｜蛋白质｜DNA｜基因",
+        "种子植物｜被子植物｜裸子植物｜红豆杉",
+        "血液｜血浆｜血细胞｜血小板"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
-      "optionMissing": [
-        2,
-        3
-      ],
-      "material": "",
+      "material": "各选项按原表1｜2｜3｜4的列顺序列出。",
       "requiresFigure": true,
-      "textStatus": "partial",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第15页图像逐项核对",
+      "answerOrigin": "原卷参考答案第19页",
+      "textNote": "已逐项转写原表及核对方框图；原表A项末列印为“生物系统多样性”。"
     },
     {
       "id": "PAPER-22-生物III-016",
       "subject": "生物",
       "topic": "综合或待归类",
-      "prompt": "小王是精准扶贫农技技术员， ROUTE, TERK OE, LSP. TIE,想用嫁接的方式改良赤树 , 帮助乙地农民尽快脱贫致富。请你给出合理的建议并作出预期结果 ( )",
+      "prompt": "小王是精准扶贫农技技术员，发现甲地枣树高产优质，而乙地枣树生长健壮，但果实产量低、品质差，想用嫁接的方式改良枣树，帮助乙地农民尽快脱贫致富。请你给出合理的建议并作出预期结果（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物III",
@@ -31297,23 +31337,25 @@
       "aend": 21,
       "answer": 1,
       "options": [
-        "，甲地刺树做接穗，乙地坝树做砧木，结乙地志树的果实",
-        "甲地现树做接穗，乙地刺树做砧木，结甲地丙树的果实",
-        "乙地现树做接穗，甲地机树做砧木，结甲地谈树的果实",
-        "，亏地韦树做接穗，甲地坝树做砧木，结乙地专树的果实"
+        "甲地枣树做接穗，乙地枣树做砧木，结乙地枣树的果实",
+        "甲地枣树做接穗，乙地枣树做砧木，结甲地枣树的果实",
+        "乙地枣树做接穗，甲地枣树做砧木，结甲地枣树的果实",
+        "乙地枣树做接穗，甲地枣树做砧木，结乙地枣树的果实"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第15页图像逐项核对",
+      "answerOrigin": "原卷参考答案第20页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物III-017",
       "subject": "生物",
       "topic": "遗传与变异",
-      "prompt": "在印度洋南部的克格伦岛上经常乔大风，达尔文在这个岛上发现昆虫一般呈现出两种类型 ; 多数昆虫无迎、残迎，少数昆虫有强健贬。岛上具有正常直的昆虫消失了。下列说法错误的是 ( 。 )",
+      "prompt": "在印度洋南部的克格伦岛上经常刮大风，达尔文在这个岛上发现昆虫一般呈现出两种类型：多数昆虫无翅、残翅，少数昆虫有强健翅。岛上具有正常翅的昆虫消失了。下列说法错误的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物III",
@@ -31325,23 +31367,25 @@
       "aend": 22,
       "answer": 2,
       "options": [
-        "，翅型的差异体现出生物的多样性",
+        "翅型的差异体现出生物的多样性",
         "正常翅昆虫的消失是与海岛环境斗争的结果",
         "频繁的大风导致昆虫的变异类型出现",
-        "无妈、残好和强健坦都是与海岛环境相适应的"
+        "无翅、残翅和强健翅都是与海岛环境相适应的"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第15页图像逐项核对",
+      "answerOrigin": "原卷参考答案第21页",
+      "textNote": "已核对原卷题干、选项顺序与参考答案。"
     },
     {
       "id": "PAPER-22-生物III-018",
       "subject": "生物",
       "topic": "遗传与变异",
-      "prompt": "人的棕色眼睛和蓝色眼睛是由一对基因控制〈显性基因用 D 表示，隐性基因用 d 表示 ) 。如图是一个家族眼睛颜色的遗传情况，请判断下列说法错误的是 ( ， )=|O 女性棕色? L8tse; 7 ; 2 @xttze Bsrse 7 8 9 10",
+      "prompt": "人的棕色眼睛和蓝色眼睛是由一对基因控制（显性基因用D表示，隐性基因用d表示）。如图是一个家族眼睛颜色的遗传情况，请判断下列说法错误的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物III",
@@ -31355,15 +31399,17 @@
       "options": [
         "父母双方的基因是通过生殖细胞传递给子代的",
         "根据遗传图谱可以看出，蓝色眼睛性状是隐性性状",
-        "图中 3 号的基因型是 Dd; 9 号的基因型是 DD BK Dd",
-        "，从理论上推算 4 号携带控制蓝色眼睛基因的几率是 73%"
+        "图中3号的基因型是Dd；9号的基因型是DD或Dd",
+        "从理论上推算4号携带控制蓝色眼睛基因的几率是75%"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": true,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第15—16页图像逐项核对",
+      "answerOrigin": "原卷参考答案第22页",
+      "textNote": "按原题明确设定的单基因简化遗传模型作答；现实人类眼睛颜色由多个基因影响。"
     },
     {
       "id": "PAPER-22-生物III-019",
@@ -31397,7 +31443,7 @@
       "id": "PAPER-22-生物III-020",
       "subject": "生物",
       "topic": "生物的分类",
-      "prompt": "生态文明建设的号角己吹响，美丽中国将由我们来建设。这就要求我们从身边小事做起，转变生活方式，实现人与自然的和谐相处。下列不符合这一理念的是〈 )",
+      "prompt": "生态文明建设的号角已吹响，美丽中国将由我们来建设。这就要求我们从身边小事做起，转变生活方式，实现人与自然的和谐相处。下列不符合这一理念的是（　）",
       "type": "single",
       "kind": "其他模拟/押题",
       "source": "2021年深圳生地会考考前7天必刷6套卷 · 生物III",
@@ -31412,14 +31458,16 @@
         "对垃圾进行分类处理",
         "大力提倡并推广新能源汽车等交通工具",
         "避免长明灯和长流水",
-        "“使用公策，模簧有爱 ”，因此大力提倡使用一次性筷子二、非选择是"
+        "“使用公筷，模筷有爱”，因此大力提倡使用一次性筷子"
       ],
       "explanation": "",
       "chapter_review": "自动初分，未逐题人工审校",
       "material": "",
       "requiresFigure": false,
-      "textStatus": "ocr_check",
-      "textOrigin": "扫描卷 OCR 初稿"
+      "textStatus": "manual_checked",
+      "textOrigin": "对照原卷第16页图像逐项核对",
+      "answerOrigin": "原卷参考答案第24页",
+      "textNote": "已核对原卷选项及答案；D项引号内原印“模筷有爱”，保留原文。"
     },
     {
       "id": "PAPER-22-生物III-021",
